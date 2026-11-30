@@ -1,10 +1,10 @@
 {
-  "updatedAt": "2026-11-29T22:11:13+08:00",
-  "batch": "周末刷新",
+  "updatedAt": "2026-11-30T17:51:02+08:00",
+  "batch": "盘前消息",
   "source": "akshare",
   "stale": false,
   "note": "延迟数据，来自公开免费数据源（新浪财经 / 东方财富），仅用于复盘记录。",
-  "tradeDay": "20261127",
+  "tradeDay": "20261130",
   "indices": [
     {
       "code": "000001",
@@ -53,12 +53,12 @@
     }
   ],
   "breadth": {
-    "up": 5025,
-    "down": 181,
-    "flat": 13,
-    "limitUp": 435,
-    "limitDown": 1,
-    "total": 5219
+    "up": 4604,
+    "down": 522,
+    "flat": 95,
+    "limitUp": 230,
+    "limitDown": 0,
+    "total": 5221
   },
   "volume": {
     "amount": 13830.97,
@@ -101,7 +101,8 @@
     "20261124": 16550.86,
     "20261125": 13830.97,
     "20261126": 13830.97,
-    "20261127": 13830.97
+    "20261127": 13830.97,
+    "20261130": 13830.97
   },
   "margin": {
     "balance": 11061.88,
@@ -114,64 +115,82 @@
     "label": "过热",
     "desc": "",
     "drivers": [
-      "涨跌家数 5025 / 181，上涨占比 96.5%",
-      "涨停 435 家、跌停 1 家",
+      "涨跌家数 4604 / 522，上涨占比 89.8%",
+      "涨停 230 家、跌停 0 家",
       "两市成交 13831 亿，环比 +0.00%"
     ]
   },
   "sectors": [
     {
-      "name": "次新股",
-      "changePct": 15.35,
+      "name": "陶瓷行业",
+      "changePct": 7.87,
       "direction": "up",
       "driver": "",
       "leading": [
-        "bj920298"
-      ]
-    },
-    {
-      "name": "电子信息",
-      "changePct": 9.85,
-      "direction": "up",
-      "driver": "",
-      "leading": [
-        "sz300324"
+        "sh603268"
       ]
     },
     {
       "name": "电子器件",
-      "changePct": 9.82,
+      "changePct": 6.33,
       "direction": "up",
       "driver": "",
       "leading": [
-        "sz300331"
+        "sz300115"
       ]
     },
     {
-      "name": "机械行业",
-      "changePct": 9.27,
+      "name": "次新股",
+      "changePct": 6.06,
       "direction": "up",
       "driver": "",
       "leading": [
-        "sz300308"
+        "bj920220"
       ]
     },
     {
       "name": "仪器仪表",
-      "changePct": 8.39,
+      "changePct": 5.49,
       "direction": "up",
       "driver": "",
       "leading": [
-        "sz300112"
+        "sz300416"
+      ]
+    },
+    {
+      "name": "开发区",
+      "changePct": 5.22,
+      "direction": "up",
+      "driver": "",
+      "leading": [
+        "sz000628"
       ]
     },
     {
       "name": "玻璃行业",
-      "changePct": 8.26,
+      "changePct": 4.83,
       "direction": "up",
       "driver": "",
       "leading": [
-        "sz300395"
+        "sh603021"
+      ]
+    },
+    {
+      "name": "公路桥梁",
+      "changePct": -1.41,
+      "direction": "down",
+      "driver": "",
+      "leading": [
+        "sh601188"
+      ]
+    },
+    {
+      "name": "酿酒行业",
+      "changePct": -0.22,
+      "direction": "down",
+      "driver": "",
+      "leading": [
+        "sh600365"
       ]
     }
   ],

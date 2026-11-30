@@ -1,17 +1,17 @@
 {
-  "updatedAt": "2026-11-28T11:22:59+08:00",
-  "batch": "美股收盘",
+  "updatedAt": "2026-11-30T17:50:50+08:00",
+  "batch": "盘前消息",
   "source": "akshare+rss",
   "analyzer": "rules",
   "stale": false,
   "note": "影响分析由大模型或规则词典自动生成，仅做事实性归纳，不构成投资建议。",
   "items": [
     {
-      "id": "dcc62d528884",
-      "title": "食品饮料行业11月25日资金流向日报",
+      "id": "24fd456f2c14",
+      "title": "食品饮料行业资金流出榜：伊利股份、海天味业等净流出资金居前",
       "source": "证券时报网",
-      "time": "2026-11-25 16:53",
-      "url": "http://finance.eastmoney.com/a/202611253939567525.html",
+      "time": "2026-11-30 17:00",
+      "url": "http://finance.eastmoney.com/a/202611303942922027.html",
       "sentiment": "中性",
       "sector": "消费",
       "analysis": "该消息指向消费板块，事件本身对相关标的的影响方向中性，可观察其成交与价格反应是否延续。"
