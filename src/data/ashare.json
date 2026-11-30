@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-11-30T17:51:02+08:00",
-  "batch": "盘前消息",
+  "updatedAt": "2026-11-30T18:37:06+08:00",
+  "batch": "盘中刷新",
   "source": "akshare",
   "stale": false,
   "note": "延迟数据，来自公开免费数据源（新浪财经 / 东方财富），仅用于复盘记录。",
@@ -108,7 +108,7 @@
     "balance": 11061.88,
     "change": 51.18,
     "asOf": "2026-11-27",
-    "stale": false
+    "stale": true
   },
   "sentiment": {
     "score": 83,
