@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-01T23:03:57+08:00",
-  "batch": "A股收盘",
+  "updatedAt": "2026-12-02T01:22:32+08:00",
+  "batch": "盘前消息",
   "source": "akshare",
   "stale": false,
   "note": "延迟数据，来自公开免费数据源（新浪财经 / 东方财富），仅用于复盘记录。",
@@ -61,9 +61,9 @@
     "total": 5216
   },
   "volume": {
-    "amount": 18995.64,
+    "amount": 23237.44,
     "prevAmount": 23237.44,
-    "changePct": -18.25
+    "changePct": 0.0
   },
   "volumeHistory": {
     "20261119": 13051.47,
@@ -83,13 +83,13 @@
     "stale": false
   },
   "sentiment": {
-    "score": 27,
-    "label": "冰点",
+    "score": 38,
+    "label": "中性偏弱",
     "desc": "",
     "drivers": [
       "涨跌家数 1498 / 3583，上涨占比 29.5%",
       "涨停 71 家、跌停 18 家",
-      "两市成交 18996 亿，环比 -18.25%"
+      "两市成交 23237 亿，环比 +0.00%"
     ]
   },
   "sectors": [
