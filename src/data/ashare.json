@@ -1,108 +1,80 @@
 {
-  "updatedAt": "2026-12-01T08:04:36+08:00",
+  "updatedAt": "2026-12-01T23:03:57+08:00",
   "batch": "A股收盘",
   "source": "akshare",
   "stale": false,
   "note": "延迟数据，来自公开免费数据源（新浪财经 / 东方财富），仅用于复盘记录。",
-  "tradeDay": "20261130",
+  "tradeDay": "20261201",
   "indices": [
     {
       "code": "000001",
       "name": "上证指数",
-      "close": 3476.47,
-      "change": -71.9,
-      "changePct": -2.03,
-      "amount": 6527.09,
-      "amplitude": 1.63
+      "close": 3653.22,
+      "change": -21.27,
+      "changePct": -0.58,
+      "amount": 8872.96,
+      "amplitude": 0.73
     },
     {
       "code": "399001",
       "name": "深证成指",
-      "close": 10086.36,
-      "change": -337.24,
-      "changePct": -3.24,
-      "amount": 7303.88,
-      "amplitude": 3.03
+      "close": 11001.46,
+      "change": -152.28,
+      "changePct": -1.37,
+      "amount": 10122.68,
+      "amplitude": 1.69
     },
     {
       "code": "399006",
       "name": "创业板指",
-      "close": 2183.58,
-      "change": -95.41,
-      "changePct": -4.19,
-      "amount": 3548.77,
-      "amplitude": 3.98
+      "close": 2469.09,
+      "change": -73.09,
+      "changePct": -2.88,
+      "amount": 5039.82,
+      "amplitude": 2.69
     },
     {
       "code": "000300",
       "name": "沪深300",
-      "close": 3898.24,
-      "change": -65.58,
-      "changePct": -1.65,
-      "amount": 4109.85,
-      "amplitude": 1.27
+      "close": 4082.27,
+      "change": -32.05,
+      "changePct": -0.78,
+      "amount": 5076.22,
+      "amplitude": 0.72
     },
     {
       "code": "000688",
       "name": "科创50",
-      "close": 1186.14,
-      "change": -63.95,
-      "changePct": -5.12,
-      "amount": 822.83,
-      "amplitude": 3.6
+      "close": 1371.68,
+      "change": -50.32,
+      "changePct": -3.54,
+      "amount": 1150.45,
+      "amplitude": 3.22
     }
   ],
   "breadth": {
-    "up": 4604,
-    "down": 522,
-    "flat": 95,
-    "limitUp": 230,
-    "limitDown": 0,
-    "total": 5221
+    "up": 1498,
+    "down": 3583,
+    "flat": 135,
+    "limitUp": 71,
+    "limitDown": 18,
+    "total": 5216
   },
   "volume": {
-    "amount": 13830.97,
-    "prevAmount": 13830.97,
-    "changePct": 0.0
+    "amount": 18995.64,
+    "prevAmount": 23237.44,
+    "changePct": -18.25
   },
   "volumeHistory": {
-    "20261009": 19005.4,
-    "20261012": 15378.21,
-    "20261013": 16759.08,
-    "20261014": 14143.91,
-    "20261015": 16329.96,
-    "20261016": 15554.14,
-    "20261019": 14375.05,
-    "20261020": 14561.07,
-    "20261021": 14293.45,
-    "20261022": 15287.09,
-    "20261023": 19562.58,
-    "20261026": 16087.85,
-    "20261027": 14609.41,
-    "20261028": 16284.78,
-    "20261029": 15565.17,
-    "20261030": 16744.63,
-    "20261102": 17836.9,
-    "20261103": 17034.34,
-    "20261104": 20376.92,
-    "20261105": 21179.5,
-    "20261106": 16577.94,
-    "20261109": 14826.12,
-    "20261110": 15048.13,
-    "20261111": 16762.77,
-    "20261112": 19320.77,
-    "20261113": 16556.68,
-    "20261116": 14844.9,
-    "20261117": 14576.95,
-    "20261118": 13697.03,
     "20261119": 13051.47,
     "20261120": 14222.01,
     "20261123": 15528.8,
     "20261124": 16550.86,
     "20261125": 13830.97,
-    "20261126": 13830.97,
-    "20261127": 13830.97,
-    "20261130": 13830.97
+    "20261126": 13173.77,
+    "20261127": 19997.94,
+    "20261130": 23237.44,
+    "20261201": 18995.64
   },
   "margin": {
     "balance": 11357.98,
@@ -111,86 +83,122 @@
     "stale": false
   },
   "sentiment": {
-    "score": 83,
-    "label": "过热",
+    "score": 27,
+    "label": "冰点",
     "desc": "",
     "drivers": [
-      "涨跌家数 4604 / 522，上涨占比 89.8%",
-      "涨停 230 家、跌停 0 家",
-      "两市成交 13831 亿，环比 +0.00%"
+      "涨跌家数 1498 / 3583，上涨占比 29.5%",
+      "涨停 71 家、跌停 18 家",
+      "两市成交 18996 亿，环比 -18.25%"
     ]
   },
   "sectors": [
     {
-      "name": "陶瓷行业",
-      "changePct": 7.87,
+      "name": "有色金属",
+      "changePct": 1.26,
       "direction": "up",
       "driver": "",
       "leading": [
-        "sh603268"
+        "sh600111"
       ]
     },
     {
-      "name": "电子器件",
-      "changePct": 6.33,
+      "name": "电力行业",
+      "changePct": 1.1,
       "direction": "up",
       "driver": "",
       "leading": [
-        "sz300115"
+        "sh600505"
       ]
     },
     {
-      "name": "次新股",
-      "changePct": 6.06,
+      "name": "供水供气",
+      "changePct": 1.02,
       "direction": "up",
       "driver": "",
       "leading": [
-        "bj920220"
-      ]
-    },
-    {
-      "name": "仪器仪表",
-      "changePct": 5.49,
-      "direction": "up",
-      "driver": "",
-      "leading": [
-        "sz300416"
-      ]
-    },
-    {
-      "name": "开发区",
-      "changePct": 5.22,
-      "direction": "up",
-      "driver": "",
-      "leading": [
-        "sz000628"
-      ]
-    },
-    {
-      "name": "玻璃行业",
-      "changePct": 4.83,
-      "direction": "up",
-      "driver": "",
-      "leading": [
-        "sh603021"
-      ]
-    },
-    {
-      "name": "公路桥梁",
-      "changePct": -1.41,
-      "direction": "down",
-      "driver": "",
-      "leading": [
-        "sh601188"
+        "sh600323"
       ]
     },
     {
       "name": "酿酒行业",
-      "changePct": -0.22,
+      "changePct": 1.01,
+      "direction": "up",
+      "driver": "",
+      "leading": [
+        "sz000995"
+      ]
+    },
+    {
+      "name": "煤炭行业",
+      "changePct": 0.98,
+      "direction": "up",
+      "driver": "",
+      "leading": [
+        "sh600381"
+      ]
+    },
+    {
+      "name": "汽车制造",
+      "changePct": 0.45,
+      "direction": "up",
+      "driver": "",
+      "leading": [
+        "sh603306"
+      ]
+    },
+    {
+      "name": "钢铁行业",
+      "changePct": -0.57,
       "direction": "down",
       "driver": "",
       "leading": [
-        "sh600365"
+        "sh600165"
+      ]
+    },
+    {
+      "name": "纺织行业",
+      "changePct": -0.51,
+      "direction": "down",
+      "driver": "",
+      "leading": [
+        "sz000158"
+      ]
+    },
+    {
+      "name": "化工行业",
+      "changePct": -0.43,
+      "direction": "down",
+      "driver": "",
+      "leading": [
+        "sz002165"
+      ]
+    },
+    {
+      "name": "纺织机械",
+      "changePct": -0.37,
+      "direction": "down",
+      "driver": "",
+      "leading": [
+        "sh600610"
+      ]
+    },
+    {
+      "name": "交通运输",
+      "changePct": -0.3,
+      "direction": "down",
+      "driver": "",
+      "leading": [
+        "sz002689"
+      ]
+    },
+    {
+      "name": "建筑建材",
+      "changePct": -0.06,
+      "direction": "down",
+      "driver": "",
+      "leading": [
+        "sz002742"
       ]
     }
   ],
