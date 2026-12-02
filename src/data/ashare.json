@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-02T03:07:39+08:00",
-  "batch": "盘中刷新",
+  "updatedAt": "2026-12-02T12:53:48+08:00",
+  "batch": "A股收盘",
   "source": "akshare",
   "stale": false,
   "note": "延迟数据，来自公开免费数据源（新浪财经 / 东方财富），仅用于复盘记录。",
@@ -53,12 +53,12 @@
     }
   ],
   "breadth": {
-    "up": 1498,
-    "down": 3583,
-    "flat": 135,
-    "limitUp": 71,
-    "limitDown": 18,
-    "total": 5216
+    "up": 3168,
+    "down": 1864,
+    "flat": 186,
+    "limitUp": 52,
+    "limitDown": 1,
+    "total": 5218
   },
   "volume": {
     "amount": 23237.44,
@@ -83,122 +83,122 @@
     "stale": false
   },
   "sentiment": {
-    "score": 38,
-    "label": "中性偏弱",
+    "score": 61,
+    "label": "偏强",
     "desc": "",
     "drivers": [
-      "涨跌家数 1498 / 3583，上涨占比 29.5%",
-      "涨停 71 家、跌停 18 家",
+      "涨跌家数 3168 / 1864，上涨占比 63.0%",
+      "涨停 52 家、跌停 1 家",
       "两市成交 23237 亿，环比 +0.00%"
     ]
   },
   "sectors": [
     {
-      "name": "有色金属",
-      "changePct": 1.26,
+      "name": "电子信息",
+      "changePct": 3.6,
       "direction": "up",
       "driver": "",
       "leading": [
-        "sh600111"
+        "sz300366"
       ]
     },
     {
-      "name": "电力行业",
-      "changePct": 1.1,
+      "name": "开发区",
+      "changePct": 2.22,
       "direction": "up",
       "driver": "",
       "leading": [
-        "sh600505"
+        "sz000628"
       ]
     },
     {
-      "name": "供水供气",
-      "changePct": 1.02,
+      "name": "次新股",
+      "changePct": 1.78,
       "direction": "up",
       "driver": "",
       "leading": [
-        "sh600323"
+        "bj920025"
       ]
     },
     {
-      "name": "酿酒行业",
-      "changePct": 1.01,
+      "name": "玻璃行业",
+      "changePct": 1.64,
       "direction": "up",
       "driver": "",
       "leading": [
-        "sz000995"
+        "sz002571"
       ]
     },
     {
-      "name": "煤炭行业",
-      "changePct": 0.98,
+      "name": "仪器仪表",
+      "changePct": 1.6,
       "direction": "up",
       "driver": "",
       "leading": [
-        "sh600381"
+        "sz002527"
       ]
     },
     {
-      "name": "汽车制造",
-      "changePct": 0.45,
+      "name": "物资外贸",
+      "changePct": 1.45,
       "direction": "up",
       "driver": "",
       "leading": [
-        "sh603306"
+        "sh600605"
       ]
     },
     {
-      "name": "钢铁行业",
-      "changePct": -0.57,
+      "name": "船舶制造",
+      "changePct": -0.44,
       "direction": "down",
       "driver": "",
       "leading": [
-        "sh600165"
-      ]
-    },
-    {
-      "name": "纺织行业",
-      "changePct": -0.51,
-      "direction": "down",
-      "driver": "",
-      "leading": [
-        "sz000158"
-      ]
-    },
-    {
-      "name": "化工行业",
-      "changePct": -0.43,
-      "direction": "down",
-      "driver": "",
-      "leading": [
-        "sz002165"
-      ]
-    },
-    {
-      "name": "纺织机械",
-      "changePct": -0.37,
-      "direction": "down",
-      "driver": "",
-      "leading": [
-        "sh600610"
-      ]
-    },
-    {
-      "name": "交通运输",
-      "changePct": -0.3,
-      "direction": "down",
-      "driver": "",
-      "leading": [
-        "sz002689"
+        "sz300123"
       ]
     },
     {
       "name": "建筑建材",
-      "changePct": -0.06,
+      "changePct": -0.27,
       "direction": "down",
       "driver": "",
       "leading": [
-        "sz002742"
+        "sz002542"
+      ]
+    },
+    {
+      "name": "交通运输",
+      "changePct": -0.27,
+      "direction": "down",
+      "driver": "",
+      "leading": [
+        "sh600611"
+      ]
+    },
+    {
+      "name": "陶瓷行业",
+      "changePct": -0.15,
+      "direction": "down",
+      "driver": "",
+      "leading": [
+        "sz002102"
+      ]
+    },
+    {
+      "name": "服装鞋类",
+      "changePct": -0.15,
+      "direction": "down",
+      "driver": "",
+      "leading": [
+        "sz002036"
+      ]
+    },
+    {
+      "name": "家电行业",
+      "changePct": -0.13,
+      "direction": "down",
+      "driver": "",
+      "leading": [
+        "sh600839"
       ]
     }
   ],
