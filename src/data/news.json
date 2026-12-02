@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-03T00:53:33+08:00",
-  "batch": "美股收盘",
+  "updatedAt": "2026-12-03T06:42:22+08:00",
+  "batch": "盘前消息",
   "source": "akshare+rss",
   "analyzer": "rules",
   "stale": false,
