@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-03T07:23:12+08:00",
+  "updatedAt": "2026-12-03T08:20:16+08:00",
   "batch": "盘中刷新",
   "source": "akshare",
   "stale": false,
@@ -78,9 +78,9 @@
     "20261202": 18995.64
   },
   "margin": {
-    "balance": 11433.36,
-    "change": 75.38,
-    "asOf": "2026-12-01",
+    "balance": 11502.43,
+    "change": 69.07,
+    "asOf": "2026-12-02",
     "stale": false
   },
   "sentiment": {
