@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-04T09:59:06+08:00",
-  "batch": "盘前消息",
+  "updatedAt": "2026-12-04T10:32:48+08:00",
+  "batch": "盘中刷新",
   "source": "akshare+rss",
   "analyzer": "rules",
   "stale": false,

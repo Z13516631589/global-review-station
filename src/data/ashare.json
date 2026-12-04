@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-04T09:59:11+08:00",
-  "batch": "盘前消息",
+  "updatedAt": "2026-12-04T10:32:54+08:00",
+  "batch": "盘中刷新",
   "source": "akshare",
   "stale": false,
   "note": "延迟数据，来自公开免费数据源（新浪财经 / 东方财富），仅用于复盘记录。",
@@ -53,11 +53,11 @@
     }
   ],
   "breadth": {
-    "up": 3320,
-    "down": 1599,
-    "flat": 301,
+    "up": 1550,
+    "down": 3493,
+    "flat": 177,
     "limitUp": 33,
-    "limitDown": 4,
+    "limitDown": 8,
     "total": 5220
   },
   "volume": {
@@ -85,37 +85,19 @@
     "stale": false
   },
   "sentiment": {
-    "score": 61,
-    "label": "偏强",
+    "score": 31,
+    "label": "中性偏弱",
     "desc": "",
     "drivers": [
-      "涨跌家数 3320 / 1599，上涨占比 67.5%",
-      "涨停 33 家、跌停 4 家",
+      "涨跌家数 1550 / 3493，上涨占比 30.7%",
+      "涨停 33 家、跌停 8 家",
       "两市成交 18996 亿，环比 +0.00%"
     ]
   },
   "sectors": [
     {
-      "name": "次新股",
-      "changePct": 2.57,
-      "direction": "up",
-      "driver": "",
-      "leading": [
-        "sh688826"
-      ]
-    },
-    {
-      "name": "医疗器械",
-      "changePct": 2.04,
-      "direction": "up",
-      "driver": "",
-      "leading": [
-        "sz002432"
-      ]
-    },
-    {
       "name": "开发区",
-      "changePct": 1.84,
+      "changePct": 3.29,
       "direction": "up",
       "driver": "",
       "leading": [
@@ -123,84 +105,102 @@
       ]
     },
     {
-      "name": "电子器件",
-      "changePct": 1.61,
+      "name": "酿酒行业",
+      "changePct": 1.97,
       "direction": "up",
       "driver": "",
       "leading": [
-        "sz300077"
+        "sz000995"
+      ]
+    },
+    {
+      "name": "医疗器械",
+      "changePct": 1.14,
+      "direction": "up",
+      "driver": "",
+      "leading": [
+        "sz002432"
+      ]
+    },
+    {
+      "name": "农林牧渔",
+      "changePct": 0.95,
+      "direction": "up",
+      "driver": "",
+      "leading": [
+        "sz002086"
+      ]
+    },
+    {
+      "name": "陶瓷行业",
+      "changePct": 0.44,
+      "direction": "up",
+      "driver": "",
+      "leading": [
+        "sh603268"
+      ]
+    },
+    {
+      "name": "电子器件",
+      "changePct": 0.26,
+      "direction": "up",
+      "driver": "",
+      "leading": [
+        "sz002104"
+      ]
+    },
+    {
+      "name": "家具行业",
+      "changePct": -0.15,
+      "direction": "down",
+      "driver": "",
+      "leading": [
+        "sh603008"
+      ]
+    },
+    {
+      "name": "酒店旅游",
+      "changePct": -0.12,
+      "direction": "down",
+      "driver": "",
+      "leading": [
+        "sh600754"
+      ]
+    },
+    {
+      "name": "船舶制造",
+      "changePct": -0.1,
+      "direction": "down",
+      "driver": "",
+      "leading": [
+        "sz300123"
+      ]
+    },
+    {
+      "name": "发电设备",
+      "changePct": -0.08,
+      "direction": "down",
+      "driver": "",
+      "leading": [
+        "sz002028"
       ]
     },
     {
       "name": "电子信息",
-      "changePct": 1.58,
-      "direction": "up",
+      "changePct": -0.08,
+      "direction": "down",
       "driver": "",
       "leading": [
         "sh600198"
       ]
     },
     {
-      "name": "汽车制造",
-      "changePct": 1.53,
-      "direction": "up",
-      "driver": "",
-      "leading": [
-        "sh603009"
-      ]
-    },
-    {
-      "name": "服装鞋类",
-      "changePct": -0.16,
-      "direction": "down",
-      "driver": "",
-      "leading": [
-        "sz002036"
-      ]
-    },
-    {
-      "name": "食品行业",
-      "changePct": -0.16,
-      "direction": "down",
-      "driver": "",
-      "leading": [
-        "sz002286"
-      ]
-    },
-    {
-      "name": "建筑建材",
-      "changePct": -0.16,
-      "direction": "down",
-      "driver": "",
-      "leading": [
-        "sh603828"
-      ]
-    },
-    {
-      "name": "家电行业",
-      "changePct": -0.05,
-      "direction": "down",
-      "driver": "",
-      "leading": [
-        "sz000521"
-      ]
-    },
-    {
-      "name": "化纤行业",
-      "changePct": -0.05,
-      "direction": "down",
-      "driver": "",
-      "leading": [
-        "sz300180"
-      ]
-    },
-    {
-      "name": "供水供气",
+      "name": "仪器仪表",
       "changePct": -0.03,
       "direction": "down",
       "driver": "",
       "leading": [
-        "sz000593"
+        "sz300354"
       ]
     }
   ],
