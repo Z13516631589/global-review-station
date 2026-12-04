@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-05T03:22:13+08:00",
-  "batch": "A股盘后",
+  "updatedAt": "2026-12-05T03:43:04+08:00",
+  "batch": "A股收盘",
   "source": "yfinance",
   "stale": false,
   "note": "注意：有 10 个标的数据日期早于最近交易日（美股/中概 2026-12-03、亚太 2026-12-04），各数据源当日 K 线尚未更新，已压下涨跌幅、仅保留价格，页面已标注具体日期。",
@@ -12,8 +12,8 @@
         {
           "symbol": "^GSPC",
           "name": "标普500",
-          "price": 7307.3599,
-          "change": -98.6201,
+          "price": 7309.2798,
+          "change": -96.7002,
           "changePct": null,
           "asOf": "2026-12-04",
           "stale": true
@@ -21,8 +21,8 @@
         {
           "symbol": "^IXIC",
           "name": "纳斯达克",
-          "price": 24231.668,
-          "change": -541.3516,
+          "price": 24237.4648,
+          "change": -535.5547,
           "changePct": null,
           "asOf": "2026-12-04",
           "stale": true
@@ -30,8 +30,8 @@
         {
           "symbol": "^NDX",
           "name": "纳斯达克100",
-          "price": 27000.0371,
-          "change": -610.9531,
+          "price": 27011.5859,
+          "change": -599.4043,
           "changePct": null,
           "asOf": "2026-12-04",
           "stale": true
@@ -39,8 +39,8 @@
         {
           "symbol": "^DJI",
           "name": "道琼斯",
-          "price": 50908.9805,
-          "change": -247.8906,
+          "price": 50881.9805,
+          "change": -274.8906,
           "changePct": null,
           "asOf": "2026-12-04",
           "stale": true
@@ -48,8 +48,8 @@
         {
           "symbol": "^VIX",
           "name": "恐慌指数",
-          "price": 20.78,
-          "change": 2.32,
+          "price": 20.4,
+          "change": 1.94,
           "changePct": null,
           "asOf": "2026-12-04",
           "stale": true
@@ -63,8 +63,8 @@
         {
           "symbol": "NVDA",
           "name": "英伟达",
-          "price": 138.99,
-          "change": -11.58,
+          "price": 139.37,
+          "change": -11.2,
           "changePct": null,
           "asOf": "2026-12-04",
           "stale": true
@@ -72,8 +72,8 @@
         {
           "symbol": "INTC",
           "name": "英特尔",
-          "price": 60.06,
-          "change": -3.0,
+          "price": 60.05,
+          "change": -3.01,
           "changePct": null,
           "asOf": "2026-12-04",
           "stale": true
@@ -81,8 +81,8 @@
         {
           "symbol": "GOOGL",
           "name": "谷歌",
-          "price": 286.0,
-          "change": -5.71,
+          "price": 286.07,
+          "change": -5.64,
           "changePct": null,
           "asOf": "2026-12-04",
           "stale": true
@@ -90,8 +90,8 @@
         {
           "symbol": "WDC",
           "name": "西数/闪迪",
-          "price": 321.355,
-          "change": -8.425,
+          "price": 321.27,
+          "change": -8.51,
           "changePct": null,
           "asOf": "2026-12-04",
           "stale": true
@@ -165,8 +165,8 @@
         {
           "symbol": "KWEB",
           "name": "中概互联网ETF",
-          "price": 21.145,
-          "change": -0.225,
+          "price": 21.125,
+          "change": -0.245,
           "changePct": null,
           "asOf": "2026-12-04",
           "stale": true
@@ -180,17 +180,17 @@
         {
           "symbol": "GC=F",
           "name": "COMEX黄金",
-          "price": 3808.0,
-          "change": 37.1001,
-          "changePct": 0.98,
+          "price": 3805.3,
+          "change": 34.4001,
+          "changePct": 0.91,
           "asOf": "2026-12-04"
         },
         {
           "symbol": "CL=F",
           "name": "WTI原油",
-          "price": 83.31,
-          "change": -1.05,
-          "changePct": -1.24,
+          "price": 83.2,
+          "change": -1.16,
+          "changePct": -1.38,
           "asOf": "2026-12-04"
         },
         {
@@ -204,9 +204,9 @@
         {
           "symbol": "BTC-USD",
           "name": "比特币",
-          "price": 49323.2305,
-          "change": -3437.6602,
-          "changePct": -6.52,
+          "price": 49069.6719,
+          "change": -3691.2188,
+          "changePct": -7.0,
           "asOf": "2026-12-04"
         }
       ]
