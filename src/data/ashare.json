@@ -1,10 +1,10 @@
 {
-  "updatedAt": "2026-12-04T11:05:52+08:00",
-  "batch": "盘中刷新",
+  "updatedAt": "2026-12-04T18:42:53+08:00",
+  "batch": "美股收盘",
   "source": "akshare",
   "stale": false,
   "note": "延迟数据，来自公开免费数据源（新浪财经 / 东方财富），仅用于复盘记录。",
-  "tradeDay": "20261203",
+  "tradeDay": "20261204",
   "indices": [
     {
       "code": "000001",
@@ -53,11 +53,11 @@
     }
   ],
   "breadth": {
-    "up": 528,
-    "down": 4663,
-    "flat": 29,
-    "limitUp": 26,
-    "limitDown": 12,
+    "up": 449,
+    "down": 4750,
+    "flat": 21,
+    "limitUp": 39,
+    "limitDown": 67,
     "total": 5220
   },
   "volume": {
@@ -76,7 +76,8 @@
     "20261130": 23237.44,
     "20261201": 18995.64,
     "20261202": 18995.64,
-    "20261203": 18995.64
+    "20261203": 18995.64,
+    "20261204": 18995.64
   },
   "margin": {
     "balance": 11519.98,
@@ -85,28 +86,28 @@
     "stale": false
   },
   "sentiment": {
-    "score": 20,
+    "score": 23,
     "label": "冰点",
     "desc": "",
     "drivers": [
-      "涨跌家数 528 / 4663，上涨占比 10.2%",
-      "涨停 26 家、跌停 12 家",
+      "涨跌家数 449 / 4750，上涨占比 8.6%",
+      "涨停 39 家、跌停 67 家",
       "两市成交 18996 亿，环比 +0.00%"
     ]
   },
   "sectors": [
     {
       "name": "开发区",
-      "changePct": 2.76,
+      "changePct": 4.84,
       "direction": "up",
       "driver": "",
       "leading": [
-        "sz000628"
+        "sh600895"
       ]
     },
     {
       "name": "酿酒行业",
-      "changePct": 1.98,
+      "changePct": 2.0,
       "direction": "up",
       "driver": "",
       "leading": [
@@ -114,53 +115,17 @@
       ]
     },
     {
-      "name": "家电行业",
-      "changePct": 0.38,
-      "direction": "up",
-      "driver": "",
-      "leading": [
-        "sz000521"
-      ]
-    },
-    {
-      "name": "农林牧渔",
+      "name": "陶瓷行业",
       "changePct": 0.19,
       "direction": "up",
       "driver": "",
       "leading": [
-        "sz002086"
-      ]
-    },
-    {
-      "name": "医疗器械",
-      "changePct": 0.02,
-      "direction": "up",
-      "driver": "",
-      "leading": [
-        "sz002432"
-      ]
-    },
-    {
-      "name": "商业百货",
-      "changePct": -1.05,
-      "direction": "down",
-      "driver": "",
-      "leading": [
-        "sz000417"
-      ]
-    },
-    {
-      "name": "金融行业",
-      "changePct": -0.94,
-      "direction": "down",
-      "driver": "",
-      "leading": [
-        "sh601939"
+        "sz300234"
       ]
     },
     {
       "name": "食品行业",
-      "changePct": -0.75,
+      "changePct": -1.35,
       "direction": "down",
       "driver": "",
       "leading": [
@@ -168,30 +133,48 @@
       ]
     },
     {
-      "name": "陶瓷行业",
-      "changePct": -0.71,
+      "name": "农林牧渔",
+      "changePct": -0.77,
       "direction": "down",
       "driver": "",
       "leading": [
-        "sh603268"
+        "sz002086"
       ]
     },
     {
-      "name": "生物制药",
-      "changePct": -0.68,
+      "name": "金融行业",
+      "changePct": -0.59,
       "direction": "down",
       "driver": "",
       "leading": [
-        "sh600566"
+        "sh601998"
+      ]
+    },
+    {
+      "name": "船舶制造",
+      "changePct": -0.52,
+      "direction": "down",
+      "driver": "",
+      "leading": [
+        "sz300123"
       ]
     },
     {
       "name": "公路桥梁",
-      "changePct": -0.5,
+      "changePct": -0.16,
       "direction": "down",
       "driver": "",
       "leading": [
-        "sh600012"
+        "sh600350"
+      ]
+    },
+    {
+      "name": "家电行业",
+      "changePct": -0.06,
+      "direction": "down",
+      "driver": "",
+      "leading": [
+        "sz000521"
       ]
     }
   ],

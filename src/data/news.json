@@ -1,17 +1,17 @@
 {
-  "updatedAt": "2026-12-04T11:05:41+08:00",
-  "batch": "盘中刷新",
+  "updatedAt": "2026-12-04T18:42:47+08:00",
+  "batch": "美股收盘",
   "source": "akshare+rss",
   "analyzer": "rules",
   "stale": false,
   "note": "影响分析由大模型或规则词典自动生成，仅做事实性归纳，不构成投资建议。",
   "items": [
     {
-      "id": "c3437bb3a823",
-      "title": "食品饮料行业今日净流入资金4.58亿元，莲花控股等7股净流入资金超3000万元",
+      "id": "3c3b43af8078",
+      "title": "食品饮料行业资金流入榜：贵州茅台、金徽酒等净流入资金居前",
       "source": "证券时报网",
-      "time": "2026-12-01 16:58",
-      "url": "http://finance.eastmoney.com/a/202612013944107478.html",
+      "time": "2026-12-04 17:11",
+      "url": "http://finance.eastmoney.com/a/202612043947737961.html",
       "sentiment": "中性",
       "sector": "消费",
       "analysis": "该消息指向消费板块，事件本身对相关标的的影响方向中性，可观察其成交与价格反应是否延续。"
