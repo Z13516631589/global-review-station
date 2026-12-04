@@ -1,9 +1,9 @@
 {
-  "updatedAt": "2026-12-04T05:03:08+08:00",
-  "batch": "美股收盘",
+  "updatedAt": "2026-12-04T09:59:51+08:00",
+  "batch": "盘前消息",
   "source": "yfinance",
   "stale": false,
-  "note": "注意：有 1 个标的数据日期早于最近交易日（美股/中概 2026-12-03、亚太 2026-12-03），各数据源当日 K 线尚未更新，已压下涨跌幅、仅保留价格，页面已标注具体日期。",
+  "note": "注意：有 4 个标的数据日期早于最近交易日（美股/中概 2026-12-03、亚太 2026-12-03），各数据源当日 K 线尚未更新，已压下涨跌幅、仅保留价格，页面已标注具体日期。",
   "groups": [
     {
       "market": "美股",
@@ -12,8 +12,8 @@
         {
           "symbol": "^GSPC",
           "name": "标普500",
-          "price": 7405.9199,
-          "change": 4.6602,
+          "price": 7405.98,
+          "change": 4.7202,
           "changePct": 0.06,
           "asOf": "2026-12-03"
         },
@@ -36,17 +36,17 @@
         {
           "symbol": "^DJI",
           "name": "道琼斯",
-          "price": 51156.6406,
-          "change": -100.6797,
+          "price": 51156.8711,
+          "change": -100.4492,
           "changePct": -0.2,
           "asOf": "2026-12-03"
         },
         {
           "symbol": "^VIX",
           "name": "恐慌指数",
-          "price": 18.63,
-          "change": 0.25,
-          "changePct": 1.36,
+          "price": 18.46,
+          "change": 0.08,
+          "changePct": 0.44,
           "asOf": "2026-12-03"
         }
       ]
@@ -58,33 +58,33 @@
         {
           "symbol": "NVDA",
           "name": "英伟达",
-          "price": 150.57,
-          "change": -1.15,
-          "changePct": -0.76,
+          "price": 151.72,
+          "change": -4.95,
+          "changePct": -3.16,
           "asOf": "2026-12-03"
         },
         {
           "symbol": "INTC",
           "name": "英特尔",
-          "price": 63.06,
-          "change": 2.56,
-          "changePct": 4.23,
+          "price": 60.5,
+          "change": -2.04,
+          "changePct": -3.26,
           "asOf": "2026-12-03"
         },
         {
           "symbol": "GOOGL",
           "name": "谷歌",
-          "price": 291.71,
-          "change": 0.08,
-          "changePct": 0.03,
+          "price": 291.63,
+          "change": -8.35,
+          "changePct": -2.78,
           "asOf": "2026-12-03"
         },
         {
           "symbol": "WDC",
           "name": "西数/闪迪",
-          "price": 329.78,
-          "change": 6.58,
-          "changePct": 2.04,
+          "price": 323.2,
+          "change": -14.02,
+          "changePct": -4.16,
           "asOf": "2026-12-03"
         }
       ]
@@ -96,35 +96,38 @@
         {
           "symbol": "^HSI",
           "name": "恒生指数",
-          "price": 22663.3496,
-          "change": -137.541,
-          "changePct": -0.6,
-          "asOf": "2026-12-03"
+          "price": 22516.1309,
+          "change": -147.2188,
+          "changePct": null,
+          "asOf": "2026-12-04",
+          "stale": true
         },
         {
           "symbol": "^N225",
           "name": "日经225",
-          "price": 60632.7305,
-          "change": 276.8789,
-          "changePct": 0.46,
-          "asOf": "2026-12-03"
+          "price": 61908.1992,
+          "change": 1275.4688,
+          "changePct": null,
+          "asOf": "2026-12-04",
+          "stale": true
         },
         {
           "symbol": "^KS11",
           "name": "韩国综合",
-          "price": 5348.8599,
-          "change": 64.2798,
+          "price": 5628.6001,
+          "change": 279.7402,
           "changePct": null,
-          "asOf": "2026-12-02",
+          "asOf": "2026-12-04",
           "stale": true
         },
         {
           "symbol": "^TWII",
           "name": "台湾加权",
-          "price": 41252.0117,
-          "change": -288.0273,
-          "changePct": -0.69,
-          "asOf": "2026-12-03"
+          "price": 41957.2891,
+          "change": 705.2773,
+          "changePct": null,
+          "asOf": "2026-12-04",
+          "stale": true
         }
       ]
     },
@@ -135,18 +138,18 @@
         {
           "symbol": "005930.KS",
           "name": "三星电子",
-          "price": 195500.0,
-          "change": 2300.0,
-          "changePct": 1.19,
-          "asOf": "2026-12-02"
+          "price": 207750.0,
+          "change": 6750.0,
+          "changePct": 3.36,
+          "asOf": "2026-12-04"
         },
         {
           "symbol": "000660.KS",
           "name": "SK海力士",
-          "price": 1291000.0,
-          "change": 31000.0,
-          "changePct": 2.46,
-          "asOf": "2026-12-02"
+          "price": 1407000.0,
+          "change": 70000.0,
+          "changePct": 5.24,
+          "asOf": "2026-12-04"
         }
       ]
     },
@@ -157,9 +160,9 @@
         {
           "symbol": "KWEB",
           "name": "中概互联网ETF",
-          "price": 21.37,
-          "change": -0.38,
-          "changePct": -1.75,
+          "price": 21.75,
+          "change": 0.04,
+          "changePct": 0.18,
           "asOf": "2026-12-03"
         }
       ]
@@ -171,34 +174,34 @@
         {
           "symbol": "GC=F",
           "name": "COMEX黄金",
-          "price": 3768.8,
-          "change": 89.3,
-          "changePct": 2.43,
+          "price": 3756.8999,
+          "change": 77.3999,
+          "changePct": 2.1,
           "asOf": "2026-12-03"
         },
         {
           "symbol": "CL=F",
           "name": "WTI原油",
-          "price": 84.2,
-          "change": -2.79,
-          "changePct": -3.21,
+          "price": 84.3,
+          "change": -2.69,
+          "changePct": -3.09,
           "asOf": "2026-12-03"
         },
         {
           "symbol": "USDCNY=X",
           "name": "美元/人民币",
-          "price": 6.66,
-          "change": -0.0033,
-          "changePct": -0.05,
-          "asOf": "2026-12-03"
+          "price": 6.6631,
+          "change": 0.0025,
+          "changePct": 0.04,
+          "asOf": "2026-12-04"
         },
         {
           "symbol": "BTC-USD",
           "name": "比特币",
-          "price": 52331.7188,
-          "change": -6536.2734,
-          "changePct": -11.1,
-          "asOf": "2026-12-03"
+          "price": 52500.7617,
+          "change": -6367.2305,
+          "changePct": -10.82,
+          "asOf": "2026-12-04"
         }
       ]
     }

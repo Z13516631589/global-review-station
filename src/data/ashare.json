@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-04T05:02:45+08:00",
-  "batch": "美股收盘",
+  "updatedAt": "2026-12-04T09:59:11+08:00",
+  "batch": "盘前消息",
   "source": "akshare",
   "stale": false,
   "note": "延迟数据，来自公开免费数据源（新浪财经 / 东方财富），仅用于复盘记录。",
@@ -53,12 +53,12 @@
     }
   ],
   "breadth": {
-    "up": 3368,
-    "down": 1690,
-    "flat": 160,
-    "limitUp": 91,
-    "limitDown": 16,
-    "total": 5218
+    "up": 3320,
+    "down": 1599,
+    "flat": 301,
+    "limitUp": 33,
+    "limitDown": 4,
+    "total": 5220
   },
   "volume": {
     "amount": 18995.64,
@@ -79,80 +79,26 @@
     "20261203": 18995.64
   },
   "margin": {
-    "balance": 11502.43,
-    "change": 69.07,
-    "asOf": "2026-12-02",
+    "balance": 11519.98,
+    "change": 17.55,
+    "asOf": "2026-12-03",
     "stale": false
   },
   "sentiment": {
-    "score": 71,
-    "label": "过热",
+    "score": 61,
+    "label": "偏强",
     "desc": "",
     "drivers": [
-      "涨跌家数 3368 / 1690，上涨占比 66.6%",
-      "涨停 91 家、跌停 16 家",
+      "涨跌家数 3320 / 1599，上涨占比 67.5%",
+      "涨停 33 家、跌停 4 家",
       "两市成交 18996 亿，环比 +0.00%"
     ]
   },
   "sectors": [
     {
-      "name": "化工行业",
-      "changePct": 1.98,
-      "direction": "up",
-      "driver": "",
-      "leading": [
-        "sz300343"
-      ]
-    },
-    {
-      "name": "纺织机械",
-      "changePct": 1.85,
-      "direction": "up",
-      "driver": "",
-      "leading": [
-        "sh600610"
-      ]
-    },
-    {
-      "name": "摩托车",
-      "changePct": 1.63,
-      "direction": "up",
-      "driver": "",
-      "leading": [
-        "sz000913"
-      ]
-    },
-    {
-      "name": "农药化肥",
-      "changePct": 1.24,
-      "direction": "up",
-      "driver": "",
-      "leading": [
-        "sz300261"
-      ]
-    },
-    {
-      "name": "电子信息",
-      "changePct": 1.2,
-      "direction": "up",
-      "driver": "",
-      "leading": [
-        "sz300386"
-      ]
-    },
-    {
-      "name": "物资外贸",
-      "changePct": 1.2,
-      "direction": "up",
-      "driver": "",
-      "leading": [
-        "sh600500"
-      ]
-    },
-    {
       "name": "次新股",
-      "changePct": -0.73,
-      "direction": "down",
+      "changePct": 2.57,
+      "direction": "up",
       "driver": "",
       "leading": [
         "sh688826"
@@ -160,47 +106,101 @@
     },
     {
       "name": "医疗器械",
-      "changePct": -0.37,
-      "direction": "down",
+      "changePct": 2.04,
+      "direction": "up",
       "driver": "",
       "leading": [
-        "sz300412"
+        "sz002432"
       ]
     },
     {
-      "name": "金融行业",
-      "changePct": -0.19,
-      "direction": "down",
+      "name": "开发区",
+      "changePct": 1.84,
+      "direction": "up",
       "driver": "",
       "leading": [
-        "sh600830"
+        "sz000628"
       ]
     },
     {
-      "name": "农林牧渔",
-      "changePct": -0.15,
-      "direction": "down",
+      "name": "电子器件",
+      "changePct": 1.61,
+      "direction": "up",
       "driver": "",
       "leading": [
-        "sz002069"
+        "sz300077"
+      ]
+    },
+    {
+      "name": "电子信息",
+      "changePct": 1.58,
+      "direction": "up",
+      "driver": "",
+      "leading": [
+        "sh600198"
       ]
     },
     {
       "name": "汽车制造",
-      "changePct": -0.14,
-      "direction": "down",
+      "changePct": 1.53,
+      "direction": "up",
       "driver": "",
       "leading": [
-        "sz002265"
+        "sh603009"
       ]
     },
     {
-      "name": "机械行业",
-      "changePct": -0.02,
+      "name": "服装鞋类",
+      "changePct": -0.16,
       "direction": "down",
       "driver": "",
       "leading": [
-        "sz000903"
+        "sz002036"
+      ]
+    },
+    {
+      "name": "食品行业",
+      "changePct": -0.16,
+      "direction": "down",
+      "driver": "",
+      "leading": [
+        "sz002286"
+      ]
+    },
+    {
+      "name": "建筑建材",
+      "changePct": -0.16,
+      "direction": "down",
+      "driver": "",
+      "leading": [
+        "sh603828"
+      ]
+    },
+    {
+      "name": "家电行业",
+      "changePct": -0.05,
+      "direction": "down",
+      "driver": "",
+      "leading": [
+        "sz000521"
+      ]
+    },
+    {
+      "name": "化纤行业",
+      "changePct": -0.05,
+      "direction": "down",
+      "driver": "",
+      "leading": [
+        "sz300180"
+      ]
+    },
+    {
+      "name": "供水供气",
+      "changePct": -0.03,
+      "direction": "down",
+      "driver": "",
+      "leading": [
+        "sz000593"
       ]
     }
   ],
