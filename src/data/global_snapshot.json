@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-05T10:58:17+08:00",
-  "batch": "美股收盘",
+  "updatedAt": "2026-12-05T22:17:17+08:00",
+  "batch": "周末刷新",
   "source": "yfinance",
   "stale": false,
   "note": "上一交易日收盘的延迟数据，用于复盘记录。",
@@ -28,8 +28,8 @@
         {
           "symbol": "^NDX",
           "name": "纳斯达克100",
-          "price": 26895.3867,
-          "change": -715.6035,
+          "price": 26895.3906,
+          "change": -715.5996,
           "changePct": -2.59,
           "asOf": "2026-12-04"
         },
@@ -170,33 +170,33 @@
         {
           "symbol": "GC=F",
           "name": "COMEX黄金",
-          "price": 3820.1001,
-          "change": 49.2002,
-          "changePct": 1.3,
+          "price": 3783.3,
+          "change": 12.4001,
+          "changePct": 0.33,
           "asOf": "2026-12-04"
         },
         {
           "symbol": "CL=F",
           "name": "WTI原油",
-          "price": 83.07,
-          "change": -1.29,
-          "changePct": -1.53,
+          "price": 83.15,
+          "change": -1.21,
+          "changePct": -1.43,
           "asOf": "2026-12-04"
         },
         {
           "symbol": "USDCNY=X",
           "name": "美元/人民币",
-          "price": 6.6548,
-          "change": -0.0052,
-          "changePct": -0.08,
+          "price": 6.6693,
+          "change": 0.0093,
+          "changePct": 0.14,
           "asOf": "2026-12-05"
         },
         {
           "symbol": "BTC-USD",
           "name": "比特币",
-          "price": 43810.25,
-          "change": -8950.6406,
-          "changePct": -16.96,
+          "price": 43344.25,
+          "change": -2014.0391,
+          "changePct": -4.44,
           "asOf": "2026-12-05"
         }
       ]
