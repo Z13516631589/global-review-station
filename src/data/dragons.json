@@ -1,130 +1,130 @@
 {
-  "updatedAt": "2026-12-06T22:21:04+08:00",
-  "batch": "周末刷新",
+  "updatedAt": "2026-12-07T17:49:15+08:00",
+  "batch": "盘前消息",
   "source": "akshare",
   "stale": false,
   "note": "延迟数据，龙虎榜为收盘后披露口径。",
-  "tradeDay": "20261204",
+  "tradeDay": "20261207",
   "items": [
-    {
-      "code": "000158",
-      "name": "常山北明",
-      "close": 24.19,
-      "changePct": 8.18,
-      "netBuy": 53267.52,
-      "buyAmount": 162455.03,
-      "sellAmount": 109187.51,
-      "reason": "连续三个交易日内，涨幅偏离值累计达到20%的证券"
-    },
-    {
-      "code": "002642",
-      "name": "荣联科技",
-      "close": 13.77,
-      "changePct": 9.29,
-      "netBuy": 32524.22,
-      "buyAmount": 61111.85,
-      "sellAmount": 28587.63,
-      "reason": "连续三个交易日内，涨幅偏离值累计达到20%的证券"
-    },
-    {
-      "code": "002086",
-      "name": "东方海洋",
-      "close": 4.91,
-      "changePct": 10.09,
-      "netBuy": 27522.69,
-      "buyAmount": 44943.16,
-      "sellAmount": 17420.47,
-      "reason": "日涨幅偏离值达到7%的前5只证券"
-    },
-    {
-      "code": "002086",
-      "name": "东方海洋",
-      "close": 4.91,
-      "changePct": 10.09,
-      "netBuy": 27522.69,
-      "buyAmount": 44943.16,
-      "sellAmount": 17420.47,
-      "reason": "日换手率达到20%的前5只证券"
-    },
-    {
-      "code": "002642",
-      "name": "荣联科技",
-      "close": 13.77,
-      "changePct": 9.29,
-      "netBuy": 26411.4,
-      "buyAmount": 51948.53,
-      "sellAmount": 25537.13,
-      "reason": "日换手率达到20%的前5只证券"
-    },
-    {
-      "code": "600410",
-      "name": "华胜天成",
-      "close": 27.5,
-      "changePct": 10.0,
-      "netBuy": 25905.98,
-      "buyAmount": 115660.29,
-      "sellAmount": 89754.31,
-      "reason": "有价格涨跌幅限制的日换手率达到20%的前五只证券"
-    },
-    {
-      "code": "002226",
-      "name": "江南化工",
-      "close": 7.46,
-      "changePct": 10.03,
-      "netBuy": 25742.26,
-      "buyAmount": 48049.41,
-      "sellAmount": 22307.16,
-      "reason": "日涨幅偏离值达到7%的前5只证券"
-    },
-    {
-      "code": "002226",
-      "name": "江南化工",
-      "close": 7.46,
-      "changePct": 10.03,
-      "netBuy": 25640.29,
-      "buyAmount": 48049.41,
-      "sellAmount": 22409.13,
-      "reason": "连续三个交易日内，涨幅偏离值累计达到20%的证券"
-    },
-    {
-      "code": "002026",
-      "name": "山东威达",
-      "close": 16.08,
-      "changePct": 9.99,
-      "netBuy": 20983.0,
-      "buyAmount": 77068.64,
-      "sellAmount": 56085.64,
-      "reason": "连续三个交易日内，涨幅偏离值累计达到20%的证券"
-    },
-    {
-      "code": "000628",
-      "name": "高新发展",
-      "close": 55.47,
-      "changePct": 9.99,
-      "netBuy": 20925.74,
-      "buyAmount": 43660.21,
-      "sellAmount": 22734.47,
-      "reason": "日涨幅偏离值达到7%的前5只证券"
-    },
     {
       "code": "002268",
       "name": "电科网安",
-      "close": 16.91,
-      "changePct": 10.02,
-      "netBuy": 19404.43,
-      "buyAmount": 27042.1,
-      "sellAmount": 7637.67,
+      "close": 18.6,
+      "changePct": 9.99,
+      "netBuy": 24500.9,
+      "buyAmount": 66457.75,
+      "sellAmount": 41956.85,
+      "reason": "日涨幅偏离值达到7%的前5只证券"
+    },
+    {
+      "code": "002086",
+      "name": "东方海洋",
+      "close": 5.31,
+      "changePct": 8.15,
+      "netBuy": 15345.41,
+      "buyAmount": 71874.57,
+      "sellAmount": 56529.16,
       "reason": "连续三个交易日内，涨幅偏离值累计达到20%的证券"
     },
     {
-      "code": "300324",
-      "name": "旋极信息",
-      "close": 6.37,
-      "changePct": 4.26,
-      "netBuy": 16911.07,
-      "buyAmount": 38615.82,
-      "sellAmount": 21704.74,
-      "reason": "日换手率达到30%的前5只证券"
+      "code": "000889",
+      "name": "中嘉博创",
+      "close": 3.72,
+      "changePct": -8.6,
+      "netBuy": 13875.47,
+      "buyAmount": 39617.46,
+      "sellAmount": 25741.99,
+      "reason": "连续三个交易日内，跌幅偏离值累计达到20%的证券"
+    },
+    {
+      "code": "000786",
+      "name": "北新建材",
+      "close": 16.24,
+      "changePct": 10.03,
+      "netBuy": 13406.75,
+      "buyAmount": 24758.89,
+      "sellAmount": 11352.14,
+      "reason": "日涨幅偏离值达到7%的前5只证券"
+    },
+    {
+      "code": "002173",
+      "name": "创新医疗",
+      "close": 17.25,
+      "changePct": 10.01,
+      "netBuy": 12726.5,
+      "buyAmount": 23397.05,
+      "sellAmount": 10670.55,
+      "reason": "日涨幅偏离值达到7%的前5只证券"
+    },
+    {
+      "code": "000062",
+      "name": "深圳华强",
+      "close": 29.34,
+      "changePct": 10.01,
+      "netBuy": 10653.2,
+      "buyAmount": 52136.88,
+      "sellAmount": 41483.69,
+      "reason": "日涨幅偏离值达到7%的前5只证券"
+    },
+    {
+      "code": "601778",
+      "name": "晶科科技",
+      "close": 2.96,
+      "changePct": 10.04,
+      "netBuy": 10335.15,
+      "buyAmount": 17615.25,
+      "sellAmount": 7280.1,
+      "reason": "有价格涨跌幅限制的日收盘价格涨幅偏离值达到7%的前五只证券"
+    },
+    {
+      "code": "003040",
+      "name": "楚天龙",
+      "close": 15.22,
+      "changePct": 6.06,
+      "netBuy": 10131.07,
+      "buyAmount": 21690.26,
+      "sellAmount": 11559.18,
+      "reason": "日振幅值达到15%的前5只证券"
+    },
+    {
+      "code": "002197",
+      "name": "证通电子",
+      "close": 10.89,
+      "changePct": 7.61,
+      "netBuy": 10052.58,
+      "buyAmount": 36124.78,
+      "sellAmount": 26072.21,
+      "reason": "日振幅值达到15%的前5只证券"
+    },
+    {
+      "code": "002197",
+      "name": "证通电子",
+      "close": 10.89,
+      "changePct": 7.61,
+      "netBuy": 10052.58,
+      "buyAmount": 36124.78,
+      "sellAmount": 26072.21,
+      "reason": "日换手率达到20%的前5只证券"
+    },
+    {
+      "code": "301311",
+      "name": "昆船智能",
+      "close": 20.2,
+      "changePct": 20.02,
+      "netBuy": 8665.86,
+      "buyAmount": 15895.73,
+      "sellAmount": 7229.86,
+      "reason": "日涨幅达到15%的前5只证券"
+    },
+    {
+      "code": "300741",
+      "name": "华宝股份",
+      "close": 19.55,
+      "changePct": 20.01,
+      "netBuy": 8181.29,
+      "buyAmount": 13449.05,
+      "sellAmount": 5267.76,
+      "reason": "日涨幅达到15%的前5只证券"
     }
   ],
   "topInflow": [],

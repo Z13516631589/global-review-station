@@ -1,17 +1,17 @@
 {
-  "updatedAt": "2026-12-06T22:20:56+08:00",
-  "batch": "周末刷新",
+  "updatedAt": "2026-12-07T17:49:07+08:00",
+  "batch": "盘前消息",
   "source": "akshare+rss",
   "analyzer": "rules",
   "stale": false,
   "note": "影响分析由大模型或规则词典自动生成，仅做事实性归纳，不构成投资建议。",
   "items": [
     {
-      "id": "3c3b43af8078",
-      "title": "食品饮料行业资金流入榜：贵州茅台、金徽酒等净流入资金居前",
+      "id": "08b035828cd2",
+      "title": "14.25亿主力资金净流入，白酒概念涨2.36%",
       "source": "证券时报网",
-      "time": "2026-12-04 17:11",
-      "url": "http://finance.eastmoney.com/a/202612043947737961.html",
+      "time": "2026-12-07 17:34",
+      "url": "http://finance.eastmoney.com/a/202612073948990146.html",
       "sentiment": "中性",
       "sector": "消费",
       "analysis": "该消息指向消费板块，事件本身对相关标的的影响方向中性，可观察其成交与价格反应是否延续。"
