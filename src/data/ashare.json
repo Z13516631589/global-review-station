@@ -1,10 +1,10 @@
 {
-  "updatedAt": "2026-12-09T13:57:23+08:00",
-  "batch": "美股收盘",
+  "updatedAt": "2026-12-09T20:45:06+08:00",
+  "batch": "盘前消息",
   "source": "akshare",
   "stale": false,
   "note": "延迟数据，来自公开免费数据源（新浪财经 / 东方财富），仅用于复盘记录。",
-  "tradeDay": "20261208",
+  "tradeDay": "20261209",
   "indices": [
     {
       "code": "000001",
@@ -53,11 +53,11 @@
     }
   ],
   "breadth": {
-    "up": 952,
-    "down": 4195,
-    "flat": 75,
-    "limitUp": 42,
-    "limitDown": 7,
+    "up": 993,
+    "down": 4140,
+    "flat": 89,
+    "limitUp": 55,
+    "limitDown": 12,
     "total": 5222
   },
   "volume": {
@@ -79,7 +79,8 @@
     "20261203": 18995.64,
     "20261204": 18995.64,
     "20261207": 18995.64,
-    "20261208": 18995.64
+    "20261208": 18995.64,
+    "20261209": 18995.64
   },
   "margin": {
     "balance": 11484.07,
@@ -88,19 +89,19 @@
     "stale": false
   },
   "sentiment": {
-    "score": 23,
+    "score": 26,
     "label": "冰点",
     "desc": "",
     "drivers": [
-      "涨跌家数 952 / 4195，上涨占比 18.5%",
-      "涨停 42 家、跌停 7 家",
+      "涨跌家数 993 / 4140，上涨占比 19.3%",
+      "涨停 55 家、跌停 12 家",
       "两市成交 18996 亿，环比 +0.00%"
     ]
   },
   "sectors": [
     {
       "name": "陶瓷行业",
-      "changePct": 3.2,
+      "changePct": 2.96,
       "direction": "up",
       "driver": "",
       "leading": [
@@ -109,7 +110,7 @@
     },
     {
       "name": "酒店旅游",
-      "changePct": 1.08,
+      "changePct": 0.83,
       "direction": "up",
       "driver": "",
       "leading": [
@@ -118,7 +119,7 @@
     },
     {
       "name": "酿酒行业",
-      "changePct": 0.7,
+      "changePct": 0.69,
       "direction": "up",
       "driver": "",
       "leading": [
@@ -127,7 +128,7 @@
     },
     {
       "name": "船舶制造",
-      "changePct": 0.58,
+      "changePct": 0.56,
       "direction": "up",
       "driver": "",
       "leading": [
@@ -136,7 +137,7 @@
     },
     {
       "name": "石油行业",
-      "changePct": 0.56,
+      "changePct": 0.39,
       "direction": "up",
       "driver": "",
       "leading": [
@@ -145,7 +146,7 @@
     },
     {
       "name": "电器行业",
-      "changePct": 0.22,
+      "changePct": 0.12,
       "direction": "up",
       "driver": "",
       "leading": [
@@ -153,35 +154,8 @@
       ]
     },
     {
-      "name": "金融行业",
-      "changePct": -0.39,
-      "direction": "down",
-      "driver": "",
-      "leading": [
-        "sh601818"
-      ]
-    },
-    {
-      "name": "农药化肥",
-      "changePct": -0.39,
-      "direction": "down",
-      "driver": "",
-      "leading": [
-        "sh600389"
-      ]
-    },
-    {
-      "name": "摩托车",
-      "changePct": -0.39,
-      "direction": "down",
-      "driver": "",
-      "leading": [
-        "sh600877"
-      ]
-    },
-    {
       "name": "仪器仪表",
-      "changePct": -0.34,
+      "changePct": -0.48,
       "direction": "down",
       "driver": "",
       "leading": [
@@ -189,8 +163,17 @@
       ]
     },
     {
+      "name": "开发区",
+      "changePct": -0.37,
+      "direction": "down",
+      "driver": "",
+      "leading": [
+        "sh600895"
+      ]
+    },
+    {
       "name": "电子信息",
-      "changePct": -0.29,
+      "changePct": -0.35,
       "direction": "down",
       "driver": "",
       "leading": [
@@ -198,12 +181,30 @@
       ]
     },
     {
+      "name": "机械行业",
+      "changePct": -0.34,
+      "direction": "down",
+      "driver": "",
+      "leading": [
+        "sz300427"
+      ]
+    },
+    {
       "name": "汽车制造",
-      "changePct": -0.2,
+      "changePct": -0.29,
       "direction": "down",
       "driver": "",
       "leading": [
         "sz300100"
+      ]
+    },
+    {
+      "name": "发电设备",
+      "changePct": -0.27,
+      "direction": "down",
+      "driver": "",
+      "leading": [
+        "sz002212"
       ]
     }
   ],
