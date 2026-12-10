@@ -1,10 +1,10 @@
 {
-  "updatedAt": "2026-12-10T09:29:18+08:00",
-  "batch": "A股收盘",
+  "updatedAt": "2026-12-10T17:49:37+08:00",
+  "batch": "美股收盘",
   "source": "akshare",
   "stale": false,
   "note": "延迟数据，来自公开免费数据源（新浪财经 / 东方财富），仅用于复盘记录。",
-  "tradeDay": "20261209",
+  "tradeDay": "20261210",
   "indices": [
     {
       "code": "000001",
@@ -53,11 +53,11 @@
     }
   ],
   "breadth": {
-    "up": 993,
-    "down": 4140,
-    "flat": 89,
-    "limitUp": 55,
-    "limitDown": 12,
+    "up": 4362,
+    "down": 747,
+    "flat": 113,
+    "limitUp": 62,
+    "limitDown": 6,
     "total": 5222
   },
   "volume": {
@@ -80,7 +80,8 @@
     "20261204": 18995.64,
     "20261207": 18995.64,
     "20261208": 18995.64,
-    "20261209": 18995.64
+    "20261209": 18995.64,
+    "20261210": 18995.64
   },
   "margin": {
     "balance": 11490.94,
@@ -89,122 +90,104 @@
     "stale": false
   },
   "sentiment": {
-    "score": 26,
-    "label": "冰点",
+    "score": 77,
+    "label": "过热",
     "desc": "",
     "drivers": [
-      "涨跌家数 993 / 4140，上涨占比 19.3%",
-      "涨停 55 家、跌停 12 家",
+      "涨跌家数 4362 / 747，上涨占比 85.4%",
+      "涨停 62 家、跌停 6 家",
       "两市成交 18996 亿，环比 +0.00%"
     ]
   },
   "sectors": [
     {
-      "name": "陶瓷行业",
-      "changePct": 1.84,
+      "name": "酒店旅游",
+      "changePct": 5.04,
       "direction": "up",
       "driver": "",
       "leading": [
-        "sh603268"
+        "sz000721"
       ]
     },
     {
       "name": "次新股",
-      "changePct": 1.57,
+      "changePct": 2.67,
       "direction": "up",
       "driver": "",
       "leading": [
-        "sh688785"
-      ]
-    },
-    {
-      "name": "电子器件",
-      "changePct": 1.08,
-      "direction": "up",
-      "driver": "",
-      "leading": [
-        "sz002724"
-      ]
-    },
-    {
-      "name": "机械行业",
-      "changePct": 0.96,
-      "direction": "up",
-      "driver": "",
-      "leading": [
-        "sz002248"
-      ]
-    },
-    {
-      "name": "其它行业",
-      "changePct": 0.84,
-      "direction": "up",
-      "driver": "",
-      "leading": [
-        "sz300461"
+        "sh688797"
       ]
     },
     {
       "name": "玻璃行业",
-      "changePct": 0.81,
+      "changePct": 2.48,
       "direction": "up",
       "driver": "",
       "leading": [
-        "sh600184"
+        "sz002623"
       ]
     },
     {
-      "name": "家电行业",
-      "changePct": -0.4,
-      "direction": "down",
+      "name": "服装鞋类",
+      "changePct": 2.28,
+      "direction": "up",
       "driver": "",
       "leading": [
-        "sz000533"
+        "sz002612"
       ]
     },
     {
-      "name": "酿酒行业",
-      "changePct": -0.34,
-      "direction": "down",
+      "name": "食品行业",
+      "changePct": 2.15,
+      "direction": "up",
       "driver": "",
       "leading": [
-        "sh600702"
-      ]
-    },
-    {
-      "name": "纺织行业",
-      "changePct": -0.23,
-      "direction": "down",
-      "driver": "",
-      "leading": [
-        "sh600232"
+        "sz002570"
       ]
     },
     {
       "name": "农林牧渔",
-      "changePct": -0.22,
-      "direction": "down",
+      "changePct": 2.09,
+      "direction": "up",
       "driver": "",
       "leading": [
-        "sz300268"
-      ]
-    },
-    {
-      "name": "煤炭行业",
-      "changePct": -0.1,
-      "direction": "down",
-      "driver": "",
-      "leading": [
-        "sh600397"
+        "sz002696"
       ]
     },
     {
       "name": "船舶制造",
-      "changePct": -0.02,
+      "changePct": -0.63,
       "direction": "down",
       "driver": "",
       "leading": [
-        "sz300008"
+        "sh601890"
+      ]
+    },
+    {
+      "name": "陶瓷行业",
+      "changePct": -0.21,
+      "direction": "down",
+      "driver": "",
+      "leading": [
+        "sz002162"
+      ]
+    },
+    {
+      "name": "开发区",
+      "changePct": -0.14,
+      "direction": "down",
+      "driver": "",
+      "leading": [
+        "sh600658"
+      ]
+    },
+    {
+      "name": "飞机制造",
+      "changePct": -0.06,
+      "direction": "down",
+      "driver": "",
+      "leading": [
+        "sz002111"
       ]
     }
   ],
