@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-10T09:03:51+08:00",
-  "batch": "A股盘后",
+  "updatedAt": "2026-12-10T09:29:56+08:00",
+  "batch": "A股收盘",
   "source": "yfinance",
   "stale": false,
   "note": "注意：有 3 个标的数据日期早于最近交易日（美股/中概 2026-12-09、亚太 2026-12-09），各数据源当日 K 线尚未更新，已压下涨跌幅、仅保留价格，页面已标注具体日期。",
@@ -104,8 +104,8 @@
         {
           "symbol": "^N225",
           "name": "日经225",
-          "price": 60059.1211,
-          "change": 46.793,
+          "price": 59644.8008,
+          "change": -367.5273,
           "changePct": null,
           "asOf": "2026-12-10",
           "stale": true
@@ -113,8 +113,8 @@
         {
           "symbol": "^KS11",
           "name": "韩国综合",
-          "price": 5384.5098,
-          "change": 56.0996,
+          "price": 5360.5098,
+          "change": 32.0996,
           "changePct": null,
           "asOf": "2026-12-10",
           "stale": true
@@ -122,10 +122,10 @@
         {
           "symbol": "^TWII",
           "name": "台湾加权",
-          "price": 38976.8086,
-          "change": 90.5273,
+          "price": 39519.5312,
+          "change": 542.7227,
           "changePct": null,
-          "asOf": "2026-12-08",
+          "asOf": "2026-12-10",
           "stale": true
         }
       ]
@@ -137,17 +137,17 @@
         {
           "symbol": "005930.KS",
           "name": "三星电子",
-          "price": 189000.0,
-          "change": 6600.0,
-          "changePct": 3.62,
+          "price": 186500.0,
+          "change": 4100.0,
+          "changePct": 2.25,
           "asOf": "2026-12-10"
         },
         {
           "symbol": "000660.KS",
           "name": "SK海力士",
-          "price": 1280000.0,
-          "change": 51000.0,
-          "changePct": 4.15,
+          "price": 1269000.0,
+          "change": 40000.0,
+          "changePct": 3.25,
           "asOf": "2026-12-10"
         }
       ]
@@ -173,33 +173,33 @@
         {
           "symbol": "GC=F",
           "name": "COMEX黄金",
-          "price": 3839.3,
-          "change": 42.2,
-          "changePct": 1.11,
+          "price": 3804.2,
+          "change": 7.0999,
+          "changePct": 0.19,
           "asOf": "2026-12-09"
         },
         {
           "symbol": "CL=F",
           "name": "WTI原油",
-          "price": 82.16,
-          "change": -0.13,
-          "changePct": -0.16,
+          "price": 81.71,
+          "change": -0.58,
+          "changePct": -0.7,
           "asOf": "2026-12-09"
         },
         {
           "symbol": "USDCNY=X",
           "name": "美元/人民币",
-          "price": 6.6653,
-          "change": -0.009,
-          "changePct": -0.13,
+          "price": 6.6734,
+          "change": -0.0009,
+          "changePct": -0.01,
           "asOf": "2026-12-10"
         },
         {
           "symbol": "BTC-USD",
           "name": "比特币",
-          "price": 49671.7812,
-          "change": 2374.2617,
-          "changePct": 5.02,
+          "price": 49501.8711,
+          "change": 2204.3516,
+          "changePct": 4.66,
           "asOf": "2026-12-10"
         }
       ]
