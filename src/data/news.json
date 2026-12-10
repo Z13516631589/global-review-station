@@ -1,20 +1,20 @@
 {
-  "updatedAt": "2026-12-10T09:29:12+08:00",
-  "batch": "A股收盘",
+  "updatedAt": "2026-12-10T23:22:06+08:00",
+  "batch": "盘前消息",
   "source": "akshare+rss",
   "analyzer": "rules",
   "stale": false,
   "note": "影响分析由大模型或规则词典自动生成，仅做事实性归纳，不构成投资建议。",
   "items": [
     {
-      "id": "08b035828cd2",
-      "title": "14.25亿主力资金净流入，白酒概念涨2.36%",
+      "id": "ef8d84d62b73",
+      "title": "白酒概念上涨3.18%，6股主力资金净流入超亿元",
       "source": "证券时报网",
-      "time": "2026-12-07 17:34",
-      "url": "http://finance.eastmoney.com/a/202612073948990146.html",
-      "sentiment": "中性",
+      "time": "2026-12-10 17:47",
+      "url": "http://finance.eastmoney.com/a/202612103952411853.html",
+      "sentiment": "利好",
       "sector": "消费",
-      "analysis": "该消息指向消费板块，事件本身对相关标的的影响方向中性，可观察其成交与价格反应是否延续。"
+      "analysis": "该消息指向消费板块，事件本身对相关标的的影响方向偏正面，可观察其成交与价格反应是否延续。"
     }
   ]
 }
