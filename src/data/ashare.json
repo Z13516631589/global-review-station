@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-10T06:41:41+08:00",
-  "batch": "A股收盘",
+  "updatedAt": "2026-12-10T09:03:21+08:00",
+  "batch": "A股盘后",
   "source": "akshare",
   "stale": false,
   "note": "延迟数据，来自公开免费数据源（新浪财经 / 东方财富），仅用于复盘记录。",
@@ -83,9 +83,9 @@
     "20261209": 18995.64
   },
   "margin": {
-    "balance": 11484.07,
-    "change": 50.08,
-    "asOf": "2026-12-08",
+    "balance": 11490.94,
+    "change": 6.87,
+    "asOf": "2026-12-09",
     "stale": false
   },
   "sentiment": {
