@@ -1,10 +1,10 @@
 {
-  "updatedAt": "2026-12-11T12:23:24+08:00",
-  "batch": "A股收盘",
+  "updatedAt": "2026-12-11T18:58:04+08:00",
+  "batch": "美股收盘",
   "source": "akshare",
   "stale": false,
   "note": "延迟数据，来自公开免费数据源（新浪财经 / 东方财富），仅用于复盘记录。",
-  "tradeDay": "20261210",
+  "tradeDay": "20261211",
   "indices": [
     {
       "code": "000001",
@@ -53,10 +53,10 @@
     }
   ],
   "breadth": {
-    "up": 1453,
-    "down": 3574,
-    "flat": 193,
-    "limitUp": 39,
+    "up": 2837,
+    "down": 2220,
+    "flat": 163,
+    "limitUp": 61,
     "limitDown": 12,
     "total": 5220
   },
@@ -81,7 +81,8 @@
     "20261207": 18995.64,
     "20261208": 18995.64,
     "20261209": 18995.64,
-    "20261210": 18995.64
+    "20261210": 18995.64,
+    "20261211": 18995.64
   },
   "margin": {
     "balance": 11545.27,
@@ -90,19 +91,28 @@
     "stale": false
   },
   "sentiment": {
-    "score": 31,
-    "label": "中性偏弱",
+    "score": 57,
+    "label": "偏强",
     "desc": "",
     "drivers": [
-      "涨跌家数 1453 / 3574，上涨占比 28.9%",
-      "涨停 39 家、跌停 12 家",
+      "涨跌家数 2837 / 2220，上涨占比 56.1%",
+      "涨停 61 家、跌停 12 家",
       "两市成交 18996 亿，环比 +0.00%"
     ]
   },
   "sectors": [
     {
+      "name": "家电行业",
+      "changePct": 3.02,
+      "direction": "up",
+      "driver": "",
+      "leading": [
+        "sz000521"
+      ]
+    },
+    {
       "name": "医疗器械",
-      "changePct": 1.76,
+      "changePct": 2.42,
       "direction": "up",
       "driver": "",
       "leading": [
@@ -110,35 +120,17 @@
       ]
     },
     {
-      "name": "家电行业",
-      "changePct": 1.74,
+      "name": "酒店旅游",
+      "changePct": 1.99,
       "direction": "up",
       "driver": "",
       "leading": [
-        "sz002723"
-      ]
-    },
-    {
-      "name": "农林牧渔",
-      "changePct": 1.09,
-      "direction": "up",
-      "driver": "",
-      "leading": [
-        "sz300313"
-      ]
-    },
-    {
-      "name": "公路桥梁",
-      "changePct": 0.98,
-      "direction": "up",
-      "driver": "",
-      "leading": [
-        "sh600012"
+        "sh600706"
       ]
     },
     {
       "name": "造纸行业",
-      "changePct": 0.92,
+      "changePct": 1.87,
       "direction": "up",
       "driver": "",
       "leading": [
@@ -146,66 +138,75 @@
       ]
     },
     {
-      "name": "酒店旅游",
-      "changePct": 0.81,
+      "name": "摩托车",
+      "changePct": 1.86,
       "direction": "up",
       "driver": "",
       "leading": [
-        "sz000888"
+        "sh603766"
       ]
     },
     {
-      "name": "生物制药",
-      "changePct": -0.31,
+      "name": "印刷包装",
+      "changePct": 1.64,
+      "direction": "up",
+      "driver": "",
+      "leading": [
+        "sz002191"
+      ]
+    },
+    {
+      "name": "金融行业",
+      "changePct": -0.3,
       "direction": "down",
       "driver": "",
       "leading": [
-        "sz300439"
+        "sh600830"
       ]
     },
     {
-      "name": "传媒娱乐",
+      "name": "其它行业",
       "changePct": -0.27,
       "direction": "down",
       "driver": "",
       "leading": [
-        "sz300251"
+        "sh900915"
       ]
     },
     {
-      "name": "农药化肥",
-      "changePct": -0.23,
-      "direction": "down",
-      "driver": "",
-      "leading": [
-        "sz000525"
-      ]
-    },
-    {
-      "name": "交通运输",
-      "changePct": -0.22,
-      "direction": "down",
-      "driver": "",
-      "leading": [
-        "sz002627"
-      ]
-    },
-    {
-      "name": "陶瓷行业",
+      "name": "机械行业",
       "changePct": -0.2,
       "direction": "down",
       "driver": "",
       "leading": [
-        "sz002162"
+        "sz000530"
       ]
     },
     {
-      "name": "家具行业",
-      "changePct": -0.17,
+      "name": "发电设备",
+      "changePct": -0.2,
       "direction": "down",
       "driver": "",
       "leading": [
-        "sz000910"
+        "sh600580"
+      ]
+    },
+    {
+      "name": "生物制药",
+      "changePct": -0.08,
+      "direction": "down",
+      "driver": "",
+      "leading": [
+        "sz002099"
+      ]
+    },
+    {
+      "name": "石油行业",
+      "changePct": -0.04,
+      "direction": "down",
+      "driver": "",
+      "leading": [
+        "sz002629"
       ]
     }
   ],
