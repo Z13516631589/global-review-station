@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-12T00:23:04+08:00",
-  "batch": "盘前消息",
+  "updatedAt": "2026-12-12T01:09:37+08:00",
+  "batch": "盘中刷新",
   "source": "akshare",
   "stale": false,
   "note": "延迟数据，龙虎榜为收盘后披露口径。",
