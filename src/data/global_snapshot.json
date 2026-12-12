@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-12T08:44:36+08:00",
-  "batch": "A股收盘",
+  "updatedAt": "2026-12-12T11:38:41+08:00",
+  "batch": "A股盘后",
   "source": "yfinance",
   "stale": false,
   "note": "上一交易日收盘的延迟数据，用于复盘记录。",
@@ -96,33 +96,33 @@
         {
           "symbol": "^HSI",
           "name": "恒生指数",
-          "price": 22424.4297,
-          "change": -18.8594,
-          "changePct": -0.08,
+          "price": 22227.4102,
+          "change": -197.0195,
+          "changePct": -0.88,
           "asOf": "2026-12-11"
         },
         {
           "symbol": "^N225",
           "name": "日经225",
-          "price": 59814.0391,
-          "change": 459.0508,
-          "changePct": 0.77,
+          "price": 57564.6094,
+          "change": -2249.4297,
+          "changePct": -3.76,
           "asOf": "2026-12-11"
         },
         {
           "symbol": "^KS11",
           "name": "韩国综合",
-          "price": 5351.0898,
-          "change": 90.21,
-          "changePct": 1.71,
+          "price": 5064.3198,
+          "change": -286.77,
+          "changePct": -5.36,
           "asOf": "2026-12-11"
         },
         {
           "symbol": "^TWII",
           "name": "台湾加权",
-          "price": 38880.1211,
-          "change": 246.832,
-          "changePct": 0.64,
+          "price": 36814.3906,
+          "change": -2065.7305,
+          "changePct": -5.31,
           "asOf": "2026-12-11"
         }
       ]
@@ -186,17 +186,17 @@
         {
           "symbol": "USDCNY=X",
           "name": "美元/人民币",
-          "price": 6.6781,
-          "change": 0.0042,
-          "changePct": 0.06,
-          "asOf": "2026-12-11"
+          "price": 6.6762,
+          "change": -0.0019,
+          "changePct": -0.03,
+          "asOf": "2026-12-12"
         },
         {
           "symbol": "BTC-USD",
           "name": "比特币",
-          "price": 47198.0,
-          "change": 321.3711,
-          "changePct": 0.69,
+          "price": 47451.7305,
+          "change": 575.1016,
+          "changePct": 1.23,
           "asOf": "2026-12-12"
         }
       ]
