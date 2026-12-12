@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-12T11:38:41+08:00",
-  "batch": "A股盘后",
+  "updatedAt": "2026-12-12T12:11:11+08:00",
+  "batch": "A股收盘",
   "source": "yfinance",
   "stale": false,
   "note": "上一交易日收盘的延迟数据，用于复盘记录。",
@@ -36,8 +36,8 @@
         {
           "symbol": "^DJI",
           "name": "道琼斯",
-          "price": 48993.8789,
-          "change": -154.7109,
+          "price": 48993.8984,
+          "change": -154.6914,
           "changePct": -0.31,
           "asOf": "2026-12-11"
         },
@@ -194,9 +194,9 @@
         {
           "symbol": "BTC-USD",
           "name": "比特币",
-          "price": 47451.7305,
-          "change": 575.1016,
-          "changePct": 1.23,
+          "price": 47490.7695,
+          "change": 614.1406,
+          "changePct": 1.31,
           "asOf": "2026-12-12"
         }
       ]
