@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-12T12:11:11+08:00",
-  "batch": "A股收盘",
+  "updatedAt": "2026-12-12T19:16:56+08:00",
+  "batch": "美股收盘",
   "source": "yfinance",
   "stale": false,
   "note": "上一交易日收盘的延迟数据，用于复盘记录。",
@@ -28,16 +28,16 @@
         {
           "symbol": "^NDX",
           "name": "纳斯达克100",
-          "price": 26312.8457,
-          "change": 332.7266,
+          "price": 26312.8496,
+          "change": 332.7305,
           "changePct": 1.28,
           "asOf": "2026-12-11"
         },
         {
           "symbol": "^DJI",
           "name": "道琼斯",
-          "price": 48993.8984,
-          "change": -154.6914,
+          "price": 48993.8789,
+          "change": -154.7109,
           "changePct": -0.31,
           "asOf": "2026-12-11"
         },
@@ -170,17 +170,17 @@
         {
           "symbol": "GC=F",
           "name": "COMEX黄金",
-          "price": 3753.3999,
-          "change": 7.5999,
-          "changePct": 0.2,
+          "price": 3743.7,
+          "change": -2.1001,
+          "changePct": -0.06,
           "asOf": "2026-12-11"
         },
         {
           "symbol": "CL=F",
           "name": "WTI原油",
-          "price": 76.95,
-          "change": -4.96,
-          "changePct": -6.06,
+          "price": 77.2,
+          "change": -4.71,
+          "changePct": -5.75,
           "asOf": "2026-12-11"
         },
         {
@@ -194,9 +194,9 @@
         {
           "symbol": "BTC-USD",
           "name": "比特币",
-          "price": 47490.7695,
-          "change": 614.1406,
-          "changePct": 1.31,
+          "price": 47766.2383,
+          "change": 835.793,
+          "changePct": 1.78,
           "asOf": "2026-12-12"
         }
       ]
