@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-14T03:52:44+08:00",
-  "batch": "周末刷新",
+  "updatedAt": "2026-12-14T23:37:43+08:00",
+  "batch": "盘前消息",
   "source": "akshare+rss",
   "analyzer": "rules",
   "stale": false,
@@ -12,16 +12,6 @@
       "source": "时代周报",
       "time": "2026-12-12 11:31",
       "url": "http://finance.eastmoney.com/a/202612123954190326.html",
-      "sentiment": "中性",
-      "sector": "宏观",
-      "analysis": "该消息指向宏观板块，事件本身对相关标的的影响方向中性，可观察其成交与价格反应是否延续。"
-    },
-    {
-      "id": "b394b0874ca4",
-      "title": "门店越开越像的新鲜零食赛道：分化藏在产品背后",
-      "source": "财联社",
-      "time": "2026-12-11 11:32",
-      "url": "http://finance.eastmoney.com/a/202612113953326196.html",
       "sentiment": "中性",
       "sector": "宏观",
       "analysis": "该消息指向宏观板块，事件本身对相关标的的影响方向中性，可观察其成交与价格反应是否延续。"

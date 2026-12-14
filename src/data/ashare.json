@@ -1,10 +1,10 @@
 {
-  "updatedAt": "2026-12-14T03:52:51+08:00",
-  "batch": "周末刷新",
+  "updatedAt": "2026-12-14T23:37:55+08:00",
+  "batch": "盘前消息",
   "source": "akshare",
   "stale": false,
   "note": "延迟数据，来自公开免费数据源（新浪财经 / 东方财富），仅用于复盘记录。",
-  "tradeDay": "20261211",
+  "tradeDay": "20261214",
   "indices": [
     {
       "code": "000001",
@@ -53,12 +53,12 @@
     }
   ],
   "breadth": {
-    "up": 2837,
-    "down": 2220,
-    "flat": 163,
-    "limitUp": 61,
-    "limitDown": 12,
-    "total": 5220
+    "up": 3450,
+    "down": 1614,
+    "flat": 155,
+    "limitUp": 52,
+    "limitDown": 16,
+    "total": 5219
   },
   "volume": {
     "amount": 18995.64,
@@ -82,7 +82,8 @@
     "20261208": 18995.64,
     "20261209": 18995.64,
     "20261210": 18995.64,
-    "20261211": 18995.64
+    "20261211": 18995.64,
+    "20261214": 18995.64
   },
   "margin": {
     "balance": 11515.62,
@@ -91,28 +92,28 @@
     "stale": true
   },
   "sentiment": {
-    "score": 57,
+    "score": 65,
     "label": "偏强",
     "desc": "",
     "drivers": [
-      "涨跌家数 2837 / 2220，上涨占比 56.1%",
-      "涨停 61 家、跌停 12 家",
+      "涨跌家数 3450 / 1614，上涨占比 68.1%",
+      "涨停 52 家、跌停 16 家",
       "两市成交 18996 亿，环比 +0.00%"
     ]
   },
   "sectors": [
     {
-      "name": "家电行业",
-      "changePct": 3.02,
+      "name": "电力行业",
+      "changePct": 2.26,
       "direction": "up",
       "driver": "",
       "leading": [
-        "sz000521"
+        "sh600726"
       ]
     },
     {
       "name": "医疗器械",
-      "changePct": 2.42,
+      "changePct": 2.09,
       "direction": "up",
       "driver": "",
       "leading": [
@@ -120,93 +121,93 @@
       ]
     },
     {
-      "name": "酒店旅游",
-      "changePct": 1.99,
+      "name": "服装鞋类",
+      "changePct": 1.91,
       "direction": "up",
       "driver": "",
       "leading": [
-        "sh600706"
+        "sz002569"
       ]
     },
     {
-      "name": "造纸行业",
-      "changePct": 1.87,
+      "name": "钢铁行业",
+      "changePct": 1.9,
       "direction": "up",
       "driver": "",
       "leading": [
-        "sh600356"
+        "sz000409"
       ]
     },
     {
-      "name": "摩托车",
-      "changePct": 1.86,
+      "name": "建筑建材",
+      "changePct": 1.74,
       "direction": "up",
       "driver": "",
       "leading": [
-        "sh603766"
+        "sh603828"
+      ]
+    },
+    {
+      "name": "供水供气",
+      "changePct": 1.72,
+      "direction": "up",
+      "driver": "",
+      "leading": [
+        "sh600719"
+      ]
+    },
+    {
+      "name": "次新股",
+      "changePct": -1.0,
+      "direction": "down",
+      "driver": "",
+      "leading": [
+        "bj920222"
+      ]
+    },
+    {
+      "name": "陶瓷行业",
+      "changePct": -0.78,
+      "direction": "down",
+      "driver": "",
+      "leading": [
+        "sz002162"
+      ]
+    },
+    {
+      "name": "开发区",
+      "changePct": -0.29,
+      "direction": "down",
+      "driver": "",
+      "leading": [
+        "sh600064"
       ]
     },
     {
       "name": "印刷包装",
-      "changePct": 1.64,
-      "direction": "up",
-      "driver": "",
-      "leading": [
-        "sz002191"
-      ]
-    },
-    {
-      "name": "金融行业",
-      "changePct": -0.3,
+      "changePct": -0.22,
       "direction": "down",
       "driver": "",
       "leading": [
-        "sh600830"
+        "sh600210"
       ]
     },
     {
-      "name": "其它行业",
-      "changePct": -0.27,
+      "name": "摩托车",
+      "changePct": -0.18,
       "direction": "down",
       "driver": "",
       "leading": [
-        "sh900915"
+        "sz000913"
       ]
     },
     {
-      "name": "机械行业",
-      "changePct": -0.2,
-      "direction": "down",
-      "driver": "",
-      "leading": [
-        "sz000530"
-      ]
-    },
-    {
-      "name": "发电设备",
-      "changePct": -0.2,
-      "direction": "down",
-      "driver": "",
-      "leading": [
-        "sh600580"
-      ]
-    },
-    {
-      "name": "生物制药",
-      "changePct": -0.08,
-      "direction": "down",
-      "driver": "",
-      "leading": [
-        "sz002099"
-      ]
-    },
-    {
-      "name": "石油行业",
+      "name": "电子器件",
       "changePct": -0.04,
       "direction": "down",
       "driver": "",
       "leading": [
-        "sz002629"
+        "sz300215"
       ]
     }
   ],
