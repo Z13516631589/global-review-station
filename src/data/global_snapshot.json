@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-16T04:19:15+08:00",
-  "batch": "盘前消息",
+  "updatedAt": "2026-12-16T04:54:38+08:00",
+  "batch": "盘中刷新",
   "source": "yfinance",
   "stale": false,
   "note": "注意：有 1 个标的数据日期早于最近交易日（美股/中概 2026-12-15、亚太 2026-12-15），各数据源当日 K 线尚未更新，已压下涨跌幅、仅保留价格，页面已标注具体日期。",
@@ -12,41 +12,41 @@
         {
           "symbol": "^GSPC",
           "name": "标普500",
-          "price": 6938.71,
-          "change": -45.8701,
-          "changePct": -0.66,
+          "price": 6918.0898,
+          "change": -66.4902,
+          "changePct": -0.95,
           "asOf": "2026-12-15"
         },
         {
           "symbol": "^IXIC",
           "name": "纳斯达克",
-          "price": 23280.25,
-          "change": -28.5,
-          "changePct": -0.12,
+          "price": 23212.5957,
+          "change": -96.1543,
+          "changePct": -0.41,
           "asOf": "2026-12-15"
         },
         {
           "symbol": "^NDX",
           "name": "纳斯达克100",
-          "price": 25936.5332,
-          "change": -15.0977,
-          "changePct": -0.06,
+          "price": 25865.1211,
+          "change": -86.5098,
+          "changePct": -0.33,
           "asOf": "2026-12-15"
         },
         {
           "symbol": "^DJI",
           "name": "道琼斯",
-          "price": 47948.2812,
-          "change": -551.2695,
-          "changePct": -1.14,
+          "price": 47814.1406,
+          "change": -685.4102,
+          "changePct": -1.41,
           "asOf": "2026-12-15"
         },
         {
           "symbol": "^VIX",
           "name": "恐慌指数",
-          "price": 24.33,
-          "change": -0.28,
-          "changePct": -1.14,
+          "price": 24.57,
+          "change": -0.04,
+          "changePct": -0.16,
           "asOf": "2026-12-15"
         }
       ]
@@ -58,33 +58,33 @@
         {
           "symbol": "NVDA",
           "name": "英伟达",
-          "price": 120.43,
-          "change": -3.19,
-          "changePct": -2.58,
+          "price": 120.215,
+          "change": -3.405,
+          "changePct": -2.75,
           "asOf": "2026-12-15"
         },
         {
           "symbol": "INTC",
           "name": "英特尔",
-          "price": 51.99,
-          "change": 0.13,
-          "changePct": 0.25,
+          "price": 52.06,
+          "change": 0.2,
+          "changePct": 0.39,
           "asOf": "2026-12-15"
         },
         {
           "symbol": "GOOGL",
           "name": "谷歌",
-          "price": 264.1,
-          "change": -2.49,
-          "changePct": -0.93,
+          "price": 262.455,
+          "change": -4.135,
+          "changePct": -1.55,
           "asOf": "2026-12-15"
         },
         {
           "symbol": "WDC",
           "name": "西数/闪迪",
-          "price": 316.31,
-          "change": 0.96,
-          "changePct": 0.3,
+          "price": 315.57,
+          "change": 0.22,
+          "changePct": 0.07,
           "asOf": "2026-12-15"
         }
       ]
@@ -157,9 +157,9 @@
         {
           "symbol": "KWEB",
           "name": "中概互联网ETF",
-          "price": 21.915,
-          "change": -0.095,
-          "changePct": -0.43,
+          "price": 21.835,
+          "change": -0.175,
+          "changePct": -0.8,
           "asOf": "2026-12-15"
         }
       ]
@@ -171,17 +171,17 @@
         {
           "symbol": "GC=F",
           "name": "COMEX黄金",
-          "price": 3741.8999,
-          "change": 52.2998,
-          "changePct": 1.42,
+          "price": 3730.6001,
+          "change": 41.0,
+          "changePct": 1.11,
           "asOf": "2026-12-15"
         },
         {
           "symbol": "CL=F",
           "name": "WTI原油",
-          "price": 76.16,
-          "change": -1.36,
-          "changePct": -1.75,
+          "price": 75.85,
+          "change": -1.67,
+          "changePct": -2.15,
           "asOf": "2026-12-15"
         },
         {
@@ -195,9 +195,9 @@
         {
           "symbol": "BTC-USD",
           "name": "比特币",
-          "price": 45351.6914,
-          "change": -344.9492,
-          "changePct": -0.75,
+          "price": 45405.0195,
+          "change": -291.6211,
+          "changePct": -0.64,
           "asOf": "2026-12-15"
         }
       ]
