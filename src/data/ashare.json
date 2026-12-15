@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-15T01:15:28+08:00",
-  "batch": "盘中刷新",
+  "updatedAt": "2026-12-15T11:58:51+08:00",
+  "batch": "A股收盘",
   "source": "akshare",
   "stale": false,
   "note": "延迟数据，来自公开免费数据源（新浪财经 / 东方财富），仅用于复盘记录。",
@@ -53,11 +53,11 @@
     }
   ],
   "breadth": {
-    "up": 3450,
-    "down": 1614,
-    "flat": 155,
-    "limitUp": 52,
-    "limitDown": 16,
+    "up": 1439,
+    "down": 3657,
+    "flat": 123,
+    "limitUp": 31,
+    "limitDown": 30,
     "total": 5219
   },
   "volume": {
@@ -86,70 +86,34 @@
     "20261214": 18995.64
   },
   "margin": {
-    "balance": 11515.62,
-    "change": -29.65,
-    "asOf": "2026-12-11",
-    "stale": true
+    "balance": 11535.36,
+    "change": 19.74,
+    "asOf": "2026-12-14",
+    "stale": false
   },
   "sentiment": {
-    "score": 65,
-    "label": "偏强",
+    "score": 29,
+    "label": "冰点",
     "desc": "",
     "drivers": [
-      "涨跌家数 3450 / 1614，上涨占比 68.1%",
-      "涨停 52 家、跌停 16 家",
+      "涨跌家数 1439 / 3657，上涨占比 28.2%",
+      "涨停 31 家、跌停 30 家",
       "两市成交 18996 亿，环比 +0.00%"
     ]
   },
   "sectors": [
     {
-      "name": "电力行业",
-      "changePct": 2.26,
+      "name": "摩托车",
+      "changePct": 2.74,
       "direction": "up",
       "driver": "",
       "leading": [
-        "sh600726"
-      ]
-    },
-    {
-      "name": "医疗器械",
-      "changePct": 2.09,
-      "direction": "up",
-      "driver": "",
-      "leading": [
-        "sz002432"
-      ]
-    },
-    {
-      "name": "服装鞋类",
-      "changePct": 1.91,
-      "direction": "up",
-      "driver": "",
-      "leading": [
-        "sz002569"
-      ]
-    },
-    {
-      "name": "钢铁行业",
-      "changePct": 1.9,
-      "direction": "up",
-      "driver": "",
-      "leading": [
-        "sz000409"
-      ]
-    },
-    {
-      "name": "建筑建材",
-      "changePct": 1.74,
-      "direction": "up",
-      "driver": "",
-      "leading": [
-        "sh603828"
+        "sh600877"
       ]
     },
     {
       "name": "供水供气",
-      "changePct": 1.72,
+      "changePct": 2.22,
       "direction": "up",
       "driver": "",
       "leading": [
@@ -157,57 +121,93 @@
       ]
     },
     {
-      "name": "次新股",
-      "changePct": -1.0,
-      "direction": "down",
+      "name": "家具行业",
+      "changePct": 1.58,
+      "direction": "up",
       "driver": "",
       "leading": [
-        "bj920222"
+        "sz002718"
+      ]
+    },
+    {
+      "name": "次新股",
+      "changePct": 1.12,
+      "direction": "up",
+      "driver": "",
+      "leading": [
+        "sz301513"
+      ]
+    },
+    {
+      "name": "公路桥梁",
+      "changePct": 0.97,
+      "direction": "up",
+      "driver": "",
+      "leading": [
+        "sh600033"
       ]
     },
     {
       "name": "陶瓷行业",
-      "changePct": -0.78,
-      "direction": "down",
+      "changePct": 0.56,
+      "direction": "up",
       "driver": "",
       "leading": [
         "sz002162"
       ]
     },
     {
-      "name": "开发区",
-      "changePct": -0.29,
+      "name": "塑料制品",
+      "changePct": -0.28,
       "direction": "down",
       "driver": "",
       "leading": [
-        "sh600064"
+        "sz000407"
       ]
     },
     {
-      "name": "印刷包装",
-      "changePct": -0.22,
+      "name": "机械行业",
+      "changePct": -0.23,
       "direction": "down",
       "driver": "",
       "leading": [
-        "sh600210"
+        "sz300278"
       ]
     },
     {
-      "name": "摩托车",
-      "changePct": -0.18,
+      "name": "飞机制造",
+      "changePct": -0.19,
       "direction": "down",
       "driver": "",
       "leading": [
-        "sz000913"
+        "sh600316"
       ]
     },
     {
-      "name": "电子器件",
-      "changePct": -0.04,
+      "name": "电器行业",
+      "changePct": -0.14,
       "direction": "down",
       "driver": "",
       "leading": [
-        "sz300215"
+        "sz002364"
+      ]
+    },
+    {
+      "name": "煤炭行业",
+      "changePct": -0.09,
+      "direction": "down",
+      "driver": "",
+      "leading": [
+        "sh600403"
+      ]
+    },
+    {
+      "name": "家电行业",
+      "changePct": -0.08,
+      "direction": "down",
+      "driver": "",
+      "leading": [
+        "sh600854"
       ]
     }
   ],
