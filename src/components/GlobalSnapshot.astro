@@ -1,16 +1,17 @@
 ---
 import Freshness from './Freshness.astro';
-import { globalSnapshot } from '../lib/data';
+import { globalSnapshot as currentGlobal, type GlobalSnapshot as GlobalData } from '../lib/data';
 import { fmtNum, fmtPct, fmtSigned, dirClass, dirChip } from '../lib/format';
 
 interface Props {
   /** 首页只展示前几组，全球页展示全部 */
   limitGroups?: number;
   title?: string;
+  data?: GlobalData;
 }
-const { limitGroups, title = '全球市场快照' } = Astro.props;
+const { limitGroups, title = '全球市场快照', data: dataProp } = Astro.props;
 
-const data = globalSnapshot;
+const data = dataProp ?? currentGlobal;
 const groups = limitGroups ? data.groups.slice(0, limitGroups) : data.groups;
 ---
 

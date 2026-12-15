@@ -1,14 +1,15 @@
 ---
-import { ashare } from '../lib/data';
+import { ashare as currentAshare, type Ashare } from '../lib/data';
 import { fmtPct, dirChip } from '../lib/format';
 
 interface Props {
   limit?: number;
   title?: string;
+  data?: Ashare;
 }
-const { limit, title = '主线板块' } = Astro.props;
+const { limit, title = '主线板块', data } = Astro.props;
 
-const all = ashare.sectors;
+const all = (data ?? currentAshare).sectors || [];
 const ups = all.filter((s) => s.direction === 'up').slice(0, limit);
 const downs = all.filter((s) => s.direction === 'down').slice(0, limit);
 const list = [...ups, ...downs];

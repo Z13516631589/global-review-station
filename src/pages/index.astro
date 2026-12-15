@@ -1,44 +1,119 @@
 ---
 import { getCollection } from 'astro:content';
 import Base from '../layouts/Base.astro';
-import PageHeader from '../components/PageHeader.astro';
 import GlobalSnapshot from '../components/GlobalSnapshot.astro';
 import MarketTable from '../components/MarketTable.astro';
-import SectorBoard from '../components/SectorBoard.astro';
 import NewsList from '../components/NewsList.astro';
-import SentimentBar from '../components/SentimentBar.astro';
+import VolumeChart from '../components/VolumeChart.astro';
+import IndexSparklines from '../components/IndexSparklines.astro';
+import SectorHeat from '../components/SectorHeat.astro';
+import SentimentCurve from '../components/SentimentCurve.astro';
+import PlanReview from '../components/PlanReview.astro';
+import { ashare, getDaySnapshot } from '../lib/data';
 import { u } from '../lib/base';
-import { fmtDate, weekdayCN } from '../lib/format';
+import { fmtDate, weekdayCN, fmtNum, fmtPct, dirClass, sentimentColor } from '../lib/format';
 
 const reviews = (await getCollection('reviews')).sort(
   (a, b) => b.data.date.valueOf() - a.data.date.valueOf(),
 );
 const latest = reviews[0];
+const prev = reviews[1];
+
+// 定调带关键数字：成交用 volumeHistory 最近全日口径（盘中累计不可与全日环比比较），
+// 涨跌家数/情绪/涨停跌停用当前快照并标注批次与抓取时间。
+const volHist = ashare.volumeHistory || {};
+const volDays = Object.keys(volHist).sort();
+const lastVolDay = volDays[volDays.length - 1];
+const lastVol = lastVolDay ? volHist[lastVolDay] : undefined;
+const prevVol = volDays.length > 1 ? volHist[volDays.length - 2] : undefined;
+const volPct = lastVol && prevVol ? ((lastVol - prevVol) / prevVol) * 100 : undefined;
+const b = ashare.breadth;
+const sent = ashare.sentiment;
+const intraday = ashare.batch?.includes('盘中');
+const latestDateStr = latest ? fmtDate(latest.data.date) : '';
+const latestSnap = latest ? getDaySnapshot(latestDateStr) : undefined;
 ---
 
 <Base title="环球复盘站 · 客观股市复盘">
   <div class="mx-auto max-w-6xl px-4 py-8">
-    <!-- 最新复盘头图 -->
+    <!-- 今日定调带：结论先行 -->
     {
       latest && (
         <section class="panel relative overflow-hidden p-5 sm:p-7">
-          <div class="pointer-events-none absolute inset-0 bg-hero-glow opacity-70" />
+          <div class="pointer-events-none absolute inset-0 bg-hero-glow opacity-60" />
           <div class="relative">
             <div class="flex flex-wrap items-center gap-2">
-              <span class="eyebrow">今日复盘</span>
-              <span class="chip">{fmtDate(latest.data.date)} {weekdayCN(latest.data.date)}</span>
+              <span class="eyebrow">今日定调 · 最新复盘</span>
+              <span class="chip">
+                {fmtDate(latest.data.date)} {weekdayCN(latest.data.date)}
+              </span>
               <span class="chip">{latest.data.batch}</span>
-              {latest.data.sample && <span class="chip border-gold/40 bg-gold/10 text-gold">示例复盘</span>}
+              {latest.data.tags.map((t) => (
+                <a class="chip hover:border-accent/60" href={u(`/reviews?tag=${encodeURIComponent(t)}`)}>
+                  #{t}
+                </a>
+              ))}
             </div>
             <h1 class="mt-3 text-display font-semibold leading-tight tracking-tight text-slate-100 sm:text-h2">
-              <a href={u(`/reviews/${latest.id}`)} class="transition-colors hover:text-accent">{latest.data.title}</a>
+              <a href={u(`/reviews/${latest.id}`)} class="transition-colors hover:text-accent">
+                {latest.data.title}
+              </a>
             </h1>
             <p class="mt-3 max-w-3xl text-body leading-7 text-slate-300">{latest.data.summary}</p>
+
+            <div class="mt-5 grid grid-cols-2 gap-3 lg:grid-cols-4">
+              <div class="stat">
+                <div class="k">两市成交（最近全日 {lastVolDay?.slice(4, 6)}/{lastVolDay?.slice(6, 8)}）</div>
+                <div class="v">
+                  {lastVol ? fmtNum(lastVol, 0) : '—'}
+                  <span class="text-[14px] font-normal text-muted"> 亿</span>
+                </div>
+                <div class:list={['sub num', dirClass(volPct)]}>环比 {fmtPct(volPct, 1)}</div>
+              </div>
+              <div class="stat">
+                <div class="k">涨跌家数{intraday ? '（盘中快照）' : ''}</div>
+                <div class="v flex items-baseline gap-2">
+                  <span class="text-up">{b?.up ?? '—'}</span>
+                  <span class="text-muted">/</span>
+                  <span class="text-down">{b?.down ?? '—'}</span>
+                </div>
+                <div class="sub text-muted">平盘 {b?.flat ?? '—'}</div>
+              </div>
+              <div class="stat">
+                <div class="k">情绪分{intraday ? '（盘中快照）' : ''}</div>
+                <div class="v" style={`color:${sentimentColor(sent?.score ?? 50)}`}>
+                  {sent?.score ?? '—'}
+                  <span class="text-[14px] font-normal text-muted"> {sent?.label ?? ''}</span>
+                </div>
+                <div class="sub text-muted">0 冰点 · 100 过热</div>
+              </div>
+              <div class="stat">
+                <div class="k">涨停 / 跌停{intraday ? '（盘中快照）' : ''}</div>
+                <div class="v flex items-baseline gap-2">
+                  <span class="text-up">{b?.limitUp ?? '—'}</span>
+                  <span class="text-muted">/</span>
+                  <span class="text-down">{b?.limitDown ?? '—'}</span>
+                </div>
+                <div class="sub text-muted">全市场 {b?.total ?? '—'} 只</div>
+              </div>
+            </div>
+            <p class="mt-3 text-[12px] leading-5 text-muted">
+              数据批次「{ashare.batch}」，抓取于 {ashare.updatedAt?.slice(0, 16).replace('T', ' ')}。
+              {intraday &&
+                '当前为盘中快照：涨跌家数/情绪/涨停跌停是抓取时刻的盘中值，成交额展示最近全日口径，避免盘中累计与全日环比混比。'}
+            </p>
+
             <div class="mt-5 flex flex-wrap gap-3">
-              <a href={u(`/reviews/${latest.id}`)} class="rounded-xl2 bg-accent px-4 py-2 text-sm font-medium text-white shadow-glow transition-all hover:brightness-110">
+              <a
+                href={u(`/reviews/${latest.id}`)}
+                class="rounded-xl2 bg-accent px-4 py-2 text-sm font-medium text-white shadow-glow transition-all hover:brightness-110"
+              >
                 阅读完整复盘
               </a>
-              <a href={u("/reviews")} class="rounded-xl2 border border-line px-4 py-2 text-sm text-slate-300 transition-colors hover:border-accent/50 hover:bg-surface-1">
+              <a
+                href={u('/reviews')}
+                class="rounded-xl2 border border-line px-4 py-2 text-sm text-slate-300 transition-colors hover:border-accent/50 hover:bg-surface-1"
+              >
                 历史归档（{reviews.length} 篇）
               </a>
             </div>
@@ -47,32 +122,34 @@ const latest = reviews[0];
       )
     }
 
-    {
-      !latest && (
-        <section class="panel-pad">
-          <div class="eyebrow mb-2">尚未开始</div>
-          <h1 class="text-h1 font-semibold text-slate-100">还没有复盘</h1>
-          <p class="mt-2 text-body leading-7 text-slate-300">
-            在 <code class="text-gold">src/content/reviews/</code> 下新建 <code class="text-gold">YYYY-MM-DD.mdx</code> 即可发布第一篇。
-          </p>
-        </section>
-      )
-    }
+    <!-- 量能与走势：先看趋势，再看细节 -->
+    <div class="mt-6 grid gap-6 lg:grid-cols-2">
+      <VolumeChart />
+      <SentimentCurve />
+    </div>
+    <div class="mt-6">
+      <IndexSparklines />
+    </div>
 
+    <div class="mt-6 grid gap-6 lg:grid-cols-[1fr_380px]">
+      <MarketTable />
+      <SectorHeat />
+    </div>
+
+    <div class="mt-6">
+      <PlanReview
+        prevDate={prev ? fmtDate(prev.data.date) : undefined}
+        prevSlug={prev?.id}
+        plan={prev?.data.plan}
+        actual={latestSnap?.ashare ?? ashare}
+        actualDate={latestDateStr}
+      />
+    </div>
+
+    <!-- 全球与消息：权重下调 -->
     <div class="mt-6">
       <GlobalSnapshot limitGroups={3} title="全球市场 · 美股 / 科技 / 亚太" />
     </div>
-
-    <div class="mt-6 grid gap-6 lg:grid-cols-[1fr_360px]">
-      <div class="space-y-6">
-        <MarketTable />
-      </div>
-      <div class="space-y-6">
-        <SentimentBar compact />
-        <SectorBoard limit={6} />
-      </div>
-    </div>
-
     <div class="mt-6">
       <NewsList limit={5} title="消息面 · 最新 5 条（附影响分析）" />
     </div>
@@ -81,9 +158,12 @@ const latest = reviews[0];
       {
         reviews.slice(1, 5).map((r) => (
           <a href={u(`/reviews/${r.id}`)} class="panel lift block p-4">
-            <div class="flex items-center gap-2">
+            <div class="flex flex-wrap items-center gap-2">
               <span class="label">{fmtDate(r.data.date)}</span>
               <span class="chip">{r.data.batch}</span>
+              {r.data.tags.slice(0, 2).map((t) => (
+                <span class="chip">#{t}</span>
+              ))}
             </div>
             <div class="mt-2 text-[15px] font-medium leading-7 text-slate-100">{r.data.title}</div>
             <p class="mt-1.5 line-clamp-2 text-[13px] leading-6 text-muted">{r.data.summary}</p>

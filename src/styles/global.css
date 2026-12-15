@@ -18,10 +18,10 @@
   body {
     @apply bg-ink-800 font-sans text-slate-100 antialiased;
     background-image:
-      radial-gradient(1200px 600px at 12% -10%, rgba(91, 140, 255, 0.1), transparent 60%),
-      radial-gradient(900px 500px at 100% 0%, rgba(242, 56, 90, 0.07), transparent 55%),
-      linear-gradient(to right, rgba(255, 255, 255, 0.022) 1px, transparent 1px),
-      linear-gradient(to bottom, rgba(255, 255, 255, 0.022) 1px, transparent 1px);
+      radial-gradient(1200px 600px at 12% -10%, rgba(91, 140, 255, 0.06), transparent 60%),
+      radial-gradient(900px 500px at 100% 0%, rgba(242, 56, 90, 0.04), transparent 55%),
+      linear-gradient(to right, rgba(255, 255, 255, 0.011) 1px, transparent 1px),
+      linear-gradient(to bottom, rgba(255, 255, 255, 0.011) 1px, transparent 1px);
     background-size: auto, auto, 34px 34px, 34px 34px;
     background-attachment: fixed;
   }
@@ -244,6 +244,7 @@
 }
 .prose-review h2 {
   @apply mb-3 mt-8 border-l-2 border-accent pl-3 text-[18px] font-semibold text-slate-100;
+  scroll-margin-top: 76px;
 }
 .prose-review h3 {
   @apply mb-2 mt-5 text-base font-semibold text-slate-200;
@@ -273,7 +274,7 @@
   @apply my-4 overflow-x-auto rounded-card border border-line bg-ink-900 p-4 text-[13px];
 }
 .prose-review table {
-  @apply my-4 w-full overflow-hidden rounded-card border border-line text-sm;
+  @apply my-4 block w-full overflow-x-auto rounded-card border border-line text-sm;
 }
 .prose-review th {
   @apply border-b border-line bg-surface-2 px-3 py-2 text-left font-semibold text-slate-200;

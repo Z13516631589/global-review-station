@@ -1,0 +1,105 @@
+---
+import Base from '../layouts/Base.astro';
+import PageHeader from '../components/PageHeader.astro';
+import { dragons } from '../lib/data';
+import { fmtNum, fmtPct, dirChip, dirClass, wanToYi } from '../lib/format';
+
+const items = [...(dragons.items || [])].sort((a, b) => b.netBuy - a.netBuy);
+const tradeDay = dragons.tradeDay
+  ? `${dragons.tradeDay.slice(0, 4)}-${dragons.tradeDay.slice(4, 6)}-${dragons.tradeDay.slice(6, 8)}`
+  : '—';
+const totalNet = items.reduce((s, r) => s + (r.netBuy || 0), 0);
+const inflow = items.filter((r) => r.netBuy > 0);
+const outflow = items.filter((r) => r.netBuy < 0);
+---
+
+<Base title="龙虎榜 · 环球复盘站" description="A股龙虎榜当日上榜标的：净买额、买卖额与上榜原因，收盘后披露口径。">
+  <div class="mx-auto max-w-6xl px-4 py-8">
+    <PageHeader
+      title="龙虎榜"
+      subtitle="收盘后披露口径，按净买额排序。仅记录上榜事实与资金数据，不构成投资建议。"
+      right={`交易日 ${tradeDay} · ${items.length} 只上榜`}
+    />
+
+    <div class="mb-6 grid grid-cols-2 gap-3 lg:grid-cols-4">
+      <div class="stat">
+        <div class="k">上榜标的</div>
+        <div class="v">{items.length}</div>
+        <div class="sub text-muted">批次「{dragons.batch}」</div>
+      </div>
+      <div class="stat">
+        <div class="k">净买入家数</div>
+        <div class="v text-up">{inflow.length}</div>
+        <div class="sub text-muted">净买额为正</div>
+      </div>
+      <div class="stat">
+        <div class="k">净卖出家数</div>
+        <div class="v text-down">{outflow.length}</div>
+        <div class="sub text-muted">净买额为负</div>
+      </div>
+      <div class="stat">
+        <div class="k">合计净买额</div>
+        <div class:list={['v', dirClass(totalNet)]}>{wanToYi(totalNet)}<span class="text-[14px] font-normal text-muted"> 亿</span></div>
+        <div class="sub text-muted">上榜标的合计</div>
+      </div>
+    </div>
+
+    <section class="panel-pad">
+      <div class="sec-head">
+        <span class="bar"></span>
+        <span class="title">上榜明细（净买额排序）</span>
+        <span class="meta">抓取于 {dragons.updatedAt?.slice(0, 16).replace('T', ' ')} · 金额单位：万元</span>
+      </div>
+      <div class="mt-4 overflow-x-auto">
+        <table class="table-fin min-w-[760px]">
+          <thead>
+            <tr>
+              <th>#</th>
+              <th>标的</th>
+              <th class="num-col">收盘</th>
+              <th class="num-col">涨跌幅</th>
+              <th class="num-col">净买额(万)</th>
+              <th class="num-col">买入额(万)</th>
+              <th class="num-col">卖出额(万)</th>
+              <th>上榜原因</th>
+            </tr>
+          </thead>
+          <tbody>
+            {
+              items.map((r, i) => (
+                <tr>
+                  <td class="num text-muted">{i + 1}</td>
+                  <td>
+                    <div class="text-slate-200">{r.name}</div>
+                    <div class="num text-[11px] text-muted">{r.code}</div>
+                  </td>
+                  <td class:list={['num-col', dirClass(r.changePct)]}>{fmtNum(r.close)}</td>
+                  <td class="num-col">
+                    <span class:list={[dirChip(r.changePct), 'num']}>{fmtPct(r.changePct)}</span>
+                  </td>
+                  <td class:list={['num-col font-medium', dirClass(r.netBuy)]}>{fmtNum(r.netBuy, 0)}</td>
+                  <td class="num-col text-slate-300">{r.buyAmount ? fmtNum(r.buyAmount, 0) : '—'}</td>
+                  <td class="num-col text-slate-300">{r.sellAmount ? fmtNum(r.sellAmount, 0) : '—'}</td>
+                  <td class="text-[12px] leading-5 text-muted">{r.reason || '—'}</td>
+                </tr>
+              ))
+            }
+            {
+              items.length === 0 && (
+                <tr>
+                  <td colspan="8" class="py-6 text-center text-[13px] text-muted">
+                    暂无龙虎榜数据（非交易日或数据源不可用）
+                  </td>
+                </tr>
+              )
+            }
+          </tbody>
+        </table>
+      </div>
+      <p class="mt-4 text-[12px] leading-5 text-muted">
+        口径：东方财富龙虎榜当日上榜数据，收盘后披露；净买额 = 买入额 − 卖出额（上榜席位口径，非全市场资金流）。
+        {dragons.note}
+      </p>
+    </section>
+  </div>
+</Base>

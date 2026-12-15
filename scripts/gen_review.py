@@ -408,6 +408,33 @@ def yaml_str(v: str) -> str:
     return s
 
 
+def plan_fm_lines(source: dict | None) -> list[str]:
+    """把预案结构化写入 frontmatter plan（content.config.ts 的 plan 字段）。
+
+    旧复盘预案只写在正文表格里，无法做「昨日预案 vs 今日实际」回溯；
+    从现在起生成/回填时同步写一份结构化 plan：condition = 情景 + 触发条件，
+    action = 应对思路。没有预案时返回空列表（不写空架子）。
+    """
+    plan = (source or {}).get("plan") or []
+    rows = []
+    for row in plan:
+        if not isinstance(row, dict):
+            continue
+        scenario = yaml_str(row.get("scenario", ""))
+        trigger = yaml_str(row.get("trigger", ""))
+        action = yaml_str(row.get("action", ""))
+        condition = f"{scenario}：{trigger}" if scenario and trigger else (trigger or scenario)
+        if condition or action:
+            rows.append((condition, action))
+    if not rows:
+        return []
+    lines = ["plan:"]
+    for condition, action in rows:
+        lines.append(f'  - condition: "{condition}"')
+        lines.append(f'    action: "{action}"')
+    return lines
+
+
 def fallback_title(a: dict, day: datetime.date) -> str:
     """大模型不可用时的兜底标题：只用数据说话，不编判断。"""
     s = a.get("sentiment") or {}
@@ -502,6 +529,7 @@ def build_mdx(day, a, d, g, n, llm: dict | None) -> tuple[str, str]:
         "sample: false",
         f'summary: "{yaml_str(summary)}"',
         "tags: [" + ", ".join(f'"{yaml_str(t)}"' for t in tags) + "]",
+        *plan_fm_lines(llm),
         "generated: true",
         f"engine: {engine}",
         "---",
@@ -580,6 +608,7 @@ def fill_viewpoint(day, vp: dict, target: Path) -> bool:
         "sample: false",
         f'summary: "{yaml_str(summary)}"',
         "tags: [" + ", ".join(f'"{yaml_str(t)}"' for t in tags if t) + "]",
+        *plan_fm_lines(vp),
         "generated: true",
         f"engine: {vp.get('engine') or 'assistant'}",
         "---",

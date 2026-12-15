@@ -3,11 +3,17 @@ import { getCollection } from 'astro:content';
 import Base from '../../layouts/Base.astro';
 import PageHeader from '../../components/PageHeader.astro';
 import { u } from '../../lib/base';
-import { fmtDate, weekdayCN } from '../../lib/format';
+import { fmtDate, weekdayCN, fmtPct } from '../../lib/format';
+import { shChangePct } from '../../lib/data';
 
 const reviews = (await getCollection('reviews')).sort(
   (a, b) => b.data.date.valueOf() - a.data.date.valueOf(),
 );
+
+// 标签统计
+const tagCounts = new Map<string, number>();
+for (const r of reviews) for (const t of r.data.tags) tagCounts.set(t, (tagCounts.get(t) || 0) + 1);
+const allTags = [...tagCounts.entries()].sort((a, b) => b[1] - a[1]);
 
 const byMonth = reviews.reduce<Record<string, typeof reviews>>((acc, r) => {
   const key = `${r.data.date.getFullYear()}-${String(r.data.date.getMonth() + 1).padStart(2, '0')}`;
@@ -15,35 +21,126 @@ const byMonth = reviews.reduce<Record<string, typeof reviews>>((acc, r) => {
   return acc;
 }, {});
 const months = Object.keys(byMonth).sort((a, b) => (a < b ? 1 : -1));
+
+// 涨跌日历：按月历格子展示复盘日上证涨跌（回填序列，无数据空格）
+const reviewByDate = new Map(reviews.map((r) => [fmtDate(r.data.date), r]));
+function calendarCells(monthKey: string) {
+  const [y, m] = monthKey.split('-').map(Number);
+  const first = new Date(y, m - 1, 1);
+  const daysInMonth = new Date(y, m, 0).getDate();
+  const lead = (first.getDay() + 6) % 7; // 周一为首列
+  const cells: ({ date: string; day: number; pct?: number; slug?: string } | null)[] = [];
+  for (let i = 0; i < lead; i++) cells.push(null);
+  for (let d = 1; d <= daysInMonth; d++) {
+    const date = `${monthKey}-${String(d).padStart(2, '0')}`;
+    const r = reviewByDate.get(date);
+    cells.push({ date, day: d, pct: shChangePct(date), slug: r?.id });
+  }
+  return cells;
+}
+function cellBg(pct?: number): string {
+  if (pct === undefined) return 'rgba(148,163,184,0.06)';
+  const a = 0.15 + Math.min(Math.abs(pct), 3) / 3 * 0.6;
+  return pct > 0 ? `rgba(242,56,90,${a.toFixed(2)})` : pct < 0 ? `rgba(18,185,129,${a.toFixed(2)})` : 'rgba(148,163,184,0.18)';
+}
 ---
 
 <Base title="复盘归档 · 环球复盘站">
   <div class="mx-auto max-w-5xl px-4 py-8">
     <PageHeader
       title="复盘归档"
-      subtitle="每个交易日一篇，按 11 个模块结构化记录：市场表现 / 主线 / 资金面 / 消息面 / 预案 / 标的 / 战绩。"
+      subtitle="每个交易日一篇。可按关键词搜索、按标签筛选；下方日历按上证涨跌着色（红涨绿跌），点击日期直达当日复盘。"
       right={`共 ${reviews.length} 篇`}
     />
 
-    {
-      reviews.length === 0 && (
-        <section class="panel-pad">
-          <p class="text-[14px] leading-7 text-slate-300">
-            暂无复盘。新建 <code class="text-gold">src/content/reviews/YYYY-MM-DD.mdx</code> 即可。
-          </p>
-        </section>
-      )
-    }
+    <!-- 搜索 + 标签筛选 -->
+    <section class="panel-pad mb-6">
+      <div class="flex flex-wrap items-center gap-3">
+        <input
+          id="review-search"
+          type="search"
+          placeholder="搜索标题 / 摘要 / 标签…"
+          class="min-w-[220px] flex-1 rounded-xl2 border border-line bg-surface-2 px-3 py-2 text-sm text-slate-100 placeholder:text-muted focus:border-accent/60 focus:outline-none"
+        />
+        <span id="review-count" class="label"></span>
+        <button id="review-clear" class="chip hidden hover:border-accent/60">清除筛选</button>
+      </div>
+      <div class="mt-3 flex flex-wrap gap-1.5" id="tag-bar">
+        {
+          allTags.map(([t, n]) => (
+            <button class="chip tag-btn hover:border-accent/60" data-tag={t}>
+              #{t} <span class="num text-muted">{n}</span>
+            </button>
+          ))
+        }
+      </div>
+    </section>
+
+    <!-- 涨跌日历热力图 -->
+    <section class="panel-pad mb-8">
+      <div class="sec-head">
+        <span class="bar"></span>
+        <span class="title">涨跌日历 · 上证指数</span>
+        <span class="meta">颜色深浅表涨跌幅 · 空格为无复盘/无盘面数据</span>
+      </div>
+      <div class="mt-4 grid gap-6 md:grid-cols-2">
+        {
+          months.map((mk) => (
+            <div>
+              <div class="mb-2 text-[13px] font-semibold text-slate-300">
+                {mk.replace('-', ' 年 ')} 月
+              </div>
+              <div class="grid grid-cols-7 gap-1 text-center text-[10px] text-muted">
+                {['一', '二', '三', '四', '五', '六', '日'].map((w) => (
+                  <div class="py-0.5">{w}</div>
+                ))}
+                {calendarCells(mk).map((c) =>
+                  c === null ? (
+                    <div />
+                  ) : c.slug ? (
+                    <a
+                      href={u(`/reviews/${c.slug}`)}
+                      class="rounded-md border border-line/40 px-0.5 py-1.5 transition-transform hover:scale-105"
+                      style={`background:${cellBg(c.pct)}`}
+                      title={`${c.date}${c.pct !== undefined ? ` 上证 ${fmtPct(c.pct)}` : '（无盘面数据）'}`}
+                    >
+                      <div class="num text-[11px] font-medium text-slate-100">{c.day}</div>
+                      <div class="num text-[9px] leading-3 text-slate-200/90">
+                        {c.pct !== undefined ? fmtPct(c.pct, 1) : '·'}
+                      </div>
+                    </a>
+                  ) : (
+                    <div class="rounded-md px-0.5 py-1.5" style={`background:${cellBg(undefined)}`}>
+                      <div class="num text-[11px] text-muted/60">{c.day}</div>
+                      <div class="text-[9px] leading-3 text-muted/40">·</div>
+                    </div>
+                  ),
+                )}
+              </div>
+            </div>
+          ))
+        }
+      </div>
+      <p class="mt-3 text-[12px] leading-5 text-muted">
+        涨跌幅由脚本从复盘正文盘面表格回填；休市/周末篇无盘面表，格子只标日期不着色。
+      </p>
+    </section>
+
+    <p id="review-empty" class="note-info mb-6 hidden text-center">
+      没有符合条件的复盘，换个关键词或清除筛选试试。
+    </p>
 
     {
       months.map((m) => (
-        <section class="mb-8">
-          <h2 class="mb-3 text-sm font-semibold text-slate-300">
-            {m.replace('-', ' 年 ')} 月
-          </h2>
+        <section class="review-month mb-8" data-month={m}>
+          <h2 class="mb-3 text-sm font-semibold text-slate-300">{m.replace('-', ' 年 ')} 月</h2>
           <ul class="space-y-3">
             {byMonth[m].map((r) => (
-              <li>
+              <li
+                class="review-item"
+                data-tags={r.data.tags.join(' ')}
+                data-search={`${r.data.title} ${r.data.summary} ${r.data.tags.join(' ')} ${fmtDate(r.data.date)}`.toLowerCase()}
+              >
                 <a href={u(`/reviews/${r.id}`)} class="panel block p-4 hover:border-accent/60">
                   <div class="flex flex-wrap items-center gap-2">
                     <span class="label">
@@ -51,6 +148,23 @@ const months = Object.keys(byMonth).sort((a, b) => (a < b ? 1 : -1));
                     </span>
                     <span class="chip">{r.data.batch}</span>
                     {r.data.sample && <span class="chip border-gold/40 bg-gold/10 text-gold">示例</span>}
+                    {r.data.tags.map((t) => (
+                      <span class="chip">#{t}</span>
+                    ))}
+                    {shChangePct(fmtDate(r.data.date)) !== undefined && (
+                      <span
+                        class:list={[
+                          'chip num ml-auto',
+                          (shChangePct(fmtDate(r.data.date)) ?? 0) > 0
+                            ? 'chip-up'
+                            : (shChangePct(fmtDate(r.data.date)) ?? 0) < 0
+                              ? 'chip-down'
+                              : 'chip-flat',
+                        ]}
+                      >
+                        上证 {fmtPct(shChangePct(fmtDate(r.data.date)))}
+                      </span>
+                    )}
                   </div>
                   <div class="mt-2 text-[15px] font-medium leading-7 text-slate-100">{r.data.title}</div>
                   <p class="mt-1.5 text-[13px] leading-6 text-muted">{r.data.summary}</p>
@@ -62,4 +176,61 @@ const months = Object.keys(byMonth).sort((a, b) => (a < b ? 1 : -1));
       ))
     }
   </div>
+
+  <script>
+    (() => {
+      const input = document.getElementById('review-search');
+      const count = document.getElementById('review-count');
+      const clearBtn = document.getElementById('review-clear');
+      const empty = document.getElementById('review-empty');
+      const tagBtns = [...document.querySelectorAll('.tag-btn')];
+      const items = [...document.querySelectorAll('.review-item')];
+      const monthSecs = [...document.querySelectorAll('.review-month')];
+      let activeTag = '';
+
+      const params = new URLSearchParams(location.search);
+      if (params.get('tag')) activeTag = params.get('tag');
+      if (params.get('q') && input) input.value = params.get('q');
+
+      function paint() {
+        const q = (input?.value || '').trim().toLowerCase();
+        let shown = 0;
+        for (const li of items) {
+          const okTag = !activeTag || (li.getAttribute('data-tags') || '').split(' ').includes(activeTag);
+          const okQ = !q || (li.getAttribute('data-search') || '').includes(q);
+          const show = okTag && okQ;
+          li.style.display = show ? '' : 'none';
+          if (show) shown++;
+        }
+        for (const sec of monthSecs) {
+          const any = [...sec.querySelectorAll('.review-item')].some((li) => li.style.display !== 'none');
+          sec.style.display = any ? '' : 'none';
+        }
+        for (const b of tagBtns) {
+          const on = b.getAttribute('data-tag') === activeTag;
+          b.classList.toggle('ring-1', on);
+          b.classList.toggle('ring-accent', on);
+          b.classList.toggle('text-accent', on);
+        }
+        if (count) count.textContent = `显示 ${shown} / ${items.length} 篇`;
+        if (empty) empty.classList.toggle('hidden', shown > 0);
+        if (clearBtn) clearBtn.classList.toggle('hidden', !activeTag && !q);
+      }
+
+      input?.addEventListener('input', paint);
+      for (const b of tagBtns) {
+        b.addEventListener('click', () => {
+          const t = b.getAttribute('data-tag') || '';
+          activeTag = activeTag === t ? '' : t;
+          paint();
+        });
+      }
+      clearBtn?.addEventListener('click', () => {
+        activeTag = '';
+        if (input) input.value = '';
+        paint();
+      });
+      paint();
+    })();
+  </script>
 </Base>

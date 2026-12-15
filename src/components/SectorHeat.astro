@@ -1,0 +1,50 @@
+---
+/** 板块涨跌热力块：色块深浅表涨跌幅（红涨绿跌） */
+import { ashare as currentAshare, type Ashare } from '../lib/data';
+import { fmtPct } from '../lib/format';
+
+interface Props {
+  data?: Ashare;
+  title?: string;
+}
+const { data, title = '板块热力' } = Astro.props;
+const d = data ?? currentAshare;
+const sectors = [...(d.sectors || [])].sort((a, b) => b.changePct - a.changePct);
+const maxAbs = Math.max(0.5, ...sectors.map((s) => Math.abs(s.changePct || 0)));
+
+function bg(pct: number): string {
+  const a = 0.12 + (Math.min(Math.abs(pct), maxAbs) / maxAbs) * 0.55;
+  return pct > 0
+    ? `rgba(242,56,90,${a.toFixed(2)})`
+    : pct < 0
+      ? `rgba(18,185,129,${a.toFixed(2)})`
+      : 'rgba(148,163,184,0.15)';
+}
+---
+
+<section class="panel-pad">
+  <div class="sec-head">
+    <span class="bar"></span>
+    <span class="title">{title}</span>
+    <span class="meta">{d.batch} · {sectors.length} 个板块</span>
+  </div>
+  {
+    sectors.length === 0 ? (
+      <p class="note-info mt-4">暂无板块数据。</p>
+    ) : (
+      <div class="mt-4 grid grid-cols-2 gap-2 sm:grid-cols-3 lg:grid-cols-4">
+        {sectors.map((s) => (
+          <div
+            class="rounded-xl2 border border-line/50 px-3 py-2.5"
+            style={`background:${bg(s.changePct)}`}
+            title={s.driver || undefined}
+          >
+            <div class="truncate text-[13px] font-medium text-slate-100">{s.name}</div>
+            <div class="num mt-0.5 text-[15px] font-semibold text-white">{fmtPct(s.changePct)}</div>
+          </div>
+        ))}
+      </div>
+    )
+  }
+  <p class="mt-3 text-[12px] leading-5 text-muted">按涨跌幅排序，颜色越深幅度越大；数据为抓取时刻快照。</p>
+</section>

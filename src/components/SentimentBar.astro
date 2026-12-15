@@ -1,12 +1,14 @@
 ---
-import { ashare } from '../lib/data';
+import { ashare as currentAshare, type Ashare } from '../lib/data';
 import { sentimentColor } from '../lib/format';
 
 interface Props {
   compact?: boolean;
+  data?: Ashare;
 }
-const { compact = false } = Astro.props;
+const { compact = false, data } = Astro.props;
 
+const ashare = data ?? currentAshare;
 const s = ashare.sentiment;
 const score = Math.max(0, Math.min(100, s.score ?? 50));
 const color = sentimentColor(score);

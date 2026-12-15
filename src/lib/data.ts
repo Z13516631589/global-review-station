@@ -67,8 +67,10 @@ export interface Ashare {
     limitDown: number;
     total?: number;
   };
+  tradeDay?: string;
   volume: { amount: number; prevAmount: number; changePct: number };
-  margin?: { balance: number; change: number };
+  volumeHistory?: Record<string, number>;
+  margin?: { balance: number; change: number; asOf?: string; stale?: boolean };
   sentiment: {
     score: number;
     label: string;
@@ -91,6 +93,7 @@ export interface DragonRow {
 }
 
 export interface Dragons {
+  tradeDay?: string;
   updatedAt: string;
   batch: string;
   source?: string;
@@ -128,3 +131,67 @@ export const globalSnapshot = globalRaw as unknown as GlobalSnapshot;
 export const ashare = ashareRaw as unknown as Ashare;
 export const dragons = dragonsRaw as unknown as Dragons;
 export const news = newsRaw as unknown as News;
+
+/* ------------------------------------------------------------------ */
+/* 历史归档与回填序列（中改版新增）                                     */
+/* ------------------------------------------------------------------ */
+
+import sentimentHistoryRaw from '../data/sentiment_history.json';
+import indexHistoryRaw from '../data/index_history.json';
+
+export interface DaySnapshot {
+  date: string;
+  archivedAt?: string;
+  ashare?: Ashare & { tradeDay?: string };
+  dragons?: Dragons;
+  news?: News;
+  global?: GlobalSnapshot;
+}
+
+// src/data/history/YYYY-MM-DD.json：由 scripts/archive_snapshot.py 按交易日归档。
+// 复盘详情页按日期取当日快照；没有归档的旧复盘不渲染数据模块，
+// 绝不拿当前快照冒充历史数据。
+const historyModules = import.meta.glob<{ default: DaySnapshot }>('../data/history/*.json', {
+  eager: true,
+});
+const historyByDate = new Map<string, DaySnapshot>();
+for (const [path, mod] of Object.entries(historyModules)) {
+  const m = path.match(/(\d{4}-\d{2}-\d{2})\.json$/);
+  if (m) historyByDate.set(m[1], mod.default);
+}
+
+export function getDaySnapshot(dateStr: string): DaySnapshot | undefined {
+  return historyByDate.get(dateStr);
+}
+export const archivedDates: string[] = [...historyByDate.keys()].sort();
+
+export interface SentimentPoint {
+  date: string;
+  score: number;
+  label: string;
+  batch: string;
+}
+const sentRaw = sentimentHistoryRaw as unknown as {
+  entries: Record<string, { score: number; label: string; batch: string }>;
+};
+export const sentimentHistory: SentimentPoint[] = Object.entries(sentRaw.entries || {})
+  .map(([date, v]) => ({ date, score: v.score, label: v.label, batch: v.batch }))
+  .sort((a, b) => a.date.localeCompare(b.date));
+
+export interface IndexPoint {
+  date: string;
+  close: number;
+  changePct: number;
+}
+const idxRaw = indexHistoryRaw as unknown as {
+  reviewCount: number;
+  indices: Record<string, { code: string; points: IndexPoint[] }>;
+  coverage: Record<string, { parsed: number; total: number; missingDates: string[] }>;
+};
+export const indexHistory = idxRaw.indices || {};
+export const indexCoverage = idxRaw.coverage || {};
+
+/** 某日上证涨跌幅（回填序列），无数据返回 undefined */
+export function shChangePct(dateStr: string): number | undefined {
+  return indexHistory['上证指数']?.points.find((p) => p.date === dateStr)?.changePct;
+}

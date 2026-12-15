@@ -1,16 +1,17 @@
 ---
 import Freshness from './Freshness.astro';
-import { dragons } from '../lib/data';
+import { dragons as currentDragons, type Dragons } from '../lib/data';
 import { fmtPct, fmtNum, dirChip, dirClass, wanToYi } from '../lib/format';
 
 interface Props {
   limit?: number;
   title?: string;
+  data?: Dragons;
 }
-const { limit = 10, title = '资金面 · 龙虎榜' } = Astro.props;
+const { limit = 10, title = '资金面 · 龙虎榜', data } = Astro.props;
 
-const d = dragons;
-const items = d.items.slice(0, limit);
+const d = data ?? currentDragons;
+const items = [...(d.items || [])].sort((a, b) => b.netBuy - a.netBuy).slice(0, limit);
 ---
 
 <section class="panel-pad">

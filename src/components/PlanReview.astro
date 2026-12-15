@@ -1,0 +1,109 @@
+---
+/**
+ * 预案回溯：上一篇复盘的结构化预案 vs 本日实际关键指标。
+ * 只做客观数据对照展示，不自动断言走的是哪个情景、不下命中结论。
+ */
+import { u } from '../lib/base';
+import type { Ashare } from '../lib/data';
+import { fmtNum, fmtPct, dirClass } from '../lib/format';
+
+interface PlanItem {
+  condition: string;
+  action: string;
+}
+interface Props {
+  prevDate?: string;
+  prevSlug?: string;
+  plan?: PlanItem[];
+  actual?: Ashare;
+  actualDate?: string;
+}
+const { prevDate, prevSlug, plan = [], actual, actualDate } = Astro.props;
+const b = actual?.breadth;
+const sh = actual?.indices?.find((i) => i.name === '上证指数');
+const kc = actual?.indices?.find((i) => i.name === '科创50');
+const volHist = actual?.volumeHistory || {};
+const volDays = Object.keys(volHist).sort();
+const fullVol = volDays.length ? volHist[volDays[volDays.length - 1]] : undefined;
+---
+
+<section class="panel-pad">
+  <div class="sec-head">
+    <span class="bar"></span>
+    <span class="title">预案回溯 · 昨日预案 → 今日实际</span>
+    {prevDate && <span class="meta">预案来自 {prevDate} 复盘</span>}
+  </div>
+  {
+    plan.length === 0 ? (
+      <p class="note-info mt-4">
+        上一篇复盘还没有结构化预案（旧复盘的预案写在正文表格里，未做批量改写）。
+        从现在起新生成的复盘会把预案结构化写入 frontmatter，这里将自动出现「预案 vs 实际」对照。
+      </p>
+    ) : (
+      <div class="mt-4 grid gap-4 lg:grid-cols-2">
+        <div>
+          <div class="mb-2 text-[13px] font-semibold text-slate-200">
+            {prevSlug ? (
+              <a class="link" href={u(`/reviews/${prevSlug}`)}>
+                {prevDate} 预案
+              </a>
+            ) : (
+              `${prevDate} 预案`
+            )}
+          </div>
+          <ul class="space-y-2">
+            {plan.map((p) => (
+              <li class="inset p-3 text-[13px] leading-6">
+                <div class="text-slate-200">若 {p.condition}</div>
+                <div class="text-muted">则 {p.action}</div>
+              </li>
+            ))}
+          </ul>
+        </div>
+        <div>
+          <div class="mb-2 text-[13px] font-semibold text-slate-200">
+            {actualDate} 实际关键指标{actual?.batch ? `（${actual.batch}）` : ''}
+          </div>
+          {actual ? (
+            <div class="grid grid-cols-2 gap-2">
+              <div class="stat">
+                <div class="k">上证指数</div>
+                <div class="v" style="font-size:20px">
+                  {sh ? fmtNum(sh.close) : '—'}
+                </div>
+                <div class:list={['sub num', dirClass(sh?.changePct)]}>{fmtPct(sh?.changePct)}</div>
+              </div>
+              <div class="stat">
+                <div class="k">科创50</div>
+                <div class="v" style="font-size:20px">
+                  {kc ? fmtNum(kc.close) : '—'}
+                </div>
+                <div class:list={['sub num', dirClass(kc?.changePct)]}>{fmtPct(kc?.changePct)}</div>
+              </div>
+              <div class="stat">
+                <div class="k">最近全日成交</div>
+                <div class="v" style="font-size:20px">
+                  {fullVol ? fmtNum(fullVol, 0) : '—'}
+                  <span class="text-[13px] font-normal text-muted"> 亿</span>
+                </div>
+                <div class="sub text-muted">{volDays[volDays.length - 1] || ''} 全日口径</div>
+              </div>
+              <div class="stat">
+                <div class="k">涨跌家数 / 涨停跌停</div>
+                <div class="v" style="font-size:20px">
+                  {b ? `${b.up} / ${b.down}` : '—'}
+                </div>
+                <div class="sub text-muted">{b ? `涨停 ${b.limitUp} · 跌停 ${b.limitDown}` : ''}</div>
+              </div>
+            </div>
+          ) : (
+            <p class="note-info">本日数据快照未留存，无法对照。</p>
+          )}
+          <p class="mt-3 text-[12px] leading-5 text-muted">
+            以上仅为客观指标对照，走的是哪个情景由读者自行判断，本站不自动下命中结论。
+          </p>
+        </div>
+      </div>
+    )
+  }
+</section>

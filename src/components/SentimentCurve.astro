@@ -1,0 +1,69 @@
+---
+/** 情绪分历史曲线：数据来自 sentiment_history.json（按日归档，攒数据中） */
+import { sentimentHistory } from '../lib/data';
+import { sentimentColor } from '../lib/format';
+
+const pts = sentimentHistory;
+const W = 720;
+const H = 140;
+const padL = 28;
+const padR = 10;
+const padT = 12;
+const padB = 20;
+const x = (i: number) =>
+  pts.length <= 1 ? padL + (W - padL - padR) / 2 : padL + (i / (pts.length - 1)) * (W - padL - padR);
+const y = (score: number) => padT + (1 - score / 100) * (H - padT - padB);
+const line = pts.map((p, i) => `${x(i).toFixed(1)},${y(p.score).toFixed(1)}`).join(' ');
+const last = pts[pts.length - 1];
+---
+
+<section class="panel-pad">
+  <div class="sec-head">
+    <span class="bar"></span>
+    <span class="title">情绪温度计 · 历史</span>
+    <span class="meta">0 冰点 · 100 过热 · 已归档 {pts.length} 天</span>
+  </div>
+  {
+    pts.length === 0 ? (
+      <p class="note-info mt-4">尚无情绪分归档，抓取数据后自动开始记录。</p>
+    ) : (
+      <>
+        <svg viewBox={`0 0 ${W} ${H}`} class="mt-3 w-full" role="img" aria-label="情绪分历史曲线">
+          {[0, 30, 50, 70, 100].map((g) => (
+            <g>
+              <line x1={padL} x2={W - padR} y1={y(g)} y2={y(g)} stroke="rgba(255,255,255,0.07)" />
+              <text x={padL - 5} y={y(g) + 3} text-anchor="end" font-size="10" fill="#8b95a7">
+                {g}
+              </text>
+            </g>
+          ))}
+          {pts.length > 1 && (
+            <polyline points={line} fill="none" stroke="#5b8cff" stroke-width="2" stroke-linejoin="round" />
+          )}
+          {pts.map((p, i) => (
+            <circle cx={x(i)} cy={y(p.score)} r="3.5" fill={sentimentColor(p.score)}>
+              <title>{`${p.date} 情绪分 ${p.score}（${p.label}，${p.batch}）`}</title>
+            </circle>
+          ))}
+          <text x={x(0)} y={H - 5} text-anchor="middle" font-size="10" fill="#8b95a7">
+            {pts[0].date.slice(5)}
+          </text>
+          {pts.length > 1 && (
+            <text x={x(pts.length - 1)} y={H - 5} text-anchor="end" font-size="10" fill="#8b95a7">
+              {last.date.slice(5)}
+            </text>
+          )}
+        </svg>
+        <p class="mt-2 text-[12px] leading-5 text-muted">
+          最近归档：{last.date} 情绪分{' '}
+          <span class="num font-medium" style={`color:${sentimentColor(last.score)}`}>
+            {last.score}（{last.label}）
+          </span>
+          ，批次「{last.batch}」。
+          {pts.length < 10 &&
+            `目前只有 ${pts.length} 天数据，曲线还在攒数据阶段（每个交易日抓取后自动追加），不做趋势解读。`}
+        </p>
+      </>
+    )
+  }
+</section>

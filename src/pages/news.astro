@@ -3,6 +3,16 @@ import Base from '../layouts/Base.astro';
 import PageHeader from '../components/PageHeader.astro';
 import NewsList from '../components/NewsList.astro';
 import { news } from '../lib/data';
+
+const items = news.items || [];
+const bySentiment = ['利好', '利空', '中性'].map((s) => ({
+  s,
+  n: items.filter((i) => i.sentiment === s).length,
+}));
+const sectorCounts = new Map<string, number>();
+for (const i of items) sectorCounts.set(i.sector, (sectorCounts.get(i.sector) || 0) + 1);
+const topSectors = [...sectorCounts.entries()].sort((a, b) => b[1] - a[1]).slice(0, 6);
+const chipCls = (s: string) => (s === '利好' ? 'chip-up' : s === '利空' ? 'chip-down' : 'chip-flat');
 ---
 
 <Base title="消息面 · 环球复盘站">
@@ -10,8 +20,50 @@ import { news } from '../lib/data';
     <PageHeader
       title="消息面聚合"
       subtitle="抓取公开财经新闻与 RSS，自动打标签（影响板块 / 情绪）并生成一句话影响分析。支持按板块与情绪筛选。"
-      right={`共 ${news.items.length} 条`}
+      right={`共 ${items.length} 条`}
     />
+
+    <!-- 情绪与板块统计小结（首页不展示） -->
+    <section class="panel-pad mb-6">
+      <div class="sec-head">
+        <span class="bar"></span>
+        <span class="title">本批消息结构</span>
+        <span class="meta">{news.batch} · 分析引擎 {news.analyzer || '—'}</span>
+      </div>
+      <div class="mt-4 grid gap-3 sm:grid-cols-3">
+        {
+          bySentiment.map(({ s, n }) => (
+            <div class="stat">
+              <div class="k">
+                <span class:list={[chipCls(s)]}>{s}</span>
+              </div>
+              <div class="v">{n}<span class="text-[14px] font-normal text-muted"> 条</span></div>
+              <div class="bar-track mt-2">
+                <div
+                  class:list={['bar-fill', s === '利好' ? 'bg-up' : s === '利空' ? 'bg-down' : 'bg-flat']}
+                  style={`width:${items.length ? (n / items.length) * 100 : 0}%`}
+                />
+              </div>
+            </div>
+          ))
+        }
+      </div>
+      {
+        topSectors.length > 0 && (
+          <div class="mt-4 flex flex-wrap items-center gap-1.5">
+            <span class="label">涉及板块：</span>
+            {topSectors.map(([sec, n]) => (
+              <span class="chip">
+                {sec} <span class="num text-muted">{n}</span>
+              </span>
+            ))}
+          </div>
+        )
+      }
+      <p class="mt-3 text-[12px] leading-5 text-muted">
+        情绪标签由规则词典或大模型对标题做事实性归纳，仅统计本批抓取样本，不代表市场整体情绪。
+      </p>
+    </section>
 
     <NewsList filterable={true} title="全部消息（可筛选）" />
 
@@ -21,18 +73,17 @@ import { news } from '../lib/data';
         <li>1. 抓取：akshare 新闻/舆情接口 + 可选财经 RSS，得到标题、来源、时间、链接。</li>
         <li>2. 去重：按标题指纹去重，避免同一事件刷屏。</li>
         <li>
-          3. 分析：<strong class="text-slate-200">优先调用大模型</strong>（兼容 OpenAI 的免费额度接口，如 Gemini /
-          DeepSeek / 通义），输出 <code class="text-gold">sentiment</code> /
-          <code class="text-gold">sector</code> / <code class="text-gold">analysis</code>。
+          3. 分析：<strong class="text-slate-200">优先调用大模型</strong>（兼容 OpenAI 的免费额度接口），输出
+          <code class="text-gold">sentiment</code> / <code class="text-gold">sector</code> /
+          <code class="text-gold">analysis</code>。
         </li>
         <li>4. 兜底：模型不可用时自动回退规则词典（关键词加权 → 板块映射 → 模板句），保证永不缺分析。</li>
         <li>
-          5. 约束：prompt 限定为「事件 → 影响板块 / 方向」的事实性归纳，<strong class="text-slate-200">不输出买卖点位、不臆测涨跌结论</strong>。
+          5. 约束：prompt 限定为「事件 → 影响板块 / 方向」的事实性归纳，<strong class="text-slate-200"
+            >不输出买卖点位、不臆测涨跌结论</strong
+          >。
         </li>
       </ol>
-      <p class="mt-3 text-[12px] leading-5 text-muted">
-        当前分析引擎：<span class="chip">{news.analyzer || '—'}</span>
-      </p>
     </section>
   </div>
 </Base>

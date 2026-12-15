@@ -4,15 +4,69 @@ import PageHeader from '../components/PageHeader.astro';
 import GlobalSnapshot from '../components/GlobalSnapshot.astro';
 import MarketTable from '../components/MarketTable.astro';
 import { globalSnapshot, ashare } from '../lib/data';
+import { fmtPct, dirChip } from '../lib/format';
+
+// 差异化信息：全标的涨跌分布 + 领涨/领跌榜（首页不展示）
+const all = globalSnapshot.groups.flatMap((g) => g.items.map((q) => ({ ...q, market: g.market })));
+const ups = all.filter((q) => q.changePct > 0).length;
+const downs = all.filter((q) => q.changePct < 0).length;
+const sorted = [...all].sort((a, b) => b.changePct - a.changePct);
+const topUp = sorted.slice(0, 5);
+const topDown = sorted.slice(-5).reverse();
 ---
 
 <Base title="全球市场 · 环球复盘站">
   <div class="mx-auto max-w-6xl px-4 py-8">
     <PageHeader
       title="全球市场快照"
-      subtitle="美股 / 中概 / 港股·亚太 / 商品·汇率 四组标的，以及 A股主要指数。数据为上一交易日收盘的延迟数据，定时由脚本刷新。"
+      subtitle="美股 / 美股科技 / 亚太 / 韩国芯片 / 中概 / 商品·汇率共六组标的，以及 A股主要指数。数据为上一交易日收盘的延迟数据。"
       right={`更新批次：${globalSnapshot.batch}`}
     />
+
+    <div class="mb-6 grid gap-3 sm:grid-cols-3">
+      <div class="stat">
+        <div class="k">全球标的涨跌分布</div>
+        <div class="v flex items-baseline gap-2">
+          <span class="text-up">{ups} 涨</span>
+          <span class="text-muted">/</span>
+          <span class="text-down">{downs} 跌</span>
+        </div>
+        <div class="sub text-muted">共 {all.length} 个标的（上一交易日收盘）</div>
+        <div class="bar-track mt-2">
+          <div class="bar-fill bg-up" style={`width:${all.length ? (ups / all.length) * 100 : 0}%`}></div>
+        </div>
+      </div>
+      <div class="inset p-4">
+        <div class="mb-2 text-[13px] font-semibold text-up">领涨 TOP5</div>
+        <ul class="space-y-1.5">
+          {
+            topUp.map((q) => (
+              <li class="flex items-center justify-between gap-2 text-sm">
+                <span class="truncate text-slate-300">
+                  {q.name} <span class="text-[11px] text-muted">{q.market}</span>
+                </span>
+                <span class:list={[dirChip(q.changePct), 'num']}>{fmtPct(q.changePct)}</span>
+              </li>
+            ))
+          }
+        </ul>
+      </div>
+      <div class="inset p-4">
+        <div class="mb-2 text-[13px] font-semibold text-down">领跌 TOP5</div>
+        <ul class="space-y-1.5">
+          {
+            topDown.map((q) => (
+              <li class="flex items-center justify-between gap-2 text-sm">
+                <span class="truncate text-slate-300">
+                  {q.name} <span class="text-[11px] text-muted">{q.market}</span>
+                </span>
+                <span class:list={[dirChip(q.changePct), 'num']}>{fmtPct(q.changePct)}</span>
+              </li>
+            ))
+          }
+        </ul>
+      </div>
+    </div>
 
     <GlobalSnapshot />
     <div class="mt-6"><MarketTable /></div>
@@ -23,10 +77,10 @@ import { globalSnapshot, ashare } from '../lib/data';
         <li>· 美股 / 中概：yfinance 日线，取上一交易日收盘价与涨跌幅。</li>
         <li>· 港股 / 亚太：yfinance（^HSI / ^N225 / ^KS11 / ^TWII），失败时回退 Stooq。</li>
         <li>· 商品 / 汇率：黄金、WTI、美元兑人民币、比特币，用于观察风险偏好与流动性环境。</li>
-        <li>· A股：akshare 指数快照与成交额，批次为「A股收盘」。</li>
+        <li>· A股：akshare 指数快照与成交额。</li>
         <li>
           · 当前 A股数据批次：<span class="chip">{ashare.batch}</span>
-          <span class="label ml-2">{ashare.updatedAt}</span>
+          <span class="label ml-2">{ashare.updatedAt?.slice(0, 16).replace('T', ' ')}</span>
         </li>
         <li>· 所有数据均为延迟数据，仅用于复盘记录，不构成投资建议。</li>
       </ul>

@@ -1,7 +1,6 @@
 ---
 import { getCollection, render, type CollectionEntry } from 'astro:content';
 import Base from '../../layouts/Base.astro';
-import PageHeader from '../../components/PageHeader.astro';
 import MarketTable from '../../components/MarketTable.astro';
 import SectorBoard from '../../components/SectorBoard.astro';
 import DragonList from '../../components/DragonList.astro';
@@ -9,72 +8,190 @@ import NewsList from '../../components/NewsList.astro';
 import KeyWatch from '../../components/KeyWatch.astro';
 import Scorecard from '../../components/Scorecard.astro';
 import SentimentBar from '../../components/SentimentBar.astro';
+import PlanReview from '../../components/PlanReview.astro';
+import { getDaySnapshot } from '../../lib/data';
 import { u } from '../../lib/base';
-import { fmtDate, weekdayCN } from '../../lib/format';
+import { fmtDate, weekdayCN, fmtNum, fmtPct, dirClass, sentimentColor } from '../../lib/format';
 
 export async function getStaticPaths() {
-  const reviews = await getCollection('reviews');
-  return reviews.map((entry) => ({
+  const reviews = (await getCollection('reviews')).sort(
+    (a, b) => a.data.date.valueOf() - b.data.date.valueOf(),
+  );
+  return reviews.map((entry, i) => ({
     params: { slug: entry.id },
-    props: { entry },
+    props: {
+      entry,
+      prev: reviews[i - 1] ?? null, // 上一篇（更早）
+      next: reviews[i + 1] ?? null, // 下一篇（更新）
+    },
   }));
 }
 
 interface Props {
   entry: CollectionEntry<'reviews'>;
+  prev: CollectionEntry<'reviews'> | null;
+  next: CollectionEntry<'reviews'> | null;
 }
-const { entry } = Astro.props;
-const { Content } = await render(entry);
+const { entry, prev, next } = Astro.props;
+const { Content, headings } = await render(entry);
 const d = entry.data;
+const dateStr = fmtDate(d.date);
+// 当日归档快照：有则渲染当日数据模块；没有（旧复盘未留存）绝不拿今日数据冒充
+const snap = getDaySnapshot(dateStr);
+const a = snap?.ashare;
+const toc = headings.filter((h) => h.depth === 2);
+const sh = a?.indices?.find((i) => i.name === '上证指数');
+const volHist = a?.volumeHistory || {};
+const volDays = Object.keys(volHist).sort();
+const fullVol = volDays.length ? volHist[volDays[volDays.length - 1]] : undefined;
 ---
 
-<Base title={`${d.title} · 环球复盘站`} description={d.summary}>
+<Base title={`${d.title} · 环球复盘站`} description={d.summary} ogType="article">
   <article class="mx-auto max-w-5xl px-4 py-8">
-    <!-- 1 标题 -->
     <h1 class="text-2xl font-semibold leading-10 tracking-tight text-slate-100 sm:text-3xl">
       {d.title}
     </h1>
 
-    <!-- 2 元信息 -->
     <div class="mt-3 flex flex-wrap items-center gap-2">
-      <span class="chip">{fmtDate(d.date)} {weekdayCN(d.date)}</span>
+      <span class="chip">{dateStr} {weekdayCN(d.date)}</span>
       <span class="chip">{d.batch}</span>
       <span class="chip">作者：{d.author}</span>
       {d.dataUpdatedAt && <span class="chip">数据更新：{d.dataUpdatedAt}</span>}
       {d.sample && <span class="chip border-gold/40 bg-gold/10 text-gold">示例复盘</span>}
-      {d.tags.map((t) => <span class="chip">#{t}</span>)}
+      {
+        d.tags.map((t) => (
+          <a class="chip hover:border-accent/60" href={u(`/reviews?tag=${encodeURIComponent(t)}`)}>
+            #{t}
+          </a>
+        ))
+      }
     </div>
 
-    <!-- 3 摘要 -->
+    <!-- 关键数据卡（当日归档快照） -->
+    {
+      a ? (
+        <section class="panel-pad mt-6">
+          <div class="sec-head">
+            <span class="bar" />
+            <span class="title">当日关键数据</span>
+            <span class="meta">
+              归档快照 · {a.batch} · 抓取于 {a.updatedAt?.slice(0, 16).replace('T', ' ')}
+            </span>
+          </div>
+          <div class="mt-4 grid grid-cols-2 gap-3 lg:grid-cols-4">
+            <div class="stat">
+              <div class="k">上证指数</div>
+              <div class="v">{sh ? fmtNum(sh.close) : '—'}</div>
+              <div class:list={['sub num', dirClass(sh?.changePct)]}>{fmtPct(sh?.changePct)}</div>
+            </div>
+            <div class="stat">
+              <div class="k">两市成交（最近全日）</div>
+              <div class="v">
+                {fullVol ? fmtNum(fullVol, 0) : '—'}
+                <span class="text-[14px] font-normal text-muted"> 亿</span>
+              </div>
+              <div class="sub text-muted">{volDays[volDays.length - 1] || ''} 全日口径</div>
+            </div>
+            <div class="stat">
+              <div class="k">涨跌家数</div>
+              <div class="v flex items-baseline gap-2">
+                <span class="text-up">{a.breadth?.up ?? '—'}</span>
+                <span class="text-muted">/</span>
+                <span class="text-down">{a.breadth?.down ?? '—'}</span>
+              </div>
+              <div class="sub text-muted">
+                涨停 {a.breadth?.limitUp ?? '—'} · 跌停 {a.breadth?.limitDown ?? '—'}
+              </div>
+            </div>
+            <div class="stat">
+              <div class="k">情绪分</div>
+              <div class="v" style={`color:${sentimentColor(a.sentiment?.score ?? 50)}`}>
+                {a.sentiment?.score ?? '—'}
+                <span class="text-[14px] font-normal text-muted"> {a.sentiment?.label ?? ''}</span>
+              </div>
+              <div class="sub text-muted">0 冰点 · 100 过热</div>
+            </div>
+          </div>
+          {a.batch?.includes('盘中') && (
+            <p class="mt-3 text-[12px] leading-5 text-gold/90">
+              注：本日归档为盘中刷新快照，涨跌家数/情绪为抓取时刻盘中值，成交额展示最近全日口径。
+            </p>
+          )}
+        </section>
+      ) : (
+        <p class="note-info mt-6">
+          当日数据快照未留存（归档机制上线前的复盘），本页只展示复盘正文，不以今日数据填充。
+        </p>
+      )
+    }
+
     <section class="panel mt-6 p-5">
       <div class="label">摘要</div>
       <p class="mt-2 text-[15px] leading-8 text-slate-200">{d.summary}</p>
     </section>
 
-    <!-- 复盘正文（人工撰写的客观观点） -->
+    {
+      toc.length > 1 && (
+        <nav class="panel-pad mt-6" aria-label="本文目录">
+          <div class="label mb-2">目录</div>
+          <ol class="grid gap-1.5 sm:grid-cols-2">
+            {toc.map((h) => (
+              <li>
+                <a class="link text-[13px]" href={`#${h.slug}`}>
+                  {h.text}
+                </a>
+              </li>
+            ))}
+          </ol>
+        </nav>
+      )
+    }
+
     <section class="panel mt-6 p-5 sm:p-7">
       <div class="prose-review">
         <Content />
       </div>
     </section>
 
-    <!-- 4 市场表现 -->
-    <div class="mt-6"><MarketTable /></div>
-
-    <div class="mt-6 grid gap-6 lg:grid-cols-2">
-      <!-- 5 主线板块 -->
-      <SectorBoard />
-      <!-- 情绪分 -->
-      <SentimentBar />
+    <!-- 预案回溯：上一篇预案 vs 本日实际 -->
+    <div class="mt-6">
+      <PlanReview
+        prevDate={prev ? fmtDate(prev.data.date) : undefined}
+        prevSlug={prev?.id}
+        plan={prev?.data.plan}
+        actual={a}
+        actualDate={dateStr}
+      />
     </div>
 
-    <!-- 6 资金面 -->
-    <div class="mt-6"><DragonList /></div>
+    {
+      snap && (
+        <>
+          {a && (
+            <div class="mt-6">
+              <MarketTable data={a} title={`市场表现 · A股（${dateStr}）`} />
+            </div>
+          )}
+          {a && (
+            <div class="mt-6 grid gap-6 lg:grid-cols-2">
+              <SectorBoard data={a} />
+              <SentimentBar data={a} />
+            </div>
+          )}
+          {snap.dragons && (
+            <div class="mt-6">
+              <DragonList data={snap.dragons} title={`资金面 · 龙虎榜（${dateStr}）`} />
+            </div>
+          )}
+          {snap.news && (
+            <div class="mt-6">
+              <NewsList data={snap.news} limit={6} title={`消息面摘要（${dateStr} 归档）`} />
+            </div>
+          )}
+        </>
+      )
+    }
 
-    <!-- 7 消息面摘要 -->
-    <div class="mt-6"><NewsList limit={6} title="消息面摘要 · 最新 6 条" /></div>
-
-    <!-- 8 明日预案 -->
     {
       d.plan.length > 0 && (
         <section class="panel-pad mt-6">
@@ -89,18 +206,15 @@ const d = entry.data;
           </ul>
           <p class="mt-4 text-[12px] leading-5 text-muted">
             预案为客观条件分支记录，用于约束执行、避免临盘随意决策，不构成投资建议。
+            下一篇复盘页将自动对照本预案与实际指标。
           </p>
         </section>
       )
     }
 
-    <!-- 9 标的观察 -->
     {d.picks.length > 0 && <div class="mt-6"><KeyWatch picks={d.picks} /></div>}
-
-    <!-- 10 历史战绩 -->
     {d.record && <div class="mt-6"><Scorecard record={d.record} /></div>}
 
-    <!-- 11 免责声明 -->
     <section class="mt-6 rounded-xl2 border border-ink-400 bg-ink-700/50 p-4">
       <p class="text-[12px] leading-6 text-muted">
         <strong class="text-slate-300">免责声明：</strong>
@@ -109,9 +223,31 @@ const d = entry.data;
       </p>
     </section>
 
-    <div class="mt-8 flex items-center justify-between">
-      <a href={u("/reviews")} class="link text-sm">← 返回复盘归档</a>
-      <a href={u("/")} class="link text-sm">回到首页 →</a>
+    <nav class="mt-8 grid gap-3 sm:grid-cols-2" aria-label="上一篇下一篇">
+      {
+        prev ? (
+          <a href={u(`/reviews/${prev.id}`)} class="panel lift block p-4">
+            <div class="label">← 上一篇 · {fmtDate(prev.data.date)}</div>
+            <div class="mt-1.5 text-[14px] font-medium leading-6 text-slate-100">{prev.data.title}</div>
+          </a>
+        ) : (
+          <span class="panel block p-4 text-[13px] text-muted">已是最早一篇</span>
+        )
+      }
+      {
+        next ? (
+          <a href={u(`/reviews/${next.id}`)} class="panel lift block p-4 text-right">
+            <div class="label">下一篇 · {fmtDate(next.data.date)} →</div>
+            <div class="mt-1.5 text-[14px] font-medium leading-6 text-slate-100">{next.data.title}</div>
+          </a>
+        ) : (
+          <span class="panel block p-4 text-right text-[13px] text-muted">已是最新一篇</span>
+        )
+      }
+    </nav>
+    <div class="mt-4 flex items-center justify-between">
+      <a href={u('/reviews')} class="link text-sm">← 返回复盘归档</a>
+      <a href={u('/')} class="link text-sm">回到首页 →</a>
     </div>
   </article>
 </Base>

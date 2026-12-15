@@ -43,6 +43,9 @@ def run(name: str, limit: int, extra: list[str]) -> int:
 def main() -> int:
     extra = sys.argv[1:]
     codes = [(s, run(s, limit, extra)) for s, limit in SCRIPTS]
+    # 抓取结束后把当日快照按交易日归档（history/ + 情绪历史），
+    # 供复盘详情页绑定当日数据；归档失败不影响数据本身。
+    codes.append(("archive_snapshot.py", run("archive_snapshot.py", 60, [])))
     failed = [s for s, c in codes if c != 0]
     print("\n=== 汇总 ===", flush=True)
     for s, c in codes:

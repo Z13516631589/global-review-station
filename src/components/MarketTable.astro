@@ -1,9 +1,12 @@
 ---
 import Freshness from './Freshness.astro';
-import { ashare } from '../lib/data';
+import { ashare as currentAshare, type Ashare } from '../lib/data';
+
+interface Props { data?: Ashare; title?: string }
+const { data, title = '市场表现 · A股' } = Astro.props;
 import { fmtNum, fmtPct, fmtSigned, dirClass, dirChip } from '../lib/format';
 
-const d = ashare;
+const d = data ?? currentAshare;
 const b = d.breadth;
 const totalBreadth = (b.up ?? 0) + (b.down ?? 0);
 const upRatio = totalBreadth > 0 ? (b.up / totalBreadth) * 100 : 0;
@@ -12,7 +15,7 @@ const upRatio = totalBreadth > 0 ? (b.up / totalBreadth) * 100 : 0;
 <section class="panel-pad">
   <div class="sec-head">
     <span class="bar"></span>
-    <span class="title">市场表现 · A股</span>
+    <span class="title">{title}</span>
     <span class="meta flex items-center gap-2">
       <span class="chip">{d.batch}</span>
       <span class="label">抓取于 <Freshness iso={d.updatedAt} /></span>
@@ -116,7 +119,7 @@ const upRatio = totalBreadth > 0 ? (b.up / totalBreadth) * 100 : 0;
           <>
             <div class="v">{fmtNum(d.volume.amount, 0)} <span class="text-[14px] font-normal text-muted">亿</span></div>
             <div class:list={['sub', dirClass(d.volume.changePct)]}>
-              环比 {fmtPct(d.volume.changePct)}
+              {d.batch?.includes('盘中') ? '盘中累计，非全日口径' : `环比 ${fmtPct(d.volume.changePct)}`}
             </div>
           </>
         ) : (

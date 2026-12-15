@@ -1,13 +1,15 @@
 ---
 import Freshness from './Freshness.astro';
-import { news } from '../lib/data';
+import { news as currentNews, type News } from '../lib/data';
 
 interface Props {
   limit?: number;
   filterable?: boolean;
   title?: string;
+  data?: News;
 }
-const { limit, filterable = false, title = '消息面摘要' } = Astro.props;
+const { limit, filterable = false, title = '消息面摘要', data } = Astro.props;
+const news = data ?? currentNews;
 
 const items = limit ? news.items.slice(0, limit) : news.items;
 const sectors = Array.from(new Set(items.map((i) => i.sector).filter(Boolean)));
