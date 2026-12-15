@@ -203,13 +203,13 @@ def _indices_from_em(df):
 
 def fetch_indices(ak):
     # 1) 新浪（国内网络可用）
-    df, _ = call_first(ak, ["stock_zh_index_spot_sina"])
+    df, _ = call_first(ak, ["index_zh_spot_sina"])
     if df is not None:
         out = _indices_from_sina(df)
         if out:
             return out
     # 2) 东方财富
-    df, _ = call_first(ak, ["stock_zh_index_spot_em"], symbol="沪深重要指数")
+    df, _ = call_first(ak, ["index_zh_spot_em"], symbol="沪深重要指数")
     if df is not None:
         out = _indices_from_em(df)
         if out:
@@ -219,7 +219,7 @@ def fetch_indices(ak):
 
 def fetch_market_amount(ak):
     """两市成交额（亿元）= 上证 + 深证成指。"""
-    df, _ = call_first(ak, ["stock_zh_index_spot_sina"])
+    df, _ = call_first(ak, ["index_zh_spot_sina"])
     if df is None:
         return None
     code_col = find_col(df, ["代码"])
@@ -527,7 +527,7 @@ def _sina_lhb_reasons(ak, day: str, full: bool = False):
 
 
 def fetch_fund_rank(ak):
-    df, _ = call_first(ak, ["stock_individual_fund_flow_rank"], indicator="今日")
+    df, _ = call_first(ak, ["stock_fund_flow_individual_rank_em"], indicator="今日")
     if df is None:
         return [], []
     code_col = find_col(df, ["代码"])

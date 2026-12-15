@@ -138,9 +138,9 @@ def rule_analyze(title: str) -> dict:
 # --------------------------------------------------------------------------
 def fetch_from_akshare(ak, limit: int):
     candidates = [
-        ("stock_info_global_cls", {"symbol": "全部"}),
-        ("stock_info_global_em", {}),
-        ("stock_info_cjzc_em", {}),
+        ("stock_news_global_cls", {"symbol": "全部"}),
+        ("stock_news_global_em", {}),
+        ("stock_news_cjzc_em", {}),
         ("stock_news_em", {}),
     ]
     raw = []

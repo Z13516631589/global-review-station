@@ -245,7 +245,7 @@ def fetch_sina_us(ak, symbol: str):
         return None
 
     def _call():
-        return ak.index_us_stock_sina(symbol=code)
+        return ak.index_us_daily_sina(symbol=code)
 
     df = retry_call(_call, times=2, delay=1.0, label=f"sina_us {code}")
     if df is None or len(df) < 2:
@@ -268,7 +268,7 @@ def fetch_sina_hk(ak, symbol: str, name: str):
         return None
 
     def _call():
-        return ak.stock_hk_index_spot_sina()
+        return ak.index_hk_spot_sina()
 
     df = retry_call(_call, times=2, delay=1.0, label="sina_hk")
     if df is None or len(df) == 0:
