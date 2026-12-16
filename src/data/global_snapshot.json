@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-16T12:50:59+08:00",
-  "batch": "A股盘后",
+  "updatedAt": "2026-12-16T13:02:15+08:00",
+  "batch": "A股收盘",
   "source": "sina_us+yfinance",
   "stale": false,
   "note": "注意：有 4 个标的数据日期早于最近交易日（美股/中概 2026-12-15、亚太 2026-12-15），各数据源当日 K 线尚未更新，已压下涨跌幅、仅保留价格，页面已标注具体日期。",
@@ -105,8 +105,8 @@
         {
           "symbol": "^N225",
           "name": "日经225",
-          "price": 58083.3516,
-          "change": -600.207,
+          "price": 58153.4492,
+          "change": -530.1094,
           "changePct": null,
           "asOf": "2026-12-16",
           "stale": true
@@ -114,8 +114,8 @@
         {
           "symbol": "^KS11",
           "name": "韩国综合",
-          "price": 5043.0498,
-          "change": -88.1904,
+          "price": 5042.3999,
+          "change": -88.8403,
           "changePct": null,
           "asOf": "2026-12-16",
           "stale": true
@@ -123,8 +123,8 @@
         {
           "symbol": "^TWII",
           "name": "台湾加权",
-          "price": 36797.1602,
-          "change": -231.0117,
+          "price": 36798.1602,
+          "change": -230.0117,
           "changePct": null,
           "asOf": "2026-12-16",
           "stale": true
@@ -146,9 +146,9 @@
         {
           "symbol": "000660.KS",
           "name": "SK海力士",
-          "price": 1181000.0,
-          "change": 26000.0,
-          "changePct": 2.25,
+          "price": 1180000.0,
+          "change": 25000.0,
+          "changePct": 2.16,
           "asOf": "2026-12-16"
         }
       ]
@@ -174,17 +174,17 @@
         {
           "symbol": "GC=F",
           "name": "COMEX黄金",
-          "price": 3707.1001,
-          "change": 17.5,
-          "changePct": 0.47,
+          "price": 3738.1001,
+          "change": 48.5,
+          "changePct": 1.31,
           "asOf": "2026-12-15"
         },
         {
           "symbol": "CL=F",
           "name": "WTI原油",
-          "price": 76.63,
-          "change": -0.89,
-          "changePct": -1.15,
+          "price": 76.08,
+          "change": -1.44,
+          "changePct": -1.86,
           "asOf": "2026-12-15"
         },
         {
@@ -198,9 +198,9 @@
         {
           "symbol": "BTC-USD",
           "name": "比特币",
-          "price": 44913.7109,
-          "change": -782.9297,
-          "changePct": -1.71,
+          "price": 45163.9883,
+          "change": -532.6523,
+          "changePct": -1.17,
           "asOf": "2026-12-16"
         }
       ]

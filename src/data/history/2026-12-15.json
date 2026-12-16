@@ -1,9 +1,9 @@
 {
   "date": "2026-12-15",
-  "archivedAt": "2026-12-16T12:50:59+08:00",
+  "archivedAt": "2026-12-16T13:02:16+08:00",
   "ashare": {
-    "updatedAt": "2026-12-16T12:50:27+08:00",
-    "batch": "A股盘后",
+    "updatedAt": "2026-12-16T13:01:40+08:00",
+    "batch": "A股收盘",
     "source": "akshare",
     "stale": false,
     "note": "延迟数据，来自公开免费数据源（新浪财经 / 东方财富），仅用于复盘记录。",
@@ -12,46 +12,46 @@
       {
         "code": "000001",
         "name": "上证指数",
-        "close": 3632.17,
-        "change": 4.6,
-        "changePct": 0.13,
-        "amount": 4225.97,
+        "close": 3631.59,
+        "change": 4.03,
+        "changePct": 0.11,
+        "amount": 4318.58,
         "amplitude": 0.89
       },
       {
         "code": "399001",
         "name": "深证成指",
-        "close": 10856.52,
-        "change": 84.65,
-        "changePct": 0.79,
-        "amount": 4806.26,
+        "close": 10867.17,
+        "change": 95.3,
+        "changePct": 0.89,
+        "amount": 4912.65,
         "amplitude": 2.12
       },
       {
         "code": "399006",
         "name": "创业板指",
-        "close": 2371.7,
-        "change": 42.54,
-        "changePct": 1.83,
-        "amount": 2187.35,
+        "close": 2375.7,
+        "change": 46.54,
+        "changePct": 2.0,
+        "amount": 2239.36,
         "amplitude": 3.79
       },
       {
         "code": "000300",
         "name": "沪深300",
-        "close": 4003.67,
-        "change": 12.34,
-        "changePct": 0.31,
-        "amount": 2437.9,
+        "close": 4005.68,
+        "change": 14.35,
+        "changePct": 0.36,
+        "amount": 2512.37,
         "amplitude": 1.19
       },
       {
         "code": "000688",
         "name": "科创50",
-        "close": 1361.67,
-        "change": 17.86,
-        "changePct": 1.33,
-        "amount": 595.99,
+        "close": 1357.61,
+        "change": 13.8,
+        "changePct": 1.03,
+        "amount": 612.45,
         "amplitude": 3.75
       }
     ],
@@ -64,9 +64,9 @@
       "total": 5217
     },
     "volume": {
-      "amount": 9032.23,
+      "amount": 9243.35,
       "prevAmount": 14895.47,
-      "changePct": -39.36
+      "changePct": -37.95
     },
     "volumeHistory": {
       "20261119": 13051.47,
@@ -102,13 +102,13 @@
       "drivers": [
         "涨跌家数 2078 / 2982，上涨占比 41.1%",
         "涨停 29 家、跌停 21 家",
-        "两市成交 9032 亿，环比 -39.36%"
+        "两市成交 9243 亿，环比 -37.95%"
       ]
     },
     "sectors": [
       {
         "name": "次新股",
-        "changePct": 2.21,
+        "changePct": 2.04,
         "direction": "up",
         "driver": "",
         "leading": [
@@ -117,7 +117,7 @@
       },
       {
         "name": "摩托车",
-        "changePct": 1.92,
+        "changePct": 1.98,
         "direction": "up",
         "driver": "",
         "leading": [
@@ -125,17 +125,8 @@
         ]
       },
       {
-        "name": "电子器件",
-        "changePct": 1.48,
-        "direction": "up",
-        "driver": "",
-        "leading": [
-          "sz000068"
-        ]
-      },
-      {
         "name": "机械行业",
-        "changePct": 1.47,
+        "changePct": 1.63,
         "direction": "up",
         "driver": "",
         "leading": [
@@ -143,8 +134,26 @@
         ]
       },
       {
+        "name": "电子器件",
+        "changePct": 1.35,
+        "direction": "up",
+        "driver": "",
+        "leading": [
+          "sz000068"
+        ]
+      },
+      {
+        "name": "玻璃行业",
+        "changePct": 1.1,
+        "direction": "up",
+        "driver": "",
+        "leading": [
+          "sz300395"
+        ]
+      },
+      {
         "name": "煤炭行业",
-        "changePct": 1.29,
+        "changePct": 1.03,
         "direction": "up",
         "driver": "",
         "leading": [
@@ -152,17 +161,8 @@
         ]
       },
       {
-        "name": "仪器仪表",
-        "changePct": 1.03,
-        "direction": "up",
-        "driver": "",
-        "leading": [
-          "sz000676"
-        ]
-      },
-      {
         "name": "金融行业",
-        "changePct": -0.28,
+        "changePct": -0.19,
         "direction": "down",
         "driver": "",
         "leading": [
@@ -170,30 +170,21 @@
         ]
       },
       {
-        "name": "船舶制造",
-        "changePct": -0.26,
+        "name": "塑料制品",
+        "changePct": -0.13,
         "direction": "down",
         "driver": "",
         "leading": [
-          "sz300008"
+          "sz002641"
         ]
       },
       {
-        "name": "综合行业",
-        "changePct": -0.26,
+        "name": "家具行业",
+        "changePct": -0.08,
         "direction": "down",
         "driver": "",
         "leading": [
-          "sh600256"
-        ]
-      },
-      {
-        "name": "医疗器械",
-        "changePct": -0.22,
-        "direction": "down",
-        "driver": "",
-        "leading": [
-          "sz002432"
+          "sz002240"
         ]
       },
       {
@@ -207,11 +198,20 @@
       },
       {
         "name": "水泥行业",
-        "changePct": -0.04,
+        "changePct": -0.03,
         "direction": "down",
         "driver": "",
         "leading": [
           "sz000546"
+        ]
+      },
+      {
+        "name": "造纸行业",
+        "changePct": -0.02,
+        "direction": "down",
+        "driver": "",
+        "leading": [
+          "sh600103"
         ]
       }
     ],
@@ -229,8 +229,8 @@
     }
   },
   "dragons": {
-    "updatedAt": "2026-12-16T12:50:38+08:00",
-    "batch": "A股盘后",
+    "updatedAt": "2026-12-16T13:01:52+08:00",
+    "batch": "A股收盘",
     "source": "akshare",
     "stale": false,
     "note": "延迟数据，龙虎榜为收盘后披露口径。",
@@ -361,13 +361,33 @@
     "topOutflow": []
   },
   "news": {
-    "updatedAt": "2026-12-16T12:50:08+08:00",
-    "batch": "A股盘后",
+    "updatedAt": "2026-12-16T13:01:23+08:00",
+    "batch": "A股收盘",
     "source": "akshare+rss",
     "analyzer": "rules",
     "stale": false,
     "note": "影响分析由大模型或规则词典自动生成，仅做事实性归纳，不构成投资建议。",
     "items": [
+      {
+        "id": "3f502971731f",
+        "title": "超声电子：公司覆铜板产品订单充足 生产经营及交付情况正常",
+        "source": "akshare",
+        "time": "2026-12-16 12:56",
+        "url": "",
+        "sentiment": "中性",
+        "sector": "商品",
+        "analysis": "该消息指向商品板块，事件本身对相关标的的影响方向中性，可观察其成交与价格反应是否延续。"
+      },
+      {
+        "id": "acec4e232461",
+        "title": "安徽16市启动低温雨雪冰冻灾害四级响应 岳西县发布暴雪红色预警",
+        "source": "akshare",
+        "time": "2026-12-16 12:51",
+        "url": "",
+        "sentiment": "中性",
+        "sector": "宏观",
+        "analysis": "该消息指向宏观板块，事件本身对相关标的的影响方向中性，可观察其成交与价格反应是否延续。"
+      },
       {
         "id": "5d5526c745f6",
         "title": "我国设置国家高原病医学中心",
@@ -517,42 +537,12 @@
         "sentiment": "中性",
         "sector": "宏观",
         "analysis": "该消息指向宏观板块，事件本身对相关标的的影响方向中性，可观察其成交与价格反应是否延续。"
-      },
-      {
-        "id": "9a6458d9c7b2",
-        "title": "公募基金延续发行热潮 本周47只新基开启认购",
-        "source": "akshare",
-        "time": "2026-12-16 11:48",
-        "url": "",
-        "sentiment": "中性",
-        "sector": "宏观",
-        "analysis": "该消息指向宏观板块，事件本身对相关标的的影响方向中性，可观察其成交与价格反应是否延续。"
-      },
-      {
-        "id": "3801ffd1f5a9",
-        "title": "我国成功发射中国移动03星、泰景六号卫星",
-        "source": "akshare",
-        "time": "2026-12-16 11:46",
-        "url": "",
-        "sentiment": "中性",
-        "sector": "宏观",
-        "analysis": "该消息指向宏观板块，事件本身对相关标的的影响方向中性，可观察其成交与价格反应是否延续。"
-      },
-      {
-        "id": "5c9341b540c6",
-        "title": "江西抚州发生交通事故致6人死亡 警方公布事故原因",
-        "source": "akshare",
-        "time": "2026-12-16 11:45",
-        "url": "",
-        "sentiment": "中性",
-        "sector": "宏观",
-        "analysis": "该消息指向宏观板块，事件本身对相关标的的影响方向中性，可观察其成交与价格反应是否延续。"
       }
     ]
   },
   "global": {
-    "updatedAt": "2026-12-16T12:50:59+08:00",
-    "batch": "A股盘后",
+    "updatedAt": "2026-12-16T13:02:15+08:00",
+    "batch": "A股收盘",
     "source": "sina_us+yfinance",
     "stale": false,
     "note": "注意：有 4 个标的数据日期早于最近交易日（美股/中概 2026-12-15、亚太 2026-12-15），各数据源当日 K 线尚未更新，已压下涨跌幅、仅保留价格，页面已标注具体日期。",
@@ -657,8 +647,8 @@
           {
             "symbol": "^N225",
             "name": "日经225",
-            "price": 58083.3516,
-            "change": -600.207,
+            "price": 58153.4492,
+            "change": -530.1094,
             "changePct": null,
             "asOf": "2026-12-16",
             "stale": true
@@ -666,8 +656,8 @@
           {
             "symbol": "^KS11",
             "name": "韩国综合",
-            "price": 5043.0498,
-            "change": -88.1904,
+            "price": 5042.3999,
+            "change": -88.8403,
             "changePct": null,
             "asOf": "2026-12-16",
             "stale": true
@@ -675,8 +665,8 @@
           {
             "symbol": "^TWII",
             "name": "台湾加权",
-            "price": 36797.1602,
-            "change": -231.0117,
+            "price": 36798.1602,
+            "change": -230.0117,
             "changePct": null,
             "asOf": "2026-12-16",
             "stale": true
@@ -698,9 +688,9 @@
           {
             "symbol": "000660.KS",
             "name": "SK海力士",
-            "price": 1181000.0,
-            "change": 26000.0,
-            "changePct": 2.25,
+            "price": 1180000.0,
+            "change": 25000.0,
+            "changePct": 2.16,
             "asOf": "2026-12-16"
           }
         ]
@@ -726,17 +716,17 @@
           {
             "symbol": "GC=F",
             "name": "COMEX黄金",
-            "price": 3707.1001,
-            "change": 17.5,
-            "changePct": 0.47,
+            "price": 3738.1001,
+            "change": 48.5,
+            "changePct": 1.31,
             "asOf": "2026-12-15"
           },
           {
             "symbol": "CL=F",
             "name": "WTI原油",
-            "price": 76.63,
-            "change": -0.89,
-            "changePct": -1.15,
+            "price": 76.08,
+            "change": -1.44,
+            "changePct": -1.86,
             "asOf": "2026-12-15"
           },
           {
@@ -750,9 +740,9 @@
           {
             "symbol": "BTC-USD",
             "name": "比特币",
-            "price": 44913.7109,
-            "change": -782.9297,
-            "changePct": -1.71,
+            "price": 45163.9883,
+            "change": -532.6523,
+            "changePct": -1.17,
             "asOf": "2026-12-16"
           }
         ]
