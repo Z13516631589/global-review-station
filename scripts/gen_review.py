@@ -21,6 +21,7 @@ import argparse
 import json
 import os
 import re
+import subprocess
 import sys
 import time
 import urllib.error
@@ -623,6 +624,23 @@ def fill_viewpoint(day, vp: dict, target: Path) -> bool:
     return True
 
 
+def refresh_index_history() -> None:
+    """复盘落盘后刷新首页指数走势序列（从复盘正文回填）。
+
+    此前该脚本不在任何自动流程里，首页 sparkline 曾停在数日前的复盘；
+    挂到生成/回填复盘之后，序列随新复盘自动推进。失败不影响复盘本身。
+    """
+    try:
+        subprocess.run(
+            [sys.executable, str(HERE / "backfill_index_history.py")],
+            cwd=str(HERE),
+            timeout=60,
+            check=False,
+        )
+    except Exception as exc:  # noqa: BLE001
+        log.warning("刷新 index_history 失败（不影响复盘）：%s", exc)
+
+
 # ---------------------------------------------------------------- 主流程
 def main() -> int:
     ap = argparse.ArgumentParser(description="生成当日复盘 MDX")
@@ -653,7 +671,10 @@ def main() -> int:
         # 回填观点时不重复校验新鲜度：骨架已经生成过了，这里只替换观点章节
         vp = json.loads(Path(args.fill_viewpoint).read_text(encoding="utf-8"))
         REVIEWS.mkdir(parents=True, exist_ok=True)
-        return 0 if fill_viewpoint(day, vp, REVIEWS / f"{day.isoformat()}.mdx") else 1
+        ok = fill_viewpoint(day, vp, REVIEWS / f"{day.isoformat()}.mdx")
+        if ok:
+            refresh_index_history()
+        return 0 if ok else 1
 
     if not args.allow_stale:
         if a.get("stale"):
@@ -685,6 +706,7 @@ def main() -> int:
     mdx, engine = build_mdx(day, a, d, g, n, llm)
     target.write_text(mdx, encoding="utf-8")
     log.info("已生成 %s（engine=%s，%d 字）", target.name, engine, len(mdx))
+    refresh_index_history()
     return 0
 
 
