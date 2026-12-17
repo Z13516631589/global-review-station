@@ -1,9 +1,9 @@
 {
   "date": "2026-12-17",
-  "archivedAt": "2026-12-18T00:50:00+08:00",
+  "archivedAt": "2026-12-18T01:13:40+08:00",
   "ashare": {
-    "updatedAt": "2026-12-18T00:49:13+08:00",
-    "batch": "A股盘后",
+    "updatedAt": "2026-12-18T01:13:05+08:00",
+    "batch": "A股收盘",
     "source": "akshare",
     "stale": false,
     "note": "延迟数据，来自公开免费数据源（新浪财经 / 东方财富），仅用于复盘记录。",
@@ -231,8 +231,8 @@
     }
   },
   "dragons": {
-    "updatedAt": "2026-12-18T00:49:37+08:00",
-    "batch": "A股盘后",
+    "updatedAt": "2026-12-18T01:13:18+08:00",
+    "batch": "A股收盘",
     "source": "akshare",
     "stale": false,
     "note": "延迟数据，龙虎榜为收盘后披露口径。",
@@ -363,8 +363,8 @@
     "topOutflow": []
   },
   "news": {
-    "updatedAt": "2026-12-18T00:48:53+08:00",
-    "batch": "A股盘后",
+    "updatedAt": "2026-12-18T01:12:52+08:00",
+    "batch": "A股收盘",
     "source": "akshare+rss",
     "analyzer": "rules",
     "stale": false,
@@ -479,32 +479,12 @@
         "sentiment": "中性",
         "sector": "金融",
         "analysis": "该消息指向金融板块，事件本身对相关标的的影响方向中性，可观察其成交与价格反应是否延续。"
-      },
-      {
-        "id": "7bfb2b46577b",
-        "title": "惠誉：2027年全球石油市场供应过剩将加剧 导致油价走低",
-        "source": "akshare",
-        "time": "2026-12-17 23:47",
-        "url": "",
-        "sentiment": "中性",
-        "sector": "宏观",
-        "analysis": "该消息指向宏观板块，事件本身对相关标的的影响方向中性，可观察其成交与价格反应是否延续。"
-      },
-      {
-        "id": "154ed89d6572",
-        "title": "德国明年发债规模拟创纪录 为扩大国防和基建支出筹资",
-        "source": "akshare",
-        "time": "2026-12-17 23:39",
-        "url": "",
-        "sentiment": "中性",
-        "sector": "军工",
-        "analysis": "该消息指向军工板块，事件本身对相关标的的影响方向中性，可观察其成交与价格反应是否延续。"
       }
     ]
   },
   "global": {
-    "updatedAt": "2026-12-18T00:50:00+08:00",
-    "batch": "A股盘后",
+    "updatedAt": "2026-12-18T01:13:40+08:00",
+    "batch": "A股收盘",
     "source": "sina_us+yfinance",
     "stale": false,
     "note": "注意：有 6 个标的数据日期早于最近交易日（美股/中概 2026-12-16、亚太 2026-12-17），各数据源当日 K 线尚未更新，已压下涨跌幅、仅保留价格，页面已标注具体日期。",
@@ -548,8 +528,8 @@
           {
             "symbol": "^VIX",
             "name": "恐慌指数",
-            "price": 20.88,
-            "change": -2.89,
+            "price": 20.85,
+            "change": -2.92,
             "changePct": null,
             "asOf": "2026-12-17",
             "stale": true
@@ -563,8 +543,8 @@
           {
             "symbol": "NVDA",
             "name": "英伟达",
-            "price": 136.19,
-            "change": 12.91,
+            "price": 135.915,
+            "change": 12.635,
             "changePct": null,
             "asOf": "2026-12-17",
             "stale": true
@@ -572,8 +552,8 @@
           {
             "symbol": "INTC",
             "name": "英特尔",
-            "price": 57.74,
-            "change": 4.09,
+            "price": 57.85,
+            "change": 4.2,
             "changePct": null,
             "asOf": "2026-12-17",
             "stale": true
@@ -581,8 +561,8 @@
           {
             "symbol": "GOOGL",
             "name": "谷歌",
-            "price": 278.83,
-            "change": 12.83,
+            "price": 278.0701,
+            "change": 12.0701,
             "changePct": null,
             "asOf": "2026-12-17",
             "stale": true
@@ -590,8 +570,8 @@
           {
             "symbol": "WDC",
             "name": "西数/闪迪",
-            "price": 376.36,
-            "change": 28.56,
+            "price": 376.54,
+            "change": 28.74,
             "changePct": null,
             "asOf": "2026-12-17",
             "stale": true
@@ -665,8 +645,8 @@
           {
             "symbol": "KWEB",
             "name": "中概互联网ETF",
-            "price": 21.845,
-            "change": 0.195,
+            "price": 21.795,
+            "change": 0.145,
             "changePct": null,
             "asOf": "2026-12-17",
             "stale": true
@@ -680,17 +660,17 @@
           {
             "symbol": "GC=F",
             "name": "COMEX黄金",
-            "price": 3697.1001,
-            "change": 58.3,
-            "changePct": 1.6,
+            "price": 3707.0,
+            "change": 68.2,
+            "changePct": 1.87,
             "asOf": "2026-12-17"
           },
           {
             "symbol": "CL=F",
             "name": "WTI原油",
-            "price": 81.35,
-            "change": 3.01,
-            "changePct": 3.84,
+            "price": 81.07,
+            "change": 2.73,
+            "changePct": 3.48,
             "asOf": "2026-12-17"
           },
           {
@@ -704,9 +684,9 @@
           {
             "symbol": "BTC-USD",
             "name": "比特币",
-            "price": 45699.1602,
-            "change": 1710.6211,
-            "changePct": 3.89,
+            "price": 46053.8984,
+            "change": 2065.3594,
+            "changePct": 4.7,
             "asOf": "2026-12-17"
           }
         ]
