@@ -1,9 +1,9 @@
 {
-  "updatedAt": "2026-12-17T04:16:59+08:00",
-  "batch": "A股收盘",
-  "source": "yfinance",
+  "updatedAt": "2026-12-17T09:52:30+08:00",
+  "batch": "美股收盘",
+  "source": "sina_us+yfinance",
   "stale": false,
-  "note": "注意：有 1 个标的数据日期早于最近交易日（美股/中概 2026-12-16、亚太 2026-12-16），各数据源当日 K 线尚未更新，已压下涨跌幅、仅保留价格，页面已标注具体日期。",
+  "note": "注意：有 4 个标的数据日期早于最近交易日（美股/中概 2026-12-16、亚太 2026-12-16），各数据源当日 K 线尚未更新，已压下涨跌幅、仅保留价格，页面已标注具体日期。",
   "groups": [
     {
       "market": "美股",
@@ -12,41 +12,41 @@
         {
           "symbol": "^GSPC",
           "name": "标普500",
-          "price": 6987.3398,
-          "change": 93.8799,
-          "changePct": 1.36,
+          "price": 6974.0801,
+          "change": 80.6201,
+          "changePct": 1.17,
           "asOf": "2026-12-16"
         },
         {
           "symbol": "^IXIC",
           "name": "纳斯达克",
-          "price": 23511.3047,
-          "change": 404.875,
-          "changePct": 1.75,
+          "price": 23448.498,
+          "change": 342.0703,
+          "changePct": 1.48,
           "asOf": "2026-12-16"
         },
         {
           "symbol": "^NDX",
           "name": "纳斯达克100",
-          "price": 26325.2363,
-          "change": 596.7559,
-          "changePct": 2.32,
+          "price": 26252.6816,
+          "change": 524.2031,
+          "changePct": 2.04,
           "asOf": "2026-12-16"
         },
         {
           "symbol": "^DJI",
           "name": "道琼斯",
-          "price": 48043.4102,
-          "change": 329.8984,
-          "changePct": 0.69,
+          "price": 47916.4219,
+          "change": 202.9102,
+          "changePct": 0.43,
           "asOf": "2026-12-16"
         },
         {
           "symbol": "^VIX",
           "name": "恐慌指数",
-          "price": 23.37,
-          "change": -2.03,
-          "changePct": -7.99,
+          "price": 23.77,
+          "change": -1.63,
+          "changePct": -6.42,
           "asOf": "2026-12-16"
         }
       ]
@@ -58,33 +58,33 @@
         {
           "symbol": "NVDA",
           "name": "英伟达",
-          "price": 123.025,
-          "change": 3.805,
-          "changePct": 3.19,
+          "price": 119.22,
+          "change": -4.4,
+          "changePct": -3.56,
           "asOf": "2026-12-16"
         },
         {
           "symbol": "INTC",
           "name": "英特尔",
-          "price": 54.13,
-          "change": 2.81,
-          "changePct": 5.48,
+          "price": 51.32,
+          "change": -0.54,
+          "changePct": -1.04,
           "asOf": "2026-12-16"
         },
         {
           "symbol": "GOOGL",
           "name": "谷歌",
-          "price": 266.22,
-          "change": 3.65,
-          "changePct": 1.39,
+          "price": 262.57,
+          "change": -4.02,
+          "changePct": -1.51,
           "asOf": "2026-12-16"
         },
         {
           "symbol": "WDC",
           "name": "西数/闪迪",
-          "price": 346.99,
-          "change": 33.83,
-          "changePct": 10.8,
+          "price": 313.16,
+          "change": -2.19,
+          "changePct": -0.69,
           "asOf": "2026-12-16"
         }
       ]
@@ -96,35 +96,38 @@
         {
           "symbol": "^HSI",
           "name": "恒生指数",
-          "price": 22126.3594,
-          "change": -206.0098,
-          "changePct": -0.92,
-          "asOf": "2026-12-16"
+          "price": 21810.2891,
+          "change": -316.0703,
+          "changePct": null,
+          "asOf": "2026-12-17",
+          "stale": true
         },
         {
           "symbol": "^N225",
           "name": "日经225",
-          "price": 58198.2109,
-          "change": -485.3477,
-          "changePct": -0.83,
-          "asOf": "2026-12-16"
+          "price": 59252.9883,
+          "change": 1054.7773,
+          "changePct": null,
+          "asOf": "2026-12-17",
+          "stale": true
         },
         {
           "symbol": "^KS11",
           "name": "韩国综合",
-          "price": 5010.04,
-          "change": -121.2002,
+          "price": 5131.3901,
+          "change": 121.3501,
           "changePct": null,
-          "asOf": "2026-12-15",
+          "asOf": "2026-12-17",
           "stale": true
         },
         {
           "symbol": "^TWII",
           "name": "台湾加权",
-          "price": 36102.0586,
-          "change": -926.1133,
-          "changePct": -2.5,
-          "asOf": "2026-12-16"
+          "price": 38065.1484,
+          "change": 1963.0898,
+          "changePct": null,
+          "asOf": "2026-12-17",
+          "stale": true
         }
       ]
     },
@@ -135,18 +138,18 @@
         {
           "symbol": "005930.KS",
           "name": "三星电子",
-          "price": 171700.0,
-          "change": -3800.0,
-          "changePct": -2.17,
-          "asOf": "2026-12-15"
+          "price": 177100.0,
+          "change": 3100.0,
+          "changePct": 1.78,
+          "asOf": "2026-12-17"
         },
         {
           "symbol": "000660.KS",
           "name": "SK海力士",
-          "price": 1155000.0,
-          "change": -36000.0,
-          "changePct": -3.02,
-          "asOf": "2026-12-15"
+          "price": 1219000.0,
+          "change": 43000.0,
+          "changePct": 3.66,
+          "asOf": "2026-12-17"
         }
       ]
     },
@@ -157,9 +160,9 @@
         {
           "symbol": "KWEB",
           "name": "中概互联网ETF",
-          "price": 21.635,
-          "change": -0.095,
-          "changePct": -0.44,
+          "price": 21.73,
+          "change": -0.28,
+          "changePct": -1.27,
           "asOf": "2026-12-16"
         }
       ]
@@ -171,34 +174,34 @@
         {
           "symbol": "GC=F",
           "name": "COMEX黄金",
-          "price": 3669.7,
-          "change": -68.4001,
-          "changePct": -1.83,
+          "price": 3690.3,
+          "change": -47.8,
+          "changePct": -1.28,
           "asOf": "2026-12-16"
         },
         {
           "symbol": "CL=F",
           "name": "WTI原油",
-          "price": 78.82,
-          "change": 2.74,
-          "changePct": 3.6,
+          "price": 79.13,
+          "change": 3.05,
+          "changePct": 4.01,
           "asOf": "2026-12-16"
         },
         {
           "symbol": "USDCNY=X",
           "name": "美元/人民币",
-          "price": 6.7105,
-          "change": 0.0324,
-          "changePct": 0.49,
-          "asOf": "2026-12-16"
+          "price": 6.7104,
+          "change": 0.01,
+          "changePct": 0.15,
+          "asOf": "2026-12-17"
         },
         {
           "symbol": "BTC-USD",
           "name": "比特币",
-          "price": 43727.9102,
-          "change": -506.4844,
-          "changePct": -1.15,
-          "asOf": "2026-12-16"
+          "price": 44907.7891,
+          "change": 673.3945,
+          "changePct": 1.52,
+          "asOf": "2026-12-17"
         }
       ]
     }
