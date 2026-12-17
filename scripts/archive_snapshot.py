@@ -13,6 +13,8 @@
   不得覆盖已有的收盘归档。规则：已有归档且其 ashare 批次不含「盘中」、
   而本次批次含「盘中」时，保留已有 ashare/dragons，只更新 news/global
   中更新的那些；情绪历史同理不被盘中值覆盖收盘值。
+另有串位防线：批次延迟到下一交易日开盘后运行时，实时数值已是新一天的、
+tradeDay 却仍标注上一交易日，此时整批跳过归档（见 is_mislabeled_live）。
 
 用法：
     python scripts/archive_snapshot.py            # 归档当前快照
@@ -61,7 +63,30 @@ def parse_trade_day(*candidates) -> str | None:
 
 
 def is_intraday(section: dict) -> bool:
-    return "盘中" in str(section.get("batch") or "")
+    # 「盘前消息 / 美股收盘」批次在开盘后延迟运行时，抓到的同样是当日实时盘面，
+    # 与盘中刷新一样不得覆盖已有的收盘归档。
+    batch = str(section.get("batch") or "")
+    return any(k in batch for k in ("盘中", "盘前", "美股"))
+
+
+def is_mislabeled_live(ashare: dict, day: str) -> bool:
+    """快照数值其实是「下一交易日实时盘面」、却标注着上一交易日时返回 True。
+
+    tradeDay 由龙虎榜最新上榜日推导，次日龙虎榜未更新前会滞后一天；而指数 /
+    涨跌家数抓的是实时行情。GitHub Actions 批次延迟到次日开盘后运行时
+    （2026-12-15 / 12-16 / 12-17 均实测发生），就会把次日盘面写进上一交易日
+    的归档与情绪历史，覆盖正确的收盘值。判据：抓取日期（工作日）晚于标注
+    交易日，且抓取时间已过 09:15（集合竞价后实时行情已是新一天的）。
+    次日凌晨开盘前抓到的仍是上一交易日收盘值，不在此列。
+    """
+    updated = str(ashare.get("updatedAt") or "")
+    try:
+        dt = datetime.fromisoformat(updated)
+    except ValueError:
+        return False
+    if dt.weekday() >= 5:
+        return False
+    return dt.strftime("%Y-%m-%d") > day and (dt.hour, dt.minute) >= (9, 15)
 
 
 def atomic_write(path: Path, payload: dict) -> None:
@@ -100,6 +125,15 @@ def main() -> int:
     if not ashare.get("indices") and not ashare.get("breadth"):
         log.warning("ashare.json 无指数/涨跌家数，疑似空快照，跳过归档")
         return 1
+    if is_mislabeled_live(ashare, day):
+        # 数值是下一交易日的实时盘面、标注却是上一交易日：整批跳过归档，
+        # 保留已有的收盘归档与情绪历史，宁可缺失也不串位。
+        log.warning(
+            "快照抓取于 %s、标注交易日 %s，疑为下一交易日实时盘面串位，跳过归档",
+            ashare.get("updatedAt"),
+            day,
+        )
+        return 0
 
     target = HISTORY_DIR / f"{day}.json"
     existing = load_existing(target)

@@ -1,0 +1,711 @@
+{
+  "date": "2026-12-17",
+  "archivedAt": "2026-12-17T20:13:58+08:00",
+  "ashare": {
+    "updatedAt": "2026-12-17T20:13:11+08:00",
+    "batch": "A股收盘",
+    "source": "akshare",
+    "stale": false,
+    "note": "延迟数据，来自公开免费数据源（新浪财经 / 东方财富），仅用于复盘记录。",
+    "tradeDay": "20261217",
+    "indices": [
+      {
+        "code": "000001",
+        "name": "上证指数",
+        "close": 3616.04,
+        "change": -6.1,
+        "changePct": -0.17,
+        "amount": 6242.71,
+        "amplitude": 0.59
+      },
+      {
+        "code": "399001",
+        "name": "深证成指",
+        "close": 10813.23,
+        "change": 7.04,
+        "changePct": 0.07,
+        "amount": 7271.46,
+        "amplitude": 1.2
+      },
+      {
+        "code": "399006",
+        "name": "创业板指",
+        "close": 2366.47,
+        "change": 7.26,
+        "changePct": 0.31,
+        "amount": 3403.55,
+        "amplitude": 1.71
+      },
+      {
+        "code": "000300",
+        "name": "沪深300",
+        "close": 3992.54,
+        "change": -2.66,
+        "changePct": -0.07,
+        "amount": 3920.93,
+        "amplitude": 0.69
+      },
+      {
+        "code": "000688",
+        "name": "科创50",
+        "close": 1340.12,
+        "change": -3.67,
+        "changePct": -0.27,
+        "amount": 839.27,
+        "amplitude": 1.7
+      }
+    ],
+    "breadth": {
+      "up": 2551,
+      "down": 2451,
+      "flat": 216,
+      "limitUp": 49,
+      "limitDown": 25,
+      "total": 5218
+    },
+    "volume": {
+      "amount": 13514.17,
+      "prevAmount": 14017.39,
+      "changePct": -3.59
+    },
+    "volumeHistory": {
+      "20261119": 13051.47,
+      "20261120": 14222.01,
+      "20261123": 15528.8,
+      "20261124": 16550.86,
+      "20261125": 13830.97,
+      "20261126": 13173.77,
+      "20261127": 19997.94,
+      "20261130": 23237.44,
+      "20261201": 18995.64,
+      "20261202": 18183,
+      "20261203": 16283,
+      "20261204": 20233,
+      "20261207": 15743,
+      "20261208": 15577,
+      "20261209": 14218,
+      "20261210": 16673,
+      "20261211": 17142,
+      "20261214": 14895.47,
+      "20261215": 13515.45,
+      "20261216": 14017.39,
+      "20261217": 13514.17
+    },
+    "margin": {
+      "balance": 11538.67,
+      "change": -6.4,
+      "asOf": "2026-12-16",
+      "stale": false
+    },
+    "sentiment": {
+      "score": 48,
+      "label": "中性",
+      "desc": "",
+      "drivers": [
+        "涨跌家数 2551 / 2451，上涨占比 51.0%",
+        "涨停 49 家、跌停 25 家",
+        "两市成交 13514 亿，环比 -3.59%"
+      ]
+    },
+    "sectors": [
+      {
+        "name": "摩托车",
+        "changePct": 2.78,
+        "direction": "up",
+        "driver": "",
+        "leading": [
+          "sh600877"
+        ]
+      },
+      {
+        "name": "医疗器械",
+        "changePct": 1.05,
+        "direction": "up",
+        "driver": "",
+        "leading": [
+          "sz002432"
+        ]
+      },
+      {
+        "name": "电子信息",
+        "changePct": 0.98,
+        "direction": "up",
+        "driver": "",
+        "leading": [
+          "sz300369"
+        ]
+      },
+      {
+        "name": "汽车制造",
+        "changePct": 0.54,
+        "direction": "up",
+        "driver": "",
+        "leading": [
+          "sh603009"
+        ]
+      },
+      {
+        "name": "机械行业",
+        "changePct": 0.49,
+        "direction": "up",
+        "driver": "",
+        "leading": [
+          "sh603169"
+        ]
+      },
+      {
+        "name": "有色金属",
+        "changePct": 0.49,
+        "direction": "up",
+        "driver": "",
+        "leading": [
+          "sh600673"
+        ]
+      },
+      {
+        "name": "化纤行业",
+        "changePct": -0.16,
+        "direction": "down",
+        "driver": "",
+        "leading": [
+          "sh600889"
+        ]
+      },
+      {
+        "name": "房地产",
+        "changePct": -0.15,
+        "direction": "down",
+        "driver": "",
+        "leading": [
+          "sh600376"
+        ]
+      },
+      {
+        "name": "玻璃行业",
+        "changePct": -0.14,
+        "direction": "down",
+        "driver": "",
+        "leading": [
+          "sh600629"
+        ]
+      },
+      {
+        "name": "金融行业",
+        "changePct": -0.12,
+        "direction": "down",
+        "driver": "",
+        "leading": [
+          "sh601336"
+        ]
+      },
+      {
+        "name": "商业百货",
+        "changePct": -0.09,
+        "direction": "down",
+        "driver": "",
+        "leading": [
+          "sh600785"
+        ]
+      },
+      {
+        "name": "交通运输",
+        "changePct": -0.05,
+        "direction": "down",
+        "driver": "",
+        "leading": [
+          "sh600026"
+        ]
+      }
+    ],
+    "fundFlow": {
+      "main": {
+        "net": 0,
+        "unit": "亿元",
+        "note": "东财主力资金接口当日不可用时留空"
+      },
+      "north": {
+        "net": 0,
+        "unit": "亿元",
+        "note": "北向实时数据已停止披露，改由沪深港通月度/季度口径替代"
+      }
+    }
+  },
+  "dragons": {
+    "updatedAt": "2026-12-17T20:13:27+08:00",
+    "batch": "A股收盘",
+    "source": "akshare",
+    "stale": false,
+    "note": "延迟数据，龙虎榜为收盘后披露口径。",
+    "tradeDay": "20261217",
+    "items": [
+      {
+        "code": "300638",
+        "name": "广和通",
+        "close": 21.25,
+        "changePct": 19.99,
+        "netBuy": 39705.96,
+        "buyAmount": 56088.07,
+        "sellAmount": 16382.11,
+        "reason": "日涨幅达到15%的前5只证券"
+      },
+      {
+        "code": "000678",
+        "name": "襄阳轴承",
+        "close": 18.46,
+        "changePct": 10.01,
+        "netBuy": 30901.78,
+        "buyAmount": 48404.94,
+        "sellAmount": 17503.15,
+        "reason": "日涨幅偏离值达到7%的前5只证券"
+      },
+      {
+        "code": "603728",
+        "name": "鸣志电器",
+        "close": 66.5,
+        "changePct": 10.01,
+        "netBuy": 21625.09,
+        "buyAmount": 65731.24,
+        "sellAmount": 44106.14,
+        "reason": "非S证券连续三个交易日内收盘价格涨幅偏离值累计达到20%的证券"
+      },
+      {
+        "code": "002045",
+        "name": "国光电器",
+        "close": 12.24,
+        "changePct": 9.97,
+        "netBuy": 12998.37,
+        "buyAmount": 19599.13,
+        "sellAmount": 6600.77,
+        "reason": "连续三个交易日内，涨幅偏离值累计达到20%的证券"
+      },
+      {
+        "code": "603169",
+        "name": "兰石重装",
+        "close": 6.14,
+        "changePct": 10.04,
+        "netBuy": 9190.59,
+        "buyAmount": 13399.32,
+        "sellAmount": 4208.72,
+        "reason": "有价格涨跌幅限制的日收盘价格涨幅偏离值达到7%的前五只证券"
+      },
+      {
+        "code": "600877",
+        "name": "电科芯片",
+        "close": 13.7,
+        "changePct": 10.04,
+        "netBuy": 8962.84,
+        "buyAmount": 17197.0,
+        "sellAmount": 8234.16,
+        "reason": "有价格涨跌幅限制的日收盘价格涨幅偏离值达到7%的前五只证券"
+      },
+      {
+        "code": "002724",
+        "name": "海洋王",
+        "close": 10.54,
+        "changePct": 10.02,
+        "netBuy": 8634.94,
+        "buyAmount": 15281.87,
+        "sellAmount": 6646.93,
+        "reason": "日振幅值达到15%的前5只证券"
+      },
+      {
+        "code": "002724",
+        "name": "海洋王",
+        "close": 10.54,
+        "changePct": 10.02,
+        "netBuy": 8634.94,
+        "buyAmount": 15281.87,
+        "sellAmount": 6646.93,
+        "reason": "日涨幅偏离值达到7%的前5只证券"
+      },
+      {
+        "code": "688315",
+        "name": "诺禾致源",
+        "close": 19.1,
+        "changePct": 15.06,
+        "netBuy": 8379.0,
+        "buyAmount": 13618.02,
+        "sellAmount": 5239.02,
+        "reason": "有价格涨跌幅限制的日收盘价格涨幅达到15%的前五只证券"
+      },
+      {
+        "code": "600719",
+        "name": "大连热电",
+        "close": 7.45,
+        "changePct": -3.75,
+        "netBuy": 5937.43,
+        "buyAmount": 13484.68,
+        "sellAmount": 7547.24,
+        "reason": "有价格涨跌幅限制的日换手率达到20%的前五只证券"
+      },
+      {
+        "code": "301210",
+        "name": "金杨精密",
+        "close": 34.76,
+        "changePct": 19.99,
+        "netBuy": 4911.64,
+        "buyAmount": 9611.04,
+        "sellAmount": 4699.4,
+        "reason": "日涨幅达到15%的前5只证券"
+      },
+      {
+        "code": "300608",
+        "name": "思特奇",
+        "close": 12.9,
+        "changePct": 20.0,
+        "netBuy": 3928.67,
+        "buyAmount": 17470.06,
+        "sellAmount": 13541.39,
+        "reason": "连续三个交易日内，涨幅偏离值累计达到30%的证券"
+      }
+    ],
+    "topInflow": [],
+    "topOutflow": []
+  },
+  "news": {
+    "updatedAt": "2026-12-17T20:11:32+08:00",
+    "batch": "A股收盘",
+    "source": "akshare+rss",
+    "analyzer": "rules",
+    "stale": false,
+    "note": "影响分析由大模型或规则词典自动生成，仅做事实性归纳，不构成投资建议。",
+    "items": [
+      {
+        "id": "66174e458f9c",
+        "title": "英国央行纪要：11月报告以来布伦特现货价格已跌23% 但委员会认为能源降价能否持续为时尚早",
+        "source": "akshare",
+        "time": "2026-12-17 20:10",
+        "url": "",
+        "sentiment": "利空",
+        "sector": "金融",
+        "analysis": "该消息指向金融板块，事件本身对相关标的的影响方向偏负面，可观察其成交与价格反应是否延续。"
+      },
+      {
+        "id": "85c7d68d6509",
+        "title": "国家发改委召开支持民营企业参与场景建设对接会",
+        "source": "akshare",
+        "time": "2026-12-17 20:02",
+        "url": "",
+        "sentiment": "中性",
+        "sector": "宏观",
+        "analysis": "该消息指向宏观板块，事件本身对相关标的的影响方向中性，可观察其成交与价格反应是否延续。"
+      },
+      {
+        "id": "c2f9195996c2",
+        "title": "英国央行预计CPI通胀明年年中升至4%左右 峰值较此前预期回落",
+        "source": "akshare",
+        "time": "2026-12-17 20:01",
+        "url": "",
+        "sentiment": "利空",
+        "sector": "金融",
+        "analysis": "该消息指向金融板块，事件本身对相关标的的影响方向偏负面，可观察其成交与价格反应是否延续。"
+      },
+      {
+        "id": "d02ec0159e02",
+        "title": "国务院食安办对黑龙江哈尔滨屠宰销售濒死猪肉事件查处挂牌督办",
+        "source": "akshare",
+        "time": "2026-12-17 20:01",
+        "url": "",
+        "sentiment": "中性",
+        "sector": "宏观",
+        "analysis": "该消息指向宏观板块，事件本身对相关标的的影响方向中性，可观察其成交与价格反应是否延续。"
+      },
+      {
+        "id": "86d164659bc0",
+        "title": "【机构调研】这家公司半导体业务主要聚焦AI及硅光领域的微纳加工，相关技术已导入800G/1.6T光模块产线",
+        "source": "akshare",
+        "time": "2026-12-17 20:00",
+        "url": "",
+        "sentiment": "中性",
+        "sector": "半导体",
+        "analysis": "该消息指向半导体板块，事件本身对相关标的的影响方向中性，可观察其成交与价格反应是否延续。"
+      },
+      {
+        "id": "f1ee747c3fef",
+        "title": "英国央行意外维持利率不变",
+        "source": "akshare",
+        "time": "2026-12-17 20:00",
+        "url": "",
+        "sentiment": "中性",
+        "sector": "金融",
+        "analysis": "该消息指向金融板块，事件本身对相关标的的影响方向中性，可观察其成交与价格反应是否延续。"
+      },
+      {
+        "id": "a53587bb038e",
+        "title": "天佑德酒：全资子公司向青海天佑德教育基金会捐赠330万元",
+        "source": "akshare",
+        "time": "2026-12-17 19:58",
+        "url": "",
+        "sentiment": "中性",
+        "sector": "宏观",
+        "analysis": "该消息指向宏观板块，事件本身对相关标的的影响方向中性，可观察其成交与价格反应是否延续。"
+      },
+      {
+        "id": "72ef6ded07b9",
+        "title": "默克与Moderna联合开发的个体化mRNA癌症疗法II期试验达到扩展标准",
+        "source": "akshare",
+        "time": "2026-12-17 19:52",
+        "url": "",
+        "sentiment": "中性",
+        "sector": "宏观",
+        "analysis": "该消息指向宏观板块，事件本身对相关标的的影响方向中性，可观察其成交与价格反应是否延续。"
+      },
+      {
+        "id": "1871de9effce",
+        "title": "山煤国际：控股子公司大平煤业因越界采矿被罚没2.68亿元 预计减少公司本年度净利润9372.48万元",
+        "source": "akshare",
+        "time": "2026-12-17 19:52",
+        "url": "",
+        "sentiment": "中性",
+        "sector": "宏观",
+        "analysis": "该消息指向宏观板块，事件本身对相关标的的影响方向中性，可观察其成交与价格反应是否延续。"
+      },
+      {
+        "id": "afc75128c408",
+        "title": "Moderna盘前大涨40%",
+        "source": "akshare",
+        "time": "2026-12-17 19:52",
+        "url": "",
+        "sentiment": "中性",
+        "sector": "宏观",
+        "analysis": "该消息指向宏观板块，事件本身对相关标的的影响方向中性，可观察其成交与价格反应是否延续。"
+      },
+      {
+        "id": "350e5e655fd1",
+        "title": "同方股份：拟1亿元至2亿元回购股份用于股权激励",
+        "source": "akshare",
+        "time": "2026-12-17 19:48",
+        "url": "",
+        "sentiment": "中性",
+        "sector": "宏观",
+        "analysis": "该消息指向宏观板块，事件本身对相关标的的影响方向中性，可观察其成交与价格反应是否延续。"
+      },
+      {
+        "id": "de838540f307",
+        "title": "大晟文化：控股股东变更 补选多名董事",
+        "source": "akshare",
+        "time": "2026-12-17 19:46",
+        "url": "",
+        "sentiment": "中性",
+        "sector": "宏观",
+        "analysis": "该消息指向宏观板块，事件本身对相关标的的影响方向中性，可观察其成交与价格反应是否延续。"
+      },
+      {
+        "id": "beb0ff1de49d",
+        "title": "胜利精密：与70名投资者达成调解 支付赔偿266万元",
+        "source": "akshare",
+        "time": "2026-12-17 19:45",
+        "url": "",
+        "sentiment": "中性",
+        "sector": "宏观",
+        "analysis": "该消息指向宏观板块，事件本身对相关标的的影响方向中性，可观察其成交与价格反应是否延续。"
+      }
+    ]
+  },
+  "global": {
+    "updatedAt": "2026-12-17T20:13:57+08:00",
+    "batch": "A股收盘",
+    "source": "sina_us+yfinance",
+    "stale": false,
+    "note": "注意：有 1 个标的数据日期早于最近交易日（美股/中概 2026-12-16、亚太 2026-12-17），各数据源当日 K 线尚未更新，已压下涨跌幅、仅保留价格，页面已标注具体日期。",
+    "groups": [
+      {
+        "market": "美股",
+        "currency": "USD",
+        "items": [
+          {
+            "symbol": "^GSPC",
+            "name": "标普500",
+            "price": 6974.0801,
+            "change": 80.6201,
+            "changePct": 1.17,
+            "asOf": "2026-12-16"
+          },
+          {
+            "symbol": "^IXIC",
+            "name": "纳斯达克",
+            "price": 23448.498,
+            "change": 342.0703,
+            "changePct": 1.48,
+            "asOf": "2026-12-16"
+          },
+          {
+            "symbol": "^NDX",
+            "name": "纳斯达克100",
+            "price": 26252.6816,
+            "change": 524.2031,
+            "changePct": 2.04,
+            "asOf": "2026-12-16"
+          },
+          {
+            "symbol": "^DJI",
+            "name": "道琼斯",
+            "price": 47916.4219,
+            "change": 202.9102,
+            "changePct": 0.43,
+            "asOf": "2026-12-16"
+          },
+          {
+            "symbol": "^VIX",
+            "name": "恐慌指数",
+            "price": 22.03,
+            "change": -1.74,
+            "changePct": null,
+            "asOf": "2026-12-17",
+            "stale": true
+          }
+        ]
+      },
+      {
+        "market": "美股科技",
+        "currency": "USD",
+        "items": [
+          {
+            "symbol": "NVDA",
+            "name": "英伟达",
+            "price": 123.28,
+            "change": 4.06,
+            "changePct": 3.41,
+            "asOf": "2026-12-16"
+          },
+          {
+            "symbol": "INTC",
+            "name": "英特尔",
+            "price": 53.65,
+            "change": 2.33,
+            "changePct": 4.54,
+            "asOf": "2026-12-16"
+          },
+          {
+            "symbol": "GOOGL",
+            "name": "谷歌",
+            "price": 266.0,
+            "change": 3.43,
+            "changePct": 1.31,
+            "asOf": "2026-12-16"
+          },
+          {
+            "symbol": "WDC",
+            "name": "西数/闪迪",
+            "price": 347.8,
+            "change": 34.64,
+            "changePct": 11.06,
+            "asOf": "2026-12-16"
+          }
+        ]
+      },
+      {
+        "market": "亚太",
+        "currency": "HKD / 本币",
+        "items": [
+          {
+            "symbol": "^HSI",
+            "name": "恒生指数",
+            "price": 21872.6699,
+            "change": -84.1406,
+            "changePct": -0.38,
+            "asOf": "2026-12-17"
+          },
+          {
+            "symbol": "^N225",
+            "name": "日经225",
+            "price": 59765.9609,
+            "change": 1732.8516,
+            "changePct": 2.99,
+            "asOf": "2026-12-17"
+          },
+          {
+            "symbol": "^KS11",
+            "name": "韩国综合",
+            "price": 5153.6602,
+            "change": 113.9702,
+            "changePct": 2.26,
+            "asOf": "2026-12-17"
+          },
+          {
+            "symbol": "^TWII",
+            "name": "台湾加权",
+            "price": 38267.2305,
+            "change": 1400.7109,
+            "changePct": 3.8,
+            "asOf": "2026-12-17"
+          }
+        ]
+      },
+      {
+        "market": "韩国芯片",
+        "currency": "KRW",
+        "items": [
+          {
+            "symbol": "005930.KS",
+            "name": "三星电子",
+            "price": 179000.0,
+            "change": 5000.0,
+            "changePct": 2.87,
+            "asOf": "2026-12-17"
+          },
+          {
+            "symbol": "000660.KS",
+            "name": "SK海力士",
+            "price": 1224000.0,
+            "change": 48000.0,
+            "changePct": 4.08,
+            "asOf": "2026-12-17"
+          }
+        ]
+      },
+      {
+        "market": "中概",
+        "currency": "USD",
+        "items": [
+          {
+            "symbol": "KWEB",
+            "name": "中概互联网ETF",
+            "price": 21.65,
+            "change": -0.08,
+            "changePct": -0.37,
+            "asOf": "2026-12-16"
+          }
+        ]
+      },
+      {
+        "market": "商品 / 汇率",
+        "currency": "USD",
+        "items": [
+          {
+            "symbol": "GC=F",
+            "name": "COMEX黄金",
+            "price": 3697.2,
+            "change": 58.3999,
+            "changePct": 1.6,
+            "asOf": "2026-12-17"
+          },
+          {
+            "symbol": "CL=F",
+            "name": "WTI原油",
+            "price": 79.98,
+            "change": 1.64,
+            "changePct": 2.09,
+            "asOf": "2026-12-17"
+          },
+          {
+            "symbol": "USDCNY=X",
+            "name": "美元/人民币",
+            "price": 6.7047,
+            "change": 0.0043,
+            "changePct": 0.06,
+            "asOf": "2026-12-17"
+          },
+          {
+            "symbol": "BTC-USD",
+            "name": "比特币",
+            "price": 45684.0,
+            "change": 1695.4609,
+            "changePct": 3.85,
+            "asOf": "2026-12-17"
+          }
+        ]
+      }
+    ]
+  }
+}
