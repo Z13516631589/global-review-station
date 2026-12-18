@@ -76,6 +76,18 @@ jobs:
               *)                 BATCH="盘中刷新" ;;
             esac
           fi
+          # push 触发没有 schedule，上面会落到「盘中刷新」；收盘后手动推送复盘时
+          # 页面批次标注会与实际不符，按北京时间纠正（工作日 15 点后记 A股收盘，
+          # 周末记周末刷新），盘中推送保持盘中刷新。
+          if [ "${{ github.event_name }}" = "push" ]; then
+            BJ_HOUR=$((10#$(TZ=Asia/Shanghai date +%H)))
+            BJ_DOW=$(TZ=Asia/Shanghai date +%u)
+            if [ "$BJ_DOW" -ge 6 ]; then
+              BATCH="周末刷新"
+            elif [ "$BJ_HOUR" -ge 15 ]; then
+              BATCH="A股收盘"
+            fi
+          fi
           echo "FETCH_BATCH=$BATCH" >> "$GITHUB_ENV"
 
       - name: Setup Python
