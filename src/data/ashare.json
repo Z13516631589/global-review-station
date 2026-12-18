@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-18T01:13:05+08:00",
-  "batch": "A股收盘",
+  "updatedAt": "2026-12-18T08:51:22+08:00",
+  "batch": "美股收盘",
   "source": "akshare",
   "stale": false,
   "note": "延迟数据，来自公开免费数据源（新浪财经 / 东方财富），仅用于复盘记录。",
@@ -89,9 +89,9 @@
     "20261217": 13514.17
   },
   "margin": {
-    "balance": 11538.67,
-    "change": -6.4,
-    "asOf": "2026-12-16",
+    "balance": 11560.41,
+    "change": 21.74,
+    "asOf": "2026-12-17",
     "stale": false
   },
   "sentiment": {
@@ -107,7 +107,7 @@
   "sectors": [
     {
       "name": "摩托车",
-      "changePct": 2.78,
+      "changePct": 3.85,
       "direction": "up",
       "driver": "",
       "leading": [
@@ -115,44 +115,26 @@
       ]
     },
     {
-      "name": "医疗器械",
-      "changePct": 1.05,
+      "name": "塑料制品",
+      "changePct": 2.03,
       "direction": "up",
       "driver": "",
       "leading": [
-        "sz002432"
+        "sh600444"
       ]
     },
     {
-      "name": "电子信息",
-      "changePct": 0.98,
+      "name": "化纤行业",
+      "changePct": 1.0,
       "direction": "up",
       "driver": "",
       "leading": [
-        "sz300369"
-      ]
-    },
-    {
-      "name": "汽车制造",
-      "changePct": 0.54,
-      "direction": "up",
-      "driver": "",
-      "leading": [
-        "sh603009"
-      ]
-    },
-    {
-      "name": "机械行业",
-      "changePct": 0.49,
-      "direction": "up",
-      "driver": "",
-      "leading": [
-        "sh603169"
+        "sh600889"
       ]
     },
     {
       "name": "有色金属",
-      "changePct": 0.49,
+      "changePct": 0.78,
       "direction": "up",
       "driver": "",
       "leading": [
@@ -160,44 +142,26 @@
       ]
     },
     {
-      "name": "化纤行业",
-      "changePct": -0.16,
-      "direction": "down",
+      "name": "汽车制造",
+      "changePct": 0.73,
+      "direction": "up",
       "driver": "",
       "leading": [
-        "sh600889"
+        "sh603009"
       ]
     },
     {
-      "name": "房地产",
-      "changePct": -0.15,
-      "direction": "down",
+      "name": "仪器仪表",
+      "changePct": 0.65,
+      "direction": "up",
       "driver": "",
       "leading": [
-        "sh600376"
-      ]
-    },
-    {
-      "name": "玻璃行业",
-      "changePct": -0.14,
-      "direction": "down",
-      "driver": "",
-      "leading": [
-        "sh600629"
-      ]
-    },
-    {
-      "name": "金融行业",
-      "changePct": -0.12,
-      "direction": "down",
-      "driver": "",
-      "leading": [
-        "sh601336"
+        "sh600651"
       ]
     },
     {
       "name": "商业百货",
-      "changePct": -0.09,
+      "changePct": -0.22,
       "direction": "down",
       "driver": "",
       "leading": [
@@ -205,12 +169,48 @@
       ]
     },
     {
-      "name": "交通运输",
-      "changePct": -0.05,
+      "name": "酿酒行业",
+      "changePct": -0.22,
       "direction": "down",
       "driver": "",
       "leading": [
-        "sh600026"
+        "sh601579"
+      ]
+    },
+    {
+      "name": "农林牧渔",
+      "changePct": -0.11,
+      "direction": "down",
+      "driver": "",
+      "leading": [
+        "sh600189"
+      ]
+    },
+    {
+      "name": "农药化肥",
+      "changePct": -0.09,
+      "direction": "down",
+      "driver": "",
+      "leading": [
+        "sh600227"
+      ]
+    },
+    {
+      "name": "船舶制造",
+      "changePct": -0.09,
+      "direction": "down",
+      "driver": "",
+      "leading": [
+        "sh600150"
+      ]
+    },
+    {
+      "name": "综合行业",
+      "changePct": -0.07,
+      "direction": "down",
+      "driver": "",
+      "leading": [
+        "sh600624"
       ]
     }
   ],
