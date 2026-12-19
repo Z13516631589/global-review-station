@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-19T18:43:42+08:00",
-  "batch": "周末刷新",
+  "updatedAt": "2026-12-20T07:56:44+08:00",
+  "batch": "美股收盘",
   "source": "sina_us+yfinance",
   "stale": false,
   "note": "上一交易日收盘的延迟数据，用于复盘记录。",
@@ -186,17 +186,17 @@
         {
           "symbol": "USDCNY=X",
           "name": "美元/人民币",
-          "price": 6.7034,
-          "change": -0.0018,
-          "changePct": -0.03,
+          "price": 6.695,
+          "change": -0.0102,
+          "changePct": -0.15,
           "asOf": "2026-12-19"
         },
         {
           "symbol": "BTC-USD",
           "name": "比特币",
-          "price": 46987.6094,
-          "change": 1284.7812,
-          "changePct": 2.81,
+          "price": 47073.5195,
+          "change": 1370.6914,
+          "changePct": 3.0,
           "asOf": "2026-12-19"
         }
       ]
