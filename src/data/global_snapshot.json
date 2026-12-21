@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-21T15:19:32+08:00",
-  "batch": "盘前消息",
+  "updatedAt": "2026-12-21T15:55:40+08:00",
+  "batch": "盘中刷新",
   "source": "sina_us+yfinance",
   "stale": false,
   "note": "注意：有 4 个标的数据日期早于最近交易日（美股/中概 2026-12-18、亚太 2026-12-18），各数据源当日 K 线尚未更新，已压下涨跌幅、仅保留价格，页面已标注具体日期。",
@@ -96,8 +96,8 @@
         {
           "symbol": "^HSI",
           "name": "恒生指数",
-          "price": 22215.7109,
-          "change": 209.0703,
+          "price": 22212.6309,
+          "change": 205.9902,
           "changePct": null,
           "asOf": "2026-12-21",
           "stale": true
@@ -174,33 +174,33 @@
         {
           "symbol": "GC=F",
           "name": "COMEX黄金",
-          "price": 3667.5,
-          "change": -10.3999,
-          "changePct": -0.28,
+          "price": 3669.6001,
+          "change": -8.2998,
+          "changePct": -0.23,
           "asOf": "2026-12-21"
         },
         {
           "symbol": "CL=F",
           "name": "WTI原油",
-          "price": 80.51,
-          "change": -0.74,
-          "changePct": -0.91,
+          "price": 80.54,
+          "change": -0.71,
+          "changePct": -0.87,
           "asOf": "2026-12-21"
         },
         {
           "symbol": "USDCNY=X",
           "name": "美元/人民币",
-          "price": 6.7065,
-          "change": 0.0013,
-          "changePct": 0.02,
+          "price": 6.7057,
+          "change": 0.0005,
+          "changePct": 0.01,
           "asOf": "2026-12-21"
         },
         {
           "symbol": "BTC-USD",
           "name": "比特币",
-          "price": 45871.0703,
-          "change": -535.2578,
-          "changePct": -1.15,
+          "price": 45947.4102,
+          "change": -458.918,
+          "changePct": -0.99,
           "asOf": "2026-12-21"
         }
       ]
