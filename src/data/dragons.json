@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-21T16:47:48+08:00",
-  "batch": "盘中刷新",
+  "updatedAt": "2026-12-21T20:13:49+08:00",
+  "batch": "A股收盘",
   "source": "akshare",
   "stale": false,
   "note": "延迟数据，龙虎榜为收盘后披露口径。",
@@ -47,6 +47,16 @@
       "reason": "日涨幅偏离值达到7%的前5只证券"
     },
     {
+      "code": "600797",
+      "name": "浙大网新",
+      "close": 9.45,
+      "changePct": 10.01,
+      "netBuy": 36531.38,
+      "buyAmount": 45362.83,
+      "sellAmount": 8831.44,
+      "reason": "有价格涨跌幅限制的日价格振幅达到15%的前五只证券"
+    },
+    {
       "code": "300674",
       "name": "宇信科技",
       "close": 19.52,
@@ -55,6 +65,16 @@
       "buyAmount": 38669.69,
       "sellAmount": 8502.3,
       "reason": "日涨幅达到15%的前5只证券"
+    },
+    {
+      "code": "601360",
+      "name": "三六零",
+      "close": 8.76,
+      "changePct": 10.05,
+      "netBuy": 25505.59,
+      "buyAmount": 30658.05,
+      "sellAmount": 5152.46,
+      "reason": "有价格涨跌幅限制的日收盘价格涨幅偏离值达到7%的前五只证券"
     },
     {
       "code": "301047",
@@ -87,6 +107,16 @@
       "reason": "日涨幅偏离值达到7%的前5只证券"
     },
     {
+      "code": "688137",
+      "name": "近岸蛋白",
+      "close": 126.24,
+      "changePct": 20.0,
+      "netBuy": 17284.3,
+      "buyAmount": 22259.18,
+      "sellAmount": 4974.88,
+      "reason": "有价格涨跌幅限制的日收盘价格涨幅达到15%的前五只证券"
+    },
+    {
       "code": "300229",
       "name": "拓尔思",
       "close": 14.64,
@@ -95,36 +125,6 @@
       "buyAmount": 29016.07,
       "sellAmount": 11846.94,
       "reason": "日涨幅达到15%的前5只证券"
-    },
-    {
-      "code": "002045",
-      "name": "国光电器",
-      "close": 14.81,
-      "changePct": 10.03,
-      "netBuy": 14194.84,
-      "buyAmount": 48284.05,
-      "sellAmount": 34089.21,
-      "reason": "连续三个交易日内，涨幅偏离值累计达到20%的证券"
-    },
-    {
-      "code": "301080",
-      "name": "百普赛斯",
-      "close": 88.34,
-      "changePct": 19.99,
-      "netBuy": 8585.06,
-      "buyAmount": 29606.89,
-      "sellAmount": 21021.83,
-      "reason": "日涨幅达到15%的前5只证券"
-    },
-    {
-      "code": "002045",
-      "name": "国光电器",
-      "close": 14.81,
-      "changePct": 10.03,
-      "netBuy": 8194.55,
-      "buyAmount": 38712.56,
-      "sellAmount": 30518.01,
-      "reason": "日换手率达到20%的前5只证券"
     }
   ],
   "topInflow": [],

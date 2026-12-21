@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-21T16:48:07+08:00",
-  "batch": "盘中刷新",
+  "updatedAt": "2026-12-21T20:14:16+08:00",
+  "batch": "A股收盘",
   "source": "sina_us+yfinance",
   "stale": false,
   "note": "注意：有 1 个标的数据日期早于最近交易日（美股/中概 2026-12-18、亚太 2026-12-21），各数据源当日 K 线尚未更新，已压下涨跌幅、仅保留价格，页面已标注具体日期。",
@@ -44,8 +44,8 @@
         {
           "symbol": "^VIX",
           "name": "恐慌指数",
-          "price": 17.77,
-          "change": 0.38,
+          "price": 17.58,
+          "change": 0.19,
           "changePct": null,
           "asOf": "2026-12-21",
           "stale": true
@@ -171,33 +171,33 @@
         {
           "symbol": "GC=F",
           "name": "COMEX黄金",
-          "price": 3658.3999,
-          "change": -19.5,
-          "changePct": -0.53,
+          "price": 3657.2,
+          "change": -20.7,
+          "changePct": -0.56,
           "asOf": "2026-12-21"
         },
         {
           "symbol": "CL=F",
           "name": "WTI原油",
-          "price": 80.52,
-          "change": -0.73,
-          "changePct": -0.9,
+          "price": 81.0,
+          "change": -0.25,
+          "changePct": -0.31,
           "asOf": "2026-12-21"
         },
         {
           "symbol": "USDCNY=X",
           "name": "美元/人民币",
-          "price": 6.7077,
-          "change": 0.0025,
-          "changePct": 0.04,
+          "price": 6.6927,
+          "change": -0.0125,
+          "changePct": -0.19,
           "asOf": "2026-12-21"
         },
         {
           "symbol": "BTC-USD",
           "name": "比特币",
-          "price": 45533.0,
-          "change": -873.3281,
-          "changePct": -1.88,
+          "price": 44967.1094,
+          "change": -1439.2188,
+          "changePct": -3.1,
           "asOf": "2026-12-21"
         }
       ]
