@@ -1,8 +1,8 @@
 {
   "date": "2026-12-21",
-  "archivedAt": "2026-12-22T04:14:24+08:00",
+  "archivedAt": "2026-12-21T20:14:17+08:00",
   "ashare": {
-    "updatedAt": "2026-12-22T04:13:49+08:00",
+    "updatedAt": "2026-12-21T20:13:35+08:00",
     "batch": "A股收盘",
     "source": "akshare",
     "stale": false,
@@ -224,7 +224,7 @@
     }
   },
   "dragons": {
-    "updatedAt": "2026-12-22T04:14:03+08:00",
+    "updatedAt": "2026-12-21T20:13:49+08:00",
     "batch": "A股收盘",
     "source": "akshare",
     "stale": false,
@@ -356,7 +356,7 @@
     "topOutflow": []
   },
   "news": {
-    "updatedAt": "2026-12-22T04:13:35+08:00",
+    "updatedAt": "2026-12-21T20:13:08+08:00",
     "batch": "A股收盘",
     "source": "akshare+rss",
     "analyzer": "rules",
@@ -364,130 +364,130 @@
     "note": "影响分析由大模型或规则词典自动生成，仅做事实性归纳，不构成投资建议。",
     "items": [
       {
-        "id": "9d07fe4418c7",
-        "title": "美元指数21日下跌",
+        "id": "5bf4e07d90cb",
+        "title": "【风口研报·公司】特斯拉Optimus量产临近，这家公司机器人业务新品迭代放量在即，主要产品为关节、灵巧手执行器的电机控制器；人形机器人产业或将逐步从小批量验证迈向“1-10”新阶段",
         "source": "akshare",
-        "time": "2026-12-22 04:12",
-        "url": "",
-        "sentiment": "利空",
-        "sector": "宏观",
-        "analysis": "该消息指向宏观板块，事件本身对相关标的的影响方向偏负面，可观察其成交与价格反应是否延续。"
-      },
-      {
-        "id": "e39796bb4ca8",
-        "title": "我国成功发射微厘空间低轨卫星系统07组01星02星",
-        "source": "akshare",
-        "time": "2026-12-22 03:51",
+        "time": "2026-12-21 20:08",
         "url": "",
         "sentiment": "中性",
         "sector": "宏观",
         "analysis": "该消息指向宏观板块，事件本身对相关标的的影响方向中性，可观察其成交与价格反应是否延续。"
       },
       {
-        "id": "0dbcd4a69fce",
-        "title": "Anthropic推出Claude Opus 5.6和Sonnet 5.6",
+        "id": "0e83c17b6a09",
+        "title": "大米年内涨超90% 小摩警告厄尔尼诺风险或仍被低估",
         "source": "akshare",
-        "time": "2026-12-22 03:38",
+        "time": "2026-12-21 20:03",
         "url": "",
         "sentiment": "中性",
         "sector": "宏观",
         "analysis": "该消息指向宏观板块，事件本身对相关标的的影响方向中性，可观察其成交与价格反应是否延续。"
       },
       {
-        "id": "b74c9a377c38",
-        "title": "格陵兰岛官员：曾担心被美国绑架而制定应急预案",
+        "id": "3730a0fcacc1",
+        "title": "中共广东省委十三届十次全会暨省委经济工作会议召开",
         "source": "akshare",
-        "time": "2026-12-22 03:28",
+        "time": "2026-12-21 19:57",
         "url": "",
         "sentiment": "中性",
         "sector": "宏观",
         "analysis": "该消息指向宏观板块，事件本身对相关标的的影响方向中性，可观察其成交与价格反应是否延续。"
       },
       {
-        "id": "1aa95793f4bb",
-        "title": "摩根士丹利的威尔逊称标普500强劲上涨的道路已经清晰‌",
+        "id": "4368bcbcd1ce",
+        "title": "葛兰素史克宣布调整在华疫苗经销合作安排",
         "source": "akshare",
-        "time": "2026-12-22 03:25",
+        "time": "2026-12-21 19:56",
+        "url": "",
+        "sentiment": "中性",
+        "sector": "医药",
+        "analysis": "该消息指向医药板块，事件本身对相关标的的影响方向中性，可观察其成交与价格反应是否延续。"
+      },
+      {
+        "id": "e1a174cfd4b4",
+        "title": "英国海上贸易行动办公室：一艘油轮在阿曼湾遇袭",
+        "source": "akshare",
+        "time": "2026-12-21 19:55",
+        "url": "",
+        "sentiment": "中性",
+        "sector": "宏观",
+        "analysis": "该消息指向宏观板块，事件本身对相关标的的影响方向中性，可观察其成交与价格反应是否延续。"
+      },
+      {
+        "id": "096c1973e6b9",
+        "title": "光迅科技：选举胡强高为董事长",
+        "source": "akshare",
+        "time": "2026-12-21 19:50",
+        "url": "",
+        "sentiment": "中性",
+        "sector": "宏观",
+        "analysis": "该消息指向宏观板块，事件本身对相关标的的影响方向中性，可观察其成交与价格反应是否延续。"
+      },
+      {
+        "id": "d1ddf9cbc011",
+        "title": "景旺电子：拟发行不超45.19亿元可转债 用于高密度线路板扩建等项目",
+        "source": "akshare",
+        "time": "2026-12-21 19:43",
+        "url": "",
+        "sentiment": "中性",
+        "sector": "宏观",
+        "analysis": "该消息指向宏观板块，事件本身对相关标的的影响方向中性，可观察其成交与价格反应是否延续。"
+      },
+      {
+        "id": "63d5462bf0d4",
+        "title": "天阳科技：因误导性陈述被罚200万元",
+        "source": "akshare",
+        "time": "2026-12-21 19:42",
+        "url": "",
+        "sentiment": "中性",
+        "sector": "宏观",
+        "analysis": "该消息指向宏观板块，事件本身对相关标的的影响方向中性，可观察其成交与价格反应是否延续。"
+      },
+      {
+        "id": "4ced38ebc903",
+        "title": "谷歌A盘前涨4% Gemini Helium测评表现追上Anthropic旗舰模型",
+        "source": "akshare",
+        "time": "2026-12-21 19:41",
+        "url": "",
+        "sentiment": "中性",
+        "sector": "宏观",
+        "analysis": "该消息指向宏观板块，事件本身对相关标的的影响方向中性，可观察其成交与价格反应是否延续。"
+      },
+      {
+        "id": "5a3a7fa63597",
+        "title": "智飞生物：终止与GSK重组带状疱疹疫苗及RSV疫苗合作",
+        "source": "akshare",
+        "time": "2026-12-21 19:41",
+        "url": "",
+        "sentiment": "中性",
+        "sector": "医药",
+        "analysis": "该消息指向医药板块，事件本身对相关标的的影响方向中性，可观察其成交与价格反应是否延续。"
+      },
+      {
+        "id": "e77e1b25f0d3",
+        "title": "大华股份：子公司中标36.94亿元人工智能超节点设备采购项目",
+        "source": "akshare",
+        "time": "2026-12-21 19:37",
         "url": "",
         "sentiment": "利好",
-        "sector": "中概",
-        "analysis": "该消息指向中概板块，事件本身对相关标的的影响方向偏正面，可观察其成交与价格反应是否延续。"
-      },
-      {
-        "id": "7c831bb46ea3",
-        "title": "Meta Platforms遭起诉：其MuseAI智能体访问了Signal应用‌",
-        "source": "akshare",
-        "time": "2026-12-22 03:09",
-        "url": "",
-        "sentiment": "中性",
         "sector": "AI",
-        "analysis": "该消息指向AI板块，事件本身对相关标的的影响方向中性，可观察其成交与价格反应是否延续。"
+        "analysis": "该消息指向AI板块，事件本身对相关标的的影响方向偏正面，可观察其成交与价格反应是否延续。"
       },
       {
-        "id": "2f179b24d0d5",
-        "title": "杰富瑞裁减美国利率与机构债券交易部门人员‌",
+        "id": "e19ad90b32f0",
+        "title": "官方通报：一艘载运铁精粉的散货船在南部海域沉没 可能与货物实际含水量超标有关",
         "source": "akshare",
-        "time": "2026-12-22 03:06",
+        "time": "2026-12-21 19:36",
         "url": "",
         "sentiment": "中性",
         "sector": "宏观",
         "analysis": "该消息指向宏观板块，事件本身对相关标的的影响方向中性，可观察其成交与价格反应是否延续。"
       },
       {
-        "id": "ed529210364a",
-        "title": "‌SpaceX股票现已交到920万美国儿童手中‌",
+        "id": "285a053dbd74",
+        "title": "航行警告：黄海北部部分海域执行军事任务",
         "source": "akshare",
-        "time": "2026-12-22 02:48",
-        "url": "",
-        "sentiment": "中性",
-        "sector": "宏观",
-        "analysis": "该消息指向宏观板块，事件本身对相关标的的影响方向中性，可观察其成交与价格反应是否延续。"
-      },
-      {
-        "id": "a1775940c97c",
-        "title": "美据报在伊拉克袭击伊朗目标",
-        "source": "akshare",
-        "time": "2026-12-22 02:07",
-        "url": "",
-        "sentiment": "中性",
-        "sector": "宏观",
-        "analysis": "该消息指向宏观板块，事件本身对相关标的的影响方向中性，可观察其成交与价格反应是否延续。"
-      },
-      {
-        "id": "9dc5e370ca14",
-        "title": "Anthropic发布Claude宪法的更新版本",
-        "source": "akshare",
-        "time": "2026-12-22 02:02",
-        "url": "",
-        "sentiment": "中性",
-        "sector": "宏观",
-        "analysis": "该消息指向宏观板块，事件本身对相关标的的影响方向中性，可观察其成交与价格反应是否延续。"
-      },
-      {
-        "id": "add7025a0368",
-        "title": "LME金属收盘涨跌不一",
-        "source": "akshare",
-        "time": "2026-12-22 01:53",
-        "url": "",
-        "sentiment": "利空",
-        "sector": "宏观",
-        "analysis": "该消息指向宏观板块，事件本身对相关标的的影响方向偏负面，可观察其成交与价格反应是否延续。"
-      },
-      {
-        "id": "40683c4f1401",
-        "title": "伊朗称在霍尔木兹海峡西部击落一架美军无人机",
-        "source": "akshare",
-        "time": "2026-12-22 01:38",
-        "url": "",
-        "sentiment": "中性",
-        "sector": "宏观",
-        "analysis": "该消息指向宏观板块，事件本身对相关标的的影响方向中性，可观察其成交与价格反应是否延续。"
-      },
-      {
-        "id": "46c4aba2c9a1",
-        "title": "以色列新总理将与特朗普核心谈伊朗",
-        "source": "akshare",
-        "time": "2026-12-22 01:36",
+        "time": "2026-12-21 19:34",
         "url": "",
         "sentiment": "中性",
         "sector": "宏观",
@@ -496,11 +496,11 @@
     ]
   },
   "global": {
-    "updatedAt": "2026-12-22T04:14:24+08:00",
+    "updatedAt": "2026-12-21T20:14:16+08:00",
     "batch": "A股收盘",
-    "source": "yfinance",
+    "source": "sina_us+yfinance",
     "stale": false,
-    "note": "注意：有 1 个标的数据日期早于最近交易日（美股/中概 2026-12-21、亚太 2026-12-21），各数据源当日 K 线尚未更新，已压下涨跌幅、仅保留价格，页面已标注具体日期。",
+    "note": "注意：有 1 个标的数据日期早于最近交易日（美股/中概 2026-12-18、亚太 2026-12-21），各数据源当日 K 线尚未更新，已压下涨跌幅、仅保留价格，页面已标注具体日期。",
     "groups": [
       {
         "market": "美股",
@@ -509,42 +509,43 @@
           {
             "symbol": "^GSPC",
             "name": "标普500",
-            "price": 7345.48,
-            "change": 44.1499,
-            "changePct": 0.6,
-            "asOf": "2026-12-21"
+            "price": 7301.3301,
+            "change": 104.73,
+            "changePct": 1.46,
+            "asOf": "2026-12-18"
           },
           {
             "symbol": "^IXIC",
             "name": "纳斯达克",
-            "price": 24994.6035,
-            "change": 106.4238,
-            "changePct": 0.43,
-            "asOf": "2026-12-21"
+            "price": 24888.1797,
+            "change": 468.0039,
+            "changePct": 1.92,
+            "asOf": "2026-12-18"
           },
           {
             "symbol": "^NDX",
             "name": "纳斯达克100",
-            "price": 27859.5625,
-            "change": 32.8027,
-            "changePct": 0.12,
-            "asOf": "2026-12-21"
+            "price": 27826.7617,
+            "change": 420.4668,
+            "changePct": 1.53,
+            "asOf": "2026-12-18"
           },
           {
             "symbol": "^DJI",
             "name": "道琼斯",
-            "price": 49808.0586,
-            "change": 233.4297,
-            "changePct": 0.47,
-            "asOf": "2026-12-21"
+            "price": 49574.6289,
+            "change": 600.8398,
+            "changePct": 1.23,
+            "asOf": "2026-12-18"
           },
           {
             "symbol": "^VIX",
             "name": "恐慌指数",
-            "price": 17.0,
-            "change": -0.39,
-            "changePct": -2.24,
-            "asOf": "2026-12-21"
+            "price": 17.58,
+            "change": 0.19,
+            "changePct": null,
+            "asOf": "2026-12-21",
+            "stale": true
           }
         ]
       },
@@ -555,34 +556,34 @@
           {
             "symbol": "NVDA",
             "name": "英伟达",
-            "price": 141.04,
-            "change": -0.18,
-            "changePct": -0.13,
-            "asOf": "2026-12-21"
+            "price": 141.22,
+            "change": 3.45,
+            "changePct": 2.5,
+            "asOf": "2026-12-18"
           },
           {
             "symbol": "INTC",
             "name": "英特尔",
-            "price": 58.1,
-            "change": -0.7,
-            "changePct": -1.19,
-            "asOf": "2026-12-21"
+            "price": 58.8,
+            "change": 0.21,
+            "changePct": 0.36,
+            "asOf": "2026-12-18"
           },
           {
             "symbol": "GOOGL",
             "name": "谷歌",
-            "price": 290.045,
-            "change": 7.555,
-            "changePct": 2.67,
-            "asOf": "2026-12-21"
+            "price": 282.49,
+            "change": 2.57,
+            "changePct": 0.92,
+            "asOf": "2026-12-18"
           },
           {
             "symbol": "WDC",
             "name": "西数/闪迪",
-            "price": 365.37,
-            "change": 0.27,
-            "changePct": 0.07,
-            "asOf": "2026-12-21"
+            "price": 365.1,
+            "change": -14.93,
+            "changePct": -3.93,
+            "asOf": "2026-12-18"
           }
         ]
       },
@@ -593,34 +594,33 @@
           {
             "symbol": "^HSI",
             "name": "恒生指数",
-            "price": 22006.6406,
-            "change": 133.9707,
-            "changePct": 0.61,
+            "price": 22214.8008,
+            "change": 208.1602,
+            "changePct": 0.95,
             "asOf": "2026-12-21"
           },
           {
             "symbol": "^N225",
             "name": "日经225",
-            "price": 60482.3516,
-            "change": 716.3906,
-            "changePct": 1.2,
+            "price": 61438.7617,
+            "change": 956.4102,
+            "changePct": 1.58,
             "asOf": "2026-12-21"
           },
           {
             "symbol": "^KS11",
             "name": "韩国综合",
-            "price": 5150.48,
-            "change": -3.1802,
-            "changePct": null,
-            "asOf": "2026-12-18",
-            "stale": true
+            "price": 5290.3398,
+            "change": 139.8599,
+            "changePct": 2.72,
+            "asOf": "2026-12-21"
           },
           {
             "symbol": "^TWII",
             "name": "台湾加权",
-            "price": 38437.3789,
-            "change": 170.1484,
-            "changePct": 0.44,
+            "price": 39520.6914,
+            "change": 1083.3125,
+            "changePct": 2.82,
             "asOf": "2026-12-21"
           }
         ]
@@ -632,18 +632,18 @@
           {
             "symbol": "005930.KS",
             "name": "三星电子",
-            "price": 178100.0,
-            "change": -900.0,
-            "changePct": -0.5,
-            "asOf": "2026-12-18"
+            "price": 185600.0,
+            "change": 7500.0,
+            "changePct": 4.21,
+            "asOf": "2026-12-21"
           },
           {
             "symbol": "000660.KS",
             "name": "SK海力士",
-            "price": 1225000.0,
-            "change": 1000.0,
-            "changePct": 0.08,
-            "asOf": "2026-12-18"
+            "price": 1247000.0,
+            "change": 22000.0,
+            "changePct": 1.8,
+            "asOf": "2026-12-21"
           }
         ]
       },
@@ -654,10 +654,10 @@
           {
             "symbol": "KWEB",
             "name": "中概互联网ETF",
-            "price": 22.2119,
-            "change": 0.3919,
-            "changePct": 1.8,
-            "asOf": "2026-12-21"
+            "price": 21.82,
+            "change": 0.03,
+            "changePct": 0.14,
+            "asOf": "2026-12-18"
           }
         ]
       },
@@ -668,33 +668,33 @@
           {
             "symbol": "GC=F",
             "name": "COMEX黄金",
-            "price": 3632.8,
-            "change": -45.0999,
-            "changePct": -1.23,
+            "price": 3657.2,
+            "change": -20.7,
+            "changePct": -0.56,
             "asOf": "2026-12-21"
           },
           {
             "symbol": "CL=F",
             "name": "WTI原油",
-            "price": 81.51,
-            "change": 0.26,
-            "changePct": 0.32,
+            "price": 81.0,
+            "change": -0.25,
+            "changePct": -0.31,
             "asOf": "2026-12-21"
           },
           {
             "symbol": "USDCNY=X",
             "name": "美元/人民币",
-            "price": 6.7055,
-            "change": 0.0003,
-            "changePct": 0.0,
+            "price": 6.6927,
+            "change": -0.0125,
+            "changePct": -0.19,
             "asOf": "2026-12-21"
           },
           {
             "symbol": "BTC-USD",
             "name": "比特币",
-            "price": 44752.2305,
-            "change": -1654.0977,
-            "changePct": -3.56,
+            "price": 44967.1094,
+            "change": -1439.2188,
+            "changePct": -3.1,
             "asOf": "2026-12-21"
           }
         ]

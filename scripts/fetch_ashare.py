@@ -324,7 +324,8 @@ def fetch_sectors(ak, limit=6):
 def _split_up_down(rows, limit):
     """按真实涨跌幅拆分领涨/领跌：只保留真正上涨 / 真正下跌的板块。"""
     ups = [r for r in rows if r["changePct"] > 0][:limit]
-    downs = [r for r in rows if r["changePct"] < 0][:limit]
+    # rows 按涨跌幅降序：领跌须取尾部最深的 limit 个，取头部会拿到跌幅最浅的
+    downs = [r for r in rows if r["changePct"] < 0][-limit:]
     downs.sort(key=lambda r: r["changePct"])
     return ups + downs
 

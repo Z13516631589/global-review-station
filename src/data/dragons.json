@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-22T16:47:33+08:00",
-  "batch": "盘中刷新",
+  "updatedAt": "2026-12-22T20:20:07+08:00",
+  "batch": "A股收盘",
   "source": "akshare",
   "stale": false,
   "note": "延迟数据，龙虎榜为收盘后披露口径。",
@@ -87,6 +87,16 @@
       "reason": "日涨幅偏离值达到7%的前5只证券"
     },
     {
+      "code": "603712",
+      "name": "七一二",
+      "close": 13.82,
+      "changePct": 10.03,
+      "netBuy": 10549.38,
+      "buyAmount": 29366.33,
+      "sellAmount": 18816.95,
+      "reason": "非S证券连续三个交易日内收盘价格涨幅偏离值累计达到20%的证券"
+    },
+    {
       "code": "000795",
       "name": "英洛华",
       "close": 9.17,
@@ -115,16 +125,6 @@
       "buyAmount": 11564.2,
       "sellAmount": 4735.74,
       "reason": "连续三个交易日内，涨幅偏离值累计达到20%的证券"
-    },
-    {
-      "code": "000525",
-      "name": "红太阳",
-      "close": 6.06,
-      "changePct": 9.98,
-      "netBuy": 6513.87,
-      "buyAmount": 23766.16,
-      "sellAmount": 17252.29,
-      "reason": "日振幅值达到15%的前5只证券"
     }
   ],
   "topInflow": [],

@@ -140,7 +140,12 @@ def main() -> int:
     merged: dict = {"date": day, "archivedAt": now_iso()}
     for key, payload in sections.items():
         old = existing.get(key) or {}
-        if old and payload and is_intraday(payload) and not is_intraday(old):
+        if old and payload and str(payload.get("updatedAt") or "")[:10] > day:
+            # 批次延迟到次日凌晨运行时，news/global 已是次日内容，
+            # 不得刷进上一交易日的归档（2026-12-22 04:14 批次实测发生）。
+            merged[key] = old
+            log.info("%s：本次抓取日期晚于归档日 %s，保留已有归档", key, day)
+        elif old and payload and is_intraday(payload) and not is_intraday(old):
             # 盘中快照不覆盖已有收盘归档（成交额只是盘中累计，口径不同）
             merged[key] = old
             log.info("%s：本次为盘中批次，保留已有收盘归档", key)

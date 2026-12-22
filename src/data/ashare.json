@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-22T16:47:22+08:00",
-  "batch": "盘中刷新",
+  "updatedAt": "2026-12-22T20:19:54+08:00",
+  "batch": "A股收盘",
   "source": "akshare",
   "stale": false,
   "note": "延迟数据，来自公开免费数据源（新浪财经 / 东方财富），仅用于复盘记录。",
@@ -163,57 +163,57 @@
       ]
     },
     {
-      "name": "家电行业",
-      "changePct": -0.52,
+      "name": "次新股",
+      "changePct": -5.42,
       "direction": "down",
       "driver": "",
       "leading": [
-        "sz000921"
+        "sh603293"
       ]
     },
     {
-      "name": "汽车制造",
-      "changePct": -0.28,
+      "name": "电子器件",
+      "changePct": -3.64,
       "direction": "down",
       "driver": "",
       "leading": [
-        "sz002406"
+        "sz002289"
       ]
     },
     {
-      "name": "生物制药",
-      "changePct": -0.23,
+      "name": "摩托车",
+      "changePct": -3.53,
       "direction": "down",
       "driver": "",
       "leading": [
-        "sz000908"
+        "sz000913"
       ]
     },
     {
-      "name": "交通运输",
-      "changePct": -0.16,
+      "name": "电子信息",
+      "changePct": -3.4,
       "direction": "down",
       "driver": "",
       "leading": [
-        "sz002320"
+        "sz002547"
       ]
     },
     {
-      "name": "煤炭行业",
-      "changePct": -0.1,
+      "name": "玻璃行业",
+      "changePct": -2.99,
       "direction": "down",
       "driver": "",
       "leading": [
-        "sh600721"
+        "sh603021"
       ]
     },
     {
-      "name": "农林牧渔",
-      "changePct": -0.01,
+      "name": "印刷包装",
+      "changePct": -2.49,
       "direction": "down",
       "driver": "",
       "leading": [
-        "sz002086"
+        "sz002191"
       ]
     }
   ],
