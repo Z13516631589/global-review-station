@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-24T01:30:43+08:00",
-  "batch": "A股盘后",
+  "updatedAt": "2026-12-24T01:54:17+08:00",
+  "batch": "A股收盘",
   "source": "sina_us+yfinance",
   "stale": false,
   "note": "注意：有 7 个标的数据日期早于最近交易日（美股/中概 2026-12-22、亚太 2026-12-23），各数据源当日 K 线尚未更新，已压下涨跌幅、仅保留价格，页面已标注具体日期。",
@@ -44,8 +44,8 @@
         {
           "symbol": "^VIX",
           "name": "恐慌指数",
-          "price": 16.32,
-          "change": -0.68,
+          "price": 16.19,
+          "change": -0.81,
           "changePct": null,
           "asOf": "2026-12-23",
           "stale": true
@@ -59,8 +59,8 @@
         {
           "symbol": "NVDA",
           "name": "英伟达",
-          "price": 136.625,
-          "change": -4.815,
+          "price": 137.7,
+          "change": -3.74,
           "changePct": null,
           "asOf": "2026-12-23",
           "stale": true
@@ -68,8 +68,8 @@
         {
           "symbol": "INTC",
           "name": "英特尔",
-          "price": 56.315,
-          "change": -2.885,
+          "price": 56.43,
+          "change": -2.77,
           "changePct": null,
           "asOf": "2026-12-23",
           "stale": true
@@ -77,8 +77,8 @@
         {
           "symbol": "GOOGL",
           "name": "谷歌",
-          "price": 288.105,
-          "change": -2.055,
+          "price": 288.76,
+          "change": -1.4,
           "changePct": null,
           "asOf": "2026-12-23",
           "stale": true
@@ -86,8 +86,8 @@
         {
           "symbol": "WDC",
           "name": "西数/闪迪",
-          "price": 357.055,
-          "change": -9.395,
+          "price": 357.75,
+          "change": -8.7,
           "changePct": null,
           "asOf": "2026-12-23",
           "stale": true
@@ -162,8 +162,8 @@
         {
           "symbol": "KWEB",
           "name": "中概互联网ETF",
-          "price": 22.24,
-          "change": 0.05,
+          "price": 22.2513,
+          "change": 0.0613,
           "changePct": null,
           "asOf": "2026-12-23",
           "stale": true
@@ -177,17 +177,17 @@
         {
           "symbol": "GC=F",
           "name": "COMEX黄金",
-          "price": 3615.3,
-          "change": 8.0,
-          "changePct": 0.22,
+          "price": 3623.5,
+          "change": 16.2,
+          "changePct": 0.45,
           "asOf": "2026-12-23"
         },
         {
           "symbol": "CL=F",
           "name": "WTI原油",
-          "price": 81.44,
-          "change": -2.9,
-          "changePct": -3.44,
+          "price": 81.28,
+          "change": -3.06,
+          "changePct": -3.63,
           "asOf": "2026-12-23"
         },
         {
@@ -201,9 +201,9 @@
         {
           "symbol": "BTC-USD",
           "name": "比特币",
-          "price": 46893.9219,
-          "change": -1089.5977,
-          "changePct": -2.27,
+          "price": 46865.0898,
+          "change": -1118.4297,
+          "changePct": -2.33,
           "asOf": "2026-12-23"
         }
       ]
