@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-23T16:43:25+08:00",
-  "batch": "盘中刷新",
+  "updatedAt": "2026-12-23T20:12:56+08:00",
+  "batch": "A股收盘",
   "source": "akshare",
   "stale": false,
   "note": "延迟数据，龙虎榜为收盘后披露口径。",
@@ -54,6 +54,16 @@
       "netBuy": 17431.06,
       "buyAmount": 38887.42,
       "sellAmount": 21456.37,
+      "reason": "日换手率达到20%的前5只证券"
+    },
+    {
+      "code": "002197",
+      "name": "证通电子",
+      "close": 9.72,
+      "changePct": 9.95,
+      "netBuy": 17431.06,
+      "buyAmount": 38887.42,
+      "sellAmount": 21456.37,
       "reason": "日涨幅偏离值达到7%的前5只证券"
     },
     {
@@ -65,16 +75,6 @@
       "buyAmount": 38887.42,
       "sellAmount": 21456.37,
       "reason": "日振幅值达到15%的前5只证券"
-    },
-    {
-      "code": "002197",
-      "name": "证通电子",
-      "close": 9.72,
-      "changePct": 9.95,
-      "netBuy": 17431.06,
-      "buyAmount": 38887.42,
-      "sellAmount": 21456.37,
-      "reason": "日换手率达到20%的前5只证券"
     },
     {
       "code": "002338",
@@ -107,24 +107,24 @@
       "reason": "日跌幅偏离值达到7%的前5只证券"
     },
     {
-      "code": "301655",
-      "name": "绿控传动",
-      "close": 21.38,
-      "changePct": 19.98,
-      "netBuy": 7819.73,
-      "buyAmount": 11250.62,
-      "sellAmount": 3430.89,
-      "reason": "日涨幅达到15%的前5只证券"
+      "code": "603122",
+      "name": "合富中国",
+      "close": 10.96,
+      "changePct": 10.04,
+      "netBuy": 10256.04,
+      "buyAmount": 14085.5,
+      "sellAmount": 3829.46,
+      "reason": "有价格涨跌幅限制的日收盘价格涨幅偏离值达到7%的前五只证券"
     },
     {
-      "code": "301655",
-      "name": "绿控传动",
-      "close": 21.38,
-      "changePct": 19.98,
-      "netBuy": 7819.73,
-      "buyAmount": 11250.62,
-      "sellAmount": 3430.89,
-      "reason": "日换手率达到30%的前5只证券"
+      "code": "600410",
+      "name": "华胜天成",
+      "close": 18.33,
+      "changePct": -3.78,
+      "netBuy": 9449.5,
+      "buyAmount": 66725.4,
+      "sellAmount": 57275.9,
+      "reason": "有价格涨跌幅限制的日换手率达到20%的前五只证券"
     }
   ],
   "topInflow": [],
