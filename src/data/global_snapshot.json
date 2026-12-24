@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-24T15:26:21+08:00",
-  "batch": "盘前消息",
+  "updatedAt": "2026-12-24T15:53:53+08:00",
+  "batch": "盘中刷新",
   "source": "sina_us+yfinance",
   "stale": false,
   "note": "注意：有 4 个标的数据日期早于最近交易日（美股/中概 2026-12-23、亚太 2026-12-23），各数据源当日 K 线尚未更新，已压下涨跌幅、仅保留价格，页面已标注具体日期。",
@@ -174,33 +174,33 @@
         {
           "symbol": "GC=F",
           "name": "COMEX黄金",
-          "price": 3666.3,
-          "change": 47.7,
-          "changePct": 1.32,
+          "price": 3667.3999,
+          "change": 48.7998,
+          "changePct": 1.35,
           "asOf": "2026-12-24"
         },
         {
           "symbol": "CL=F",
           "name": "WTI原油",
-          "price": 80.72,
-          "change": -0.57,
-          "changePct": -0.7,
+          "price": 80.91,
+          "change": -0.38,
+          "changePct": -0.47,
           "asOf": "2026-12-24"
         },
         {
           "symbol": "USDCNY=X",
           "name": "美元/人民币",
-          "price": 6.6804,
-          "change": -0.0248,
+          "price": 6.6806,
+          "change": -0.0246,
           "changePct": -0.37,
           "asOf": "2026-12-24"
         },
         {
           "symbol": "BTC-USD",
           "name": "比特币",
-          "price": 47731.8281,
-          "change": 733.043,
-          "changePct": 1.56,
+          "price": 47768.5898,
+          "change": 769.8047,
+          "changePct": 1.64,
           "asOf": "2026-12-24"
         }
       ]
