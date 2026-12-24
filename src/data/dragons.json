@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-24T16:45:36+08:00",
-  "batch": "盘中刷新",
+  "updatedAt": "2026-12-24T20:13:34+08:00",
+  "batch": "A股收盘",
   "source": "akshare",
   "stale": false,
   "note": "延迟数据，龙虎榜为收盘后披露口径。",
@@ -27,6 +27,16 @@
       "reason": "日涨幅偏离值达到7%的前5只证券"
     },
     {
+      "code": "688343",
+      "name": "云天励飞",
+      "close": 56.49,
+      "changePct": 17.79,
+      "netBuy": 15945.4,
+      "buyAmount": 31069.33,
+      "sellAmount": 15123.94,
+      "reason": "有价格涨跌幅限制的日收盘价格涨幅达到15%的前五只证券"
+    },
+    {
       "code": "002104",
       "name": "恒宝股份",
       "close": 12.21,
@@ -47,6 +57,16 @@
       "reason": "日换手率达到20%的前5只证券"
     },
     {
+      "code": "600376",
+      "name": "首开股份",
+      "close": 3.22,
+      "changePct": 9.9,
+      "netBuy": 10600.29,
+      "buyAmount": 16815.32,
+      "sellAmount": 6215.04,
+      "reason": "有价格涨跌幅限制的日价格振幅达到15%的前五只证券"
+    },
+    {
       "code": "002724",
       "name": "海洋王",
       "close": 13.86,
@@ -65,6 +85,16 @@
       "buyAmount": 22743.04,
       "sellAmount": 12210.08,
       "reason": "日涨幅偏离值达到7%的前5只证券"
+    },
+    {
+      "code": "603122",
+      "name": "合富中国",
+      "close": 12.06,
+      "changePct": 10.04,
+      "netBuy": 10146.28,
+      "buyAmount": 17972.92,
+      "sellAmount": 7826.63,
+      "reason": "非S证券连续三个交易日内收盘价格涨幅偏离值累计达到20%的证券"
     },
     {
       "code": "000573",
@@ -77,54 +107,24 @@
       "reason": "连续三个交易日内，涨幅偏离值累计达到20%的证券"
     },
     {
-      "code": "301160",
-      "name": "翔楼新材",
-      "close": 36.42,
-      "changePct": 20.0,
-      "netBuy": 5318.09,
-      "buyAmount": 11263.28,
-      "sellAmount": 5945.19,
-      "reason": "日涨幅达到15%的前5只证券"
-    },
-    {
-      "code": "002467",
-      "name": "二六三",
-      "close": 7.16,
-      "changePct": 5.92,
-      "netBuy": 4087.66,
-      "buyAmount": 36655.46,
-      "sellAmount": 32567.81,
-      "reason": "日换手率达到20%的前5只证券"
-    },
-    {
-      "code": "002969",
-      "name": "嘉美包装",
-      "close": 10.49,
-      "changePct": 9.96,
-      "netBuy": 3683.67,
-      "buyAmount": 8740.05,
-      "sellAmount": 5056.37,
-      "reason": "连续三个交易日内，涨幅偏离值累计达到20%的证券"
-    },
-    {
-      "code": "002017",
-      "name": "东信和平",
-      "close": 20.88,
+      "code": "600721",
+      "name": "百花医药",
+      "close": 9.01,
       "changePct": 10.01,
-      "netBuy": 3521.85,
-      "buyAmount": 32199.19,
-      "sellAmount": 28677.35,
-      "reason": "日涨幅偏离值达到7%的前5只证券"
+      "netBuy": 8802.21,
+      "buyAmount": 17859.22,
+      "sellAmount": 9057.01,
+      "reason": "有价格涨跌幅限制的日换手率达到20%的前五只证券"
     },
     {
-      "code": "003013",
-      "name": "地铁设计",
-      "close": 25.6,
-      "changePct": 4.75,
-      "netBuy": 3261.84,
-      "buyAmount": 18024.26,
-      "sellAmount": 14762.42,
-      "reason": "日振幅值达到15%的前5只证券"
+      "code": "603370",
+      "name": "华新精科",
+      "close": 34.7,
+      "changePct": -2.12,
+      "netBuy": 6801.01,
+      "buyAmount": 12702.02,
+      "sellAmount": 5901.01,
+      "reason": "有价格涨跌幅限制的日换手率达到20%的前五只证券"
     }
   ],
   "topInflow": [],
