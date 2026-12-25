@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25T20:14:52+08:00",
+  "updatedAt": "2026-12-25T23:03:48+08:00",
   "batch": "A股收盘",
   "source": "sina_us+yfinance",
   "stale": false,
@@ -105,9 +105,9 @@
         {
           "symbol": "^N225",
           "name": "日经225",
-          "price": 60245.0391,
-          "change": -370.3516,
-          "changePct": -0.61,
+          "price": 60615.3906,
+          "change": 418.7617,
+          "changePct": 0.7,
           "asOf": "2026-12-25"
         },
         {
@@ -189,17 +189,17 @@
         {
           "symbol": "USDCNY=X",
           "name": "美元/人民币",
-          "price": 6.6702,
-          "change": -0.035,
+          "price": 6.6703,
+          "change": -0.0349,
           "changePct": -0.52,
           "asOf": "2026-12-25"
         },
         {
           "symbol": "BTC-USD",
           "name": "比特币",
-          "price": 50283.3789,
-          "change": 1095.8828,
-          "changePct": 2.23,
+          "price": 49478.1289,
+          "change": 290.6328,
+          "changePct": 0.59,
           "asOf": "2026-12-25"
         }
       ]
