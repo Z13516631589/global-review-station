@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-25T17:01:31+08:00",
-  "batch": "盘中刷新",
+  "updatedAt": "2026-12-25T20:14:52+08:00",
+  "batch": "A股收盘",
   "source": "sina_us+yfinance",
   "stale": false,
   "note": "注意：有 3 个标的数据日期早于最近交易日（美股/中概 2026-12-24、亚太 2026-12-25），各数据源当日 K 线尚未更新，已压下涨跌幅、仅保留价格，页面已标注具体日期。",
@@ -189,17 +189,17 @@
         {
           "symbol": "USDCNY=X",
           "name": "美元/人民币",
-          "price": 6.6807,
-          "change": -0.0245,
-          "changePct": -0.37,
+          "price": 6.6702,
+          "change": -0.035,
+          "changePct": -0.52,
           "asOf": "2026-12-25"
         },
         {
           "symbol": "BTC-USD",
           "name": "比特币",
-          "price": 49996.8516,
-          "change": 809.3555,
-          "changePct": 1.65,
+          "price": 50283.3789,
+          "change": 1095.8828,
+          "changePct": 2.23,
           "asOf": "2026-12-25"
         }
       ]
