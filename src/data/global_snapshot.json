@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-28T16:05:57+08:00",
-  "batch": "盘前消息",
+  "updatedAt": "2026-12-28T16:52:50+08:00",
+  "batch": "盘中刷新",
   "source": "sina_us+yfinance",
   "stale": false,
   "note": "注意：有 10 个标的数据日期早于最近交易日（美股/中概 2026-12-25、亚太 2026-12-28），各数据源当日 K 线尚未更新，已压下涨跌幅、仅保留价格，页面已标注具体日期。",
@@ -48,10 +48,10 @@
         {
           "symbol": "^VIX",
           "name": "恐慌指数",
-          "price": 14.82,
-          "change": -0.86,
+          "price": 17.12,
+          "change": 2.3,
           "changePct": null,
-          "asOf": "2026-12-24",
+          "asOf": "2026-12-28",
           "stale": true
         }
       ]
@@ -105,9 +105,9 @@
         {
           "symbol": "^HSI",
           "name": "恒生指数",
-          "price": 22341.3906,
-          "change": -356.0195,
-          "changePct": -1.57,
+          "price": 22383.5508,
+          "change": -313.8594,
+          "changePct": -1.38,
           "asOf": "2026-12-28"
         },
         {
@@ -180,33 +180,33 @@
         {
           "symbol": "GC=F",
           "name": "COMEX黄金",
-          "price": 3606.7,
-          "change": -40.0,
-          "changePct": -1.1,
+          "price": 3614.3999,
+          "change": -32.3,
+          "changePct": -0.89,
           "asOf": "2026-12-28"
         },
         {
           "symbol": "CL=F",
           "name": "WTI原油",
-          "price": 81.86,
-          "change": 0.93,
-          "changePct": 1.15,
+          "price": 80.98,
+          "change": 0.05,
+          "changePct": 0.06,
           "asOf": "2026-12-28"
         },
         {
           "symbol": "USDCNY=X",
           "name": "美元/人民币",
-          "price": 6.6833,
-          "change": -0.0219,
-          "changePct": -0.33,
+          "price": 6.682,
+          "change": -0.0232,
+          "changePct": -0.35,
           "asOf": "2026-12-28"
         },
         {
           "symbol": "BTC-USD",
           "name": "比特币",
-          "price": 47930.3789,
-          "change": -1306.6094,
-          "changePct": -2.65,
+          "price": 48167.1484,
+          "change": -1069.8398,
+          "changePct": -2.17,
           "asOf": "2026-12-28"
         }
       ]
