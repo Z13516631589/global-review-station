@@ -240,6 +240,71 @@ def fetch_market_amount(ak):
 # --------------------------------------------------------------------------
 # 市场宽度（涨跌家数 / 涨停跌停）
 # --------------------------------------------------------------------------
+def _breadth_from_sina():
+    try:
+        import requests
+        from concurrent.futures import ThreadPoolExecutor
+    except Exception:  # noqa: BLE001
+        return None
+    url = (
+        "https://vip.stock.finance.sina.com.cn/quotes_service/api/json_v2.php/"
+        "Market_Center.getHQNodeData"
+    )
+    headers = {"User-Agent": "Mozilla/5.0", "Referer": "https://finance.sina.com.cn/"}
+
+    def page(p):
+        for _ in range(3):
+            try:
+                r = requests.get(
+                    url,
+                    params={
+                        "page": p,
+                        "num": 100,
+                        "sort": "changepercent",
+                        "asc": 0,
+                        "node": "hs_a",
+                        "symbol": "",
+                        "_s_r_a": "page",
+                    },
+                    headers=headers,
+                    timeout=25,
+                )
+                d = r.json()
+                if isinstance(d, list):
+                    return d
+            except Exception:  # noqa: BLE001
+                continue
+        return None
+
+    with ThreadPoolExecutor(max_workers=10) as ex:
+        pages = list(ex.map(page, range(1, 61)))
+    if any(p is None for p in pages[:50]):
+        log.warning("新浪全市场快照分页不完整，放弃该口径")
+        return None
+    rows = [r for p in pages if p for r in p if not str(r.get("symbol", "")).startswith("bj")]
+    if len(rows) < 4000:
+        return None
+    up = down = flat = lu = ld = 0
+    for r in rows:
+        p = to_float(r.get("changepercent"))
+        if p is None:
+            continue
+        code = str(r.get("code", ""))
+        limit = 19.5 if code.startswith(("300", "301", "688")) else 9.8
+        if p > 0:
+            up += 1
+        elif p < 0:
+            down += 1
+        else:
+            flat += 1
+        if p >= limit:
+            lu += 1
+        elif p <= -limit:
+            ld += 1
+    log.info("命中新浪全市场快照统计宽度（沪深 %d 只）", len(rows))
+    return {"up": up, "down": down, "flat": flat, "limitUp": lu, "limitDown": ld, "total": up + down + flat}
+
+
 def fetch_breadth(ak):
     df, _ = call_first(ak, ["stock_market_activity_legu"])
     if df is not None:
@@ -273,6 +338,13 @@ def fetch_breadth(ak):
                 "limitDown": out.get("limitDown", 0),
                 "total": out.get("up", 0) + out.get("down", 0) + out.get("flat", 0),
             }
+
+    # 新浪全市场快照并行分页统计（沪深口径，与乐咕乐股序列一致，不含北交所）。
+    # 2026-12-28 乐咕乐股无表、东财 push2 限流时宽度曾沿用上一交易日旧值，
+    # 故在东财之前加这一级兜底；单页上限 100 只，约 53 页并行抓取。
+    sina = _breadth_from_sina()
+    if sina:
+        return sina
 
     df, _ = call_first(ak, ["stock_zh_a_spot_em"])
     if df is None:
@@ -711,7 +783,12 @@ def main() -> int:
         log.warning("A股核心数据全部抓取失败，保留上一版 JSON")
         return 1
 
-    prev = merge_with_previous({}, OUT_ASHARE, ["volume", "margin", "breadth", "indices", "sectors", "volumeHistory"])
+    prev = merge_with_previous({}, OUT_ASHARE, ["volume", "margin", "breadth", "indices", "sectors", "volumeHistory", "tradeDay"])
+    # 宽度抓取失败时，只有上一版同为本交易日才可沿用；跨交易日沿用会把旧宽度
+    # 冒充今日（2026-12-28 曾沿用 12-25 的 712/4450），此时宁可留空。
+    if not breadth and str(prev.get("tradeDay")) != str(day):
+        prev["breadth"] = {"up": 0, "down": 0, "flat": 0, "limitUp": 0, "limitDown": 0, "total": 0}
+        log.warning("宽度抓取失败且上一版非本交易日，宽度留空不沿用旧值")
     # 逐交易日成交额历史：对比基准必须是「上一交易日」，而非磁盘上一次写入——
     # CI 同一交易日会跑多批（盘前/盘中/收盘/盘后），后一批若直接读前一批同日数据，
     # 会把 prevAmount 写成与 amount 相同，导致环比 0.00%（持平）假象。历史挂在 ashare.json
