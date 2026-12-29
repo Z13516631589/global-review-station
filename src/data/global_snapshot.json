@@ -1,9 +1,9 @@
 {
-  "updatedAt": "2026-12-29T16:20:10+08:00",
-  "batch": "盘前消息",
+  "updatedAt": "2026-12-29T16:50:59+08:00",
+  "batch": "盘中刷新",
   "source": "sina_us+yfinance",
   "stale": false,
-  "note": "上一交易日收盘的延迟数据，用于复盘记录。",
+  "note": "注意：有 1 个标的数据日期早于最近交易日（美股/中概 2026-12-28、亚太 2026-12-29），各数据源当日 K 线尚未更新，已压下涨跌幅、仅保留价格，页面已标注具体日期。",
   "groups": [
     {
       "market": "美股",
@@ -44,10 +44,11 @@
         {
           "symbol": "^VIX",
           "name": "恐慌指数",
-          "price": 15.43,
-          "change": 0.61,
-          "changePct": 4.12,
-          "asOf": "2026-12-28"
+          "price": 15.54,
+          "change": 0.11,
+          "changePct": null,
+          "asOf": "2026-12-29",
+          "stale": true
         }
       ]
     },
@@ -96,9 +97,9 @@
         {
           "symbol": "^HSI",
           "name": "恒生指数",
-          "price": 22488.3809,
-          "change": 104.8301,
-          "changePct": 0.47,
+          "price": 22496.0898,
+          "change": 112.5391,
+          "changePct": 0.5,
           "asOf": "2026-12-29"
         },
         {
@@ -170,17 +171,17 @@
         {
           "symbol": "GC=F",
           "name": "COMEX黄金",
-          "price": 3628.7,
-          "change": 25.5999,
-          "changePct": 0.71,
+          "price": 3637.3999,
+          "change": 34.2998,
+          "changePct": 0.95,
           "asOf": "2026-12-29"
         },
         {
           "symbol": "CL=F",
           "name": "WTI原油",
-          "price": 80.47,
-          "change": 0.58,
-          "changePct": 0.73,
+          "price": 80.65,
+          "change": 0.76,
+          "changePct": 0.95,
           "asOf": "2026-12-29"
         },
         {
@@ -194,9 +195,9 @@
         {
           "symbol": "BTC-USD",
           "name": "比特币",
-          "price": 48492.1289,
-          "change": -472.9023,
-          "changePct": -0.97,
+          "price": 48710.1484,
+          "change": -254.8828,
+          "changePct": -0.52,
           "asOf": "2026-12-29"
         }
       ]
