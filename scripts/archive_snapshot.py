@@ -138,6 +138,8 @@ def main() -> int:
     target = HISTORY_DIR / f"{day}.json"
     existing = load_existing(target)
     merged: dict = {"date": day, "archivedAt": now_iso()}
+    # archivedAt 在下方合并后决定：内容与已有归档完全一致时保留原值，
+    # 延迟批次不得只把归档时间刷成次日（2026-12-29 05:32 批次实测发生）。
     for key, payload in sections.items():
         old = existing.get(key) or {}
         if old and payload and str(payload.get("updatedAt") or "")[:10] > day:
@@ -153,6 +155,9 @@ def main() -> int:
             merged[key] = payload
         elif old:
             merged[key] = old
+
+    if existing and all(merged.get(k) == existing.get(k) for k in SECTIONS):
+        merged["archivedAt"] = existing.get("archivedAt") or merged["archivedAt"]
 
     # 情绪分历史：日期 → {score, label, batch}
     sent = (merged.get("ashare") or {}).get("sentiment") or {}
