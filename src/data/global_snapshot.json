@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-30T23:32:09+08:00",
-  "batch": "A股收盘",
+  "updatedAt": "2026-12-31T01:54:54+08:00",
+  "batch": "A股盘后",
   "source": "sina_us+yfinance",
   "stale": false,
   "note": "注意：有 6 个标的数据日期早于最近交易日（美股/中概 2026-12-29、亚太 2026-12-30），各数据源当日 K 线尚未更新，已压下涨跌幅、仅保留价格，页面已标注具体日期。",
@@ -44,8 +44,8 @@
         {
           "symbol": "^VIX",
           "name": "恐慌指数",
-          "price": 15.39,
-          "change": -0.16,
+          "price": 16.41,
+          "change": 0.86,
           "changePct": null,
           "asOf": "2026-12-30",
           "stale": true
@@ -59,8 +59,8 @@
         {
           "symbol": "NVDA",
           "name": "英伟达",
-          "price": 137.72,
-          "change": -2.39,
+          "price": 136.815,
+          "change": -3.295,
           "changePct": null,
           "asOf": "2026-12-30",
           "stale": true
@@ -68,8 +68,8 @@
         {
           "symbol": "INTC",
           "name": "英特尔",
-          "price": 57.2301,
-          "change": -0.2699,
+          "price": 56.4761,
+          "change": -1.0239,
           "changePct": null,
           "asOf": "2026-12-30",
           "stale": true
@@ -77,8 +77,8 @@
         {
           "symbol": "GOOGL",
           "name": "谷歌",
-          "price": 283.1,
-          "change": -2.45,
+          "price": 281.43,
+          "change": -4.12,
           "changePct": null,
           "asOf": "2026-12-30",
           "stale": true
@@ -86,8 +86,8 @@
         {
           "symbol": "WDC",
           "name": "西数/闪迪",
-          "price": 353.94,
-          "change": 3.06,
+          "price": 349.85,
+          "change": -1.03,
           "changePct": null,
           "asOf": "2026-12-30",
           "stale": true
@@ -101,9 +101,9 @@
         {
           "symbol": "^HSI",
           "name": "恒生指数",
-          "price": 22723.8105,
-          "change": 227.7207,
-          "changePct": 1.01,
+          "price": 22496.0898,
+          "change": 112.5391,
+          "changePct": 0.5,
           "asOf": "2026-12-30"
         },
         {
@@ -125,9 +125,9 @@
         {
           "symbol": "^TWII",
           "name": "台湾加权",
-          "price": 39075.9102,
-          "change": 301.4688,
-          "changePct": 0.78,
+          "price": 38774.4414,
+          "change": 904.1016,
+          "changePct": 2.39,
           "asOf": "2026-12-30"
         }
       ]
@@ -161,8 +161,8 @@
         {
           "symbol": "KWEB",
           "name": "中概互联网ETF",
-          "price": 21.695,
-          "change": 0.015,
+          "price": 21.635,
+          "change": -0.045,
           "changePct": null,
           "asOf": "2026-12-30",
           "stale": true
@@ -176,17 +176,17 @@
         {
           "symbol": "GC=F",
           "name": "COMEX黄金",
-          "price": 3561.7,
-          "change": -2.5,
-          "changePct": -0.07,
+          "price": 3529.5,
+          "change": -34.7,
+          "changePct": -0.97,
           "asOf": "2026-12-30"
         },
         {
           "symbol": "CL=F",
           "name": "WTI原油",
-          "price": 76.88,
-          "change": -2.05,
-          "changePct": -2.6,
+          "price": 76.89,
+          "change": -2.04,
+          "changePct": -2.58,
           "asOf": "2026-12-30"
         },
         {
@@ -200,9 +200,9 @@
         {
           "symbol": "BTC-USD",
           "name": "比特币",
-          "price": 48909.6484,
-          "change": 876.5703,
-          "changePct": 1.82,
+          "price": 48410.0391,
+          "change": 376.9609,
+          "changePct": 0.78,
           "asOf": "2026-12-30"
         }
       ]
