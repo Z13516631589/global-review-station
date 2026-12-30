@@ -15,6 +15,10 @@
   中更新的那些；情绪历史同理不被盘中值覆盖收盘值。
 另有串位防线：批次延迟到下一交易日开盘后运行时，实时数值已是新一天的、
 tradeDay 却仍标注上一交易日，此时整批跳过归档（见 is_mislabeled_live）。
+已发布锁定：当日复盘 MDX 已存在且已有收盘归档时，后续批次（同日晚间延迟的
+「复盘生成」等）不得再覆盖 ashare/dragons——详情页数据卡读归档、正文数字写死
+在 MDX 里，覆盖会让同一页出现两个口径（2026-12-29 23:55 批次实测发生：
+正文上涨 3311/跌停 25，归档被刷成 3312/30）。
 
 用法：
     python scripts/archive_snapshot.py            # 归档当前快照
@@ -137,6 +141,13 @@ def main() -> int:
 
     target = HISTORY_DIR / f"{day}.json"
     existing = load_existing(target)
+    # 已发布锁定：复盘已出且已有收盘归档 → ashare/dragons 以已发布归档为准
+    review_published = (DATA_DIR.parent / "content" / "reviews" / f"{day}.mdx").exists()
+    published_lock = bool(
+        review_published
+        and existing.get("ashare")
+        and not is_intraday(existing["ashare"])
+    )
     merged: dict = {"date": day, "archivedAt": now_iso()}
     # archivedAt 在下方合并后决定：内容与已有归档完全一致时保留原值，
     # 延迟批次不得只把归档时间刷成次日（2026-12-29 05:32 批次实测发生）。
@@ -147,6 +158,9 @@ def main() -> int:
             # 不得刷进上一交易日的归档（2026-12-22 04:14 批次实测发生）。
             merged[key] = old
             log.info("%s：本次抓取日期晚于归档日 %s，保留已有归档", key, day)
+        elif published_lock and key in ("ashare", "dragons") and old:
+            merged[key] = old
+            log.info("%s：当日复盘已发布，保留已发布归档，不被后续批次覆盖", key)
         elif old and payload and is_intraday(payload) and not is_intraday(old):
             # 盘中快照不覆盖已有收盘归档（成交额只是盘中累计，口径不同）
             merged[key] = old
