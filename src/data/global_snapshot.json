@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31T16:37:25+08:00",
+  "updatedAt": "2026-12-31T17:23:08+08:00",
   "batch": "盘中刷新",
   "source": "sina_us+yfinance",
   "stale": false,
@@ -44,8 +44,8 @@
         {
           "symbol": "^VIX",
           "name": "恐慌指数",
-          "price": 17.58,
-          "change": 0.76,
+          "price": 17.71,
+          "change": 0.89,
           "changePct": null,
           "asOf": "2026-12-31",
           "stale": true
@@ -173,33 +173,33 @@
         {
           "symbol": "GC=F",
           "name": "COMEX黄金",
-          "price": 3572.0,
-          "change": 38.3999,
-          "changePct": 1.09,
+          "price": 3575.3,
+          "change": 41.7,
+          "changePct": 1.18,
           "asOf": "2026-12-31"
         },
         {
           "symbol": "CL=F",
           "name": "WTI原油",
-          "price": 79.85,
-          "change": 3.49,
-          "changePct": 4.57,
+          "price": 80.64,
+          "change": 4.28,
+          "changePct": 5.61,
           "asOf": "2026-12-31"
         },
         {
           "symbol": "USDCNY=X",
           "name": "美元/人民币",
-          "price": 6.6694,
-          "change": -0.0358,
-          "changePct": -0.53,
+          "price": 6.6658,
+          "change": -0.0394,
+          "changePct": -0.59,
           "asOf": "2026-12-31"
         },
         {
           "symbol": "BTC-USD",
           "name": "比特币",
-          "price": 51080.6914,
-          "change": 1142.4883,
-          "changePct": 2.29,
+          "price": 50750.0781,
+          "change": 811.875,
+          "changePct": 1.63,
           "asOf": "2026-12-31"
         }
       ]

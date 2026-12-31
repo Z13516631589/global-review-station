@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31T16:37:04+08:00",
+  "updatedAt": "2026-12-31T17:19:26+08:00",
   "batch": "盘中刷新",
   "source": "akshare",
   "stale": false,
@@ -37,6 +37,16 @@
       "reason": "日涨幅偏离值达到7%的前5只证券"
     },
     {
+      "code": "603993",
+      "name": "洛阳钼业",
+      "close": 13.38,
+      "changePct": 10.03,
+      "netBuy": 29522.6,
+      "buyAmount": 130850.82,
+      "sellAmount": 101328.22,
+      "reason": "有价格涨跌幅限制的日收盘价格涨幅偏离值达到7%的前五只证券"
+    },
+    {
       "code": "002212",
       "name": "天融信",
       "close": 11.47,
@@ -55,6 +65,16 @@
       "buyAmount": 53896.05,
       "sellAmount": 31652.97,
       "reason": "日涨幅偏离值达到7%的前5只证券"
+    },
+    {
+      "code": "603232",
+      "name": "格尔软件",
+      "close": 28.18,
+      "changePct": 9.99,
+      "netBuy": 17526.84,
+      "buyAmount": 30677.43,
+      "sellAmount": 13150.58,
+      "reason": "有价格涨跌幅限制的日换手率达到20%的前五只证券"
     },
     {
       "code": "301165",
@@ -97,34 +117,14 @@
       "reason": "日振幅值达到15%的前5只证券"
     },
     {
-      "code": "301698",
-      "name": "宇隆科技",
-      "close": 31.13,
-      "changePct": 330.57,
-      "netBuy": 9510.74,
-      "buyAmount": 15602.11,
-      "sellAmount": 6091.37,
-      "reason": "无价格涨跌幅限制的证券"
-    },
-    {
-      "code": "300017",
-      "name": "网宿科技",
-      "close": 23.41,
-      "changePct": 19.99,
-      "netBuy": 9063.29,
-      "buyAmount": 90364.0,
-      "sellAmount": 81300.71,
-      "reason": "日涨幅达到15%的前5只证券"
-    },
-    {
-      "code": "000700",
-      "name": "模塑科技",
-      "close": 20.35,
-      "changePct": 10.0,
-      "netBuy": 7490.12,
-      "buyAmount": 28428.27,
-      "sellAmount": 20938.15,
-      "reason": "日涨幅偏离值达到7%的前5只证券"
+      "code": "688435",
+      "name": "英方软件",
+      "close": 45.6,
+      "changePct": 20.0,
+      "netBuy": 9926.52,
+      "buyAmount": 17114.82,
+      "sellAmount": 7188.3,
+      "reason": "有价格涨跌幅限制的日收盘价格涨幅达到15%的前五只证券"
     }
   ],
   "topInflow": [],
