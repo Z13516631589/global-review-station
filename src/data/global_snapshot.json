@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01T16:57:47+08:00",
+  "updatedAt": "2027-01-01T17:42:16+08:00",
   "batch": "盘中刷新",
   "source": "sina_us+yfinance",
   "stale": false,
@@ -198,9 +198,9 @@
         {
           "symbol": "BTC-USD",
           "name": "比特币",
-          "price": 49330.0195,
-          "change": 6.832,
-          "changePct": 0.01,
+          "price": 49453.0508,
+          "change": 129.8633,
+          "changePct": 0.26,
           "asOf": "2027-01-01"
         }
       ]
