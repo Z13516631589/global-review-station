@@ -1,9 +1,9 @@
 {
-  "updatedAt": "2027-01-02T02:52:31+08:00",
-  "batch": "A股收盘",
+  "updatedAt": "2027-01-02T10:07:55+08:00",
+  "batch": "美股收盘",
   "source": "sina_us+yfinance",
   "stale": false,
-  "note": "注意：有 4 个标的数据日期早于最近交易日（美股/中概 2026-12-31、亚太 2027-01-01），各数据源当日 K 线尚未更新，已压下涨跌幅、仅保留价格，页面已标注具体日期。",
+  "note": "注意：有 14 个标的数据日期早于最近交易日（美股/中概 2027-01-01、亚太 2027-01-01），各数据源当日 K 线尚未更新，已压下涨跌幅、仅保留价格，页面已标注具体日期。",
   "groups": [
     {
       "market": "美股",
@@ -14,40 +14,45 @@
           "name": "标普500",
           "price": 7265.6099,
           "change": -65.83,
-          "changePct": -0.9,
-          "asOf": "2026-12-31"
+          "changePct": null,
+          "asOf": "2026-12-31",
+          "stale": true
         },
         {
           "symbol": "^IXIC",
           "name": "纳斯达克",
           "price": 24493.168,
           "change": -236.6504,
-          "changePct": -0.96,
-          "asOf": "2026-12-31"
+          "changePct": null,
+          "asOf": "2026-12-31",
+          "stale": true
         },
         {
           "symbol": "^NDX",
           "name": "纳斯达克100",
           "price": 27264.3613,
           "change": -290.8223,
-          "changePct": -1.06,
-          "asOf": "2026-12-31"
+          "changePct": null,
+          "asOf": "2026-12-31",
+          "stale": true
         },
         {
           "symbol": "^DJI",
           "name": "道琼斯",
           "price": 49520.7812,
           "change": -441.7305,
-          "changePct": -0.88,
-          "asOf": "2026-12-31"
+          "changePct": null,
+          "asOf": "2026-12-31",
+          "stale": true
         },
         {
           "symbol": "^VIX",
           "name": "恐慌指数",
           "price": 17.69,
           "change": 0.87,
-          "changePct": 5.17,
-          "asOf": "2026-12-31"
+          "changePct": null,
+          "asOf": "2026-12-31",
+          "stale": true
         }
       ]
     },
@@ -60,32 +65,36 @@
           "name": "英伟达",
           "price": 134.85,
           "change": -1.82,
-          "changePct": -1.33,
-          "asOf": "2026-12-31"
+          "changePct": null,
+          "asOf": "2026-12-31",
+          "stale": true
         },
         {
           "symbol": "INTC",
           "name": "英特尔",
           "price": 55.52,
           "change": -1.05,
-          "changePct": -1.86,
-          "asOf": "2026-12-31"
+          "changePct": null,
+          "asOf": "2026-12-31",
+          "stale": true
         },
         {
           "symbol": "GOOGL",
           "name": "谷歌",
           "price": 281.25,
           "change": -0.8,
-          "changePct": -0.28,
-          "asOf": "2026-12-31"
+          "changePct": null,
+          "asOf": "2026-12-31",
+          "stale": true
         },
         {
           "symbol": "WDC",
           "name": "西数/闪迪",
           "price": 346.05,
           "change": -6.77,
-          "changePct": -1.92,
-          "asOf": "2026-12-31"
+          "changePct": null,
+          "asOf": "2026-12-31",
+          "stale": true
         }
       ]
     },
@@ -162,8 +171,9 @@
           "name": "中概互联网ETF",
           "price": 21.72,
           "change": 0.16,
-          "changePct": 0.74,
-          "asOf": "2026-12-31"
+          "changePct": null,
+          "asOf": "2026-12-31",
+          "stale": true
         }
       ]
     },
@@ -193,15 +203,15 @@
           "price": 6.6543,
           "change": -0.0509,
           "changePct": -0.76,
-          "asOf": "2027-01-01"
+          "asOf": "2027-01-02"
         },
         {
           "symbol": "BTC-USD",
           "name": "比特币",
-          "price": 49044.3906,
-          "change": -278.7969,
-          "changePct": -0.57,
-          "asOf": "2027-01-01"
+          "price": 47216.2617,
+          "change": -2106.9258,
+          "changePct": -4.27,
+          "asOf": "2027-01-02"
         }
       ]
     }
